@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "3 套搭配方案",
+  "usingComponents": {
+    "recipe-card": "../../components/recipe-card/recipe-card",
+    "ai-disclaimer": "../../components/ai-disclaimer/ai-disclaimer"
+  }
+}

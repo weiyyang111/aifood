@@ -1,0 +1,164 @@
+<view class="page-container">
+  <scroll-view scroll-x class="tool-tabs-scroll">
+    <view class="tool-tabs">
+      <view
+        wx:for="{{tabs}}"
+        wx:key="key"
+        class="pill {{activeTab === item.key ? 'pill-active' : ''}}"
+        data-key="{{item.key}}"
+        bindtap="onSwitchTab"
+      >
+        {{item.label}}
+      </view>
+    </view>
+  </scroll-view>
+
+  <!-- 1. Sauce -->
+  <view wx:if="{{activeTab === 'sauce'}}" class="card">
+    <text class="section-title">万能料汁比例计算器</text>
+    <view class="pill-wrap">
+      <view
+        wx:for="{{sauceFormulas}}"
+        wx:key="formula_code"
+        class="pill {{sauceIndex === index ? 'pill-active' : ''}}"
+        data-index="{{index}}"
+        bindtap="onSelectSauce"
+      >
+        {{item.title}}
+      </view>
+    </view>
+
+    <view class="input-row">
+      <text class="input-label">主食材总重量（克）</text>
+      <input
+        class="num-input tabular-num"
+        type="number"
+        value="{{sauceWeightG}}"
+        bindinput="onSauceWeightInput"
+      />
+    </view>
+
+    <view class="result-list">
+      <view wx:for="{{sauceResult}}" wx:key="name" class="result-row">
+        <text class="res-name">{{item.name}}</text>
+        <text class="res-val tabular-num">{{item.amount}}{{item.unit}}（{{item.spoon_hint}}）</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 2. Marinade -->
+  <view wx:if="{{activeTab === 'marinade'}}" class="card">
+    <text class="section-title">肉类腌制嫩滑计算器</text>
+    <view class="pill-wrap">
+      <view class="pill {{meatType === 'pork' ? 'pill-active' : ''}}" data-val="pork" bindtap="onSelectMeatType">猪里脊</view>
+      <view class="pill {{meatType === 'chicken' ? 'pill-active' : ''}}" data-val="chicken" bindtap="onSelectMeatType">鸡胸肉</view>
+      <view class="pill {{meatType === 'beef' ? 'pill-active' : ''}}" data-val="beef" bindtap="onSelectMeatType">牛肉片</view>
+    </view>
+    <view class="pill-wrap">
+      <view class="pill {{cookMethod === 'stir_fry' ? 'pill-active' : ''}}" data-val="stir_fry" bindtap="onSelectMeatMethod">滑炒（水淀粉上浆）</view>
+      <view class="pill {{cookMethod === 'pan_sear' ? 'pill-active' : ''}}" data-val="pan_sear" bindtap="onSelectMeatMethod">香煎烤制</view>
+    </view>
+    <view class="input-row">
+      <text class="input-label">肉类净重（克）</text>
+      <input
+        class="num-input tabular-num"
+        type="number"
+        value="{{meatWeightG}}"
+        bindinput="onMeatWeightInput"
+      />
+    </view>
+
+    <view wx:if="{{marinadeResult}}" class="result-list">
+      <text class="badge badge-herb">建议腌制 {{marinadeResult.marinate_minutes}} 分钟</text>
+      <view wx:for="{{marinadeResult.ingredients}}" wx:key="name" class="result-row">
+        <text class="res-name">{{item.name}}</text>
+        <text class="res-val tabular-num">{{item.amount}} · {{item.purpose}}</text>
+      </view>
+      <text class="tips-text">{{marinadeResult.tips}}</text>
+    </view>
+  </view>
+
+  <!-- 3. Substitution -->
+  <view wx:if="{{activeTab === 'sub'}}" class="card">
+    <text class="section-title">缺食材替代方案查询</text>
+    <view class="sub-search-row">
+      <input
+        class="text-input"
+        placeholder="输入缺少的食材（如 料酒 / 生抽 / 嫩豆腐）"
+        value="{{subQuery}}"
+        bindinput="onSubQueryInput"
+      />
+      <button class="btn-primary search-btn" bindtap="onSearchSub">查询</button>
+    </view>
+
+    <view wx:if="{{subItems.length === 0}}" class="muted-text">输入食材点击查询，匹配知识库替代方案。</view>
+    <view wx:for="{{subItems}}" wx:key="id" class="sub-card">
+      <text class="res-name">{{item.original_name}} → {{item.substitute_name}}</text>
+      <text class="badge badge-muted">{{item.applicable_context}} · {{item.ratio_hint}}</text>
+      <text class="tips-text">{{item.flavor_impact}}</text>
+    </view>
+  </view>
+
+  <!-- 4. Steamed Egg -->
+  <view wx:if="{{activeTab === 'egg'}}" class="card">
+    <text class="section-title">嫩滑蒸蛋黄金水蛋比</text>
+    <view class="pill-wrap">
+      <view class="pill {{eggMode === 'count' ? 'pill-active' : ''}}" data-val="count" bindtap="onSelectEggMode">按鸡蛋个数</view>
+      <view class="pill {{eggMode === 'grams' ? 'pill-active' : ''}}" data-val="grams" bindtap="onSelectEggMode">按蛋液克数</view>
+    </view>
+    <view class="pill-wrap">
+      <view class="pill {{eggTexture === 'silky' ? 'pill-active' : ''}}" data-val="silky" bindtap="onSelectEggTexture">布丁嫩滑 (1:1.5)</view>
+      <view class="pill {{eggTexture === 'firm' ? 'pill-active' : ''}}" data-val="firm" bindtap="onSelectEggTexture">经典紧实 (1:1.2)</view>
+    </view>
+    <view class="input-row">
+      <text class="input-label">{{eggMode === 'count' ? '鸡蛋数量（个）' : '去壳蛋液净重（克）'}}</text>
+      <input
+        class="num-input tabular-num"
+        type="number"
+        value="{{eggValue}}"
+        bindinput="onEggValueInput"
+      />
+    </view>
+
+    <view wx:if="{{eggResult}}" class="result-list">
+      <view class="result-row">
+        <text class="res-name">需加温水（约40°C）</text>
+        <text class="res-val tabular-num">{{eggResult.warm_water_ml}} ml</text>
+      </view>
+      <view class="result-row">
+        <text class="res-name">参考食盐</text>
+        <text class="res-val tabular-num">{{eggResult.salt_g}} 克</text>
+      </view>
+      <view class="result-row">
+        <text class="res-name">中小火蒸制</text>
+        <text class="res-val tabular-num">{{eggResult.steam_minutes}} 分钟</text>
+      </view>
+      <text class="tips-text">{{eggResult.tips}}</text>
+    </view>
+  </view>
+
+  <!-- 5. Serving Scaler -->
+  <view wx:if="{{activeTab === 'scale'}}" class="card">
+    <text class="section-title">菜谱人数分量换算器</text>
+    <text class="muted-text">主辅料线性换算；调味料采用 r^0.85 非线性防过咸系数。</text>
+    <view class="scale-row">
+      <text class="input-label">原菜谱人数</text>
+      <view class="pill-wrap">
+        <view wx:for="{{[1,2,3,4]}}" wx:key="*this" class="pill {{baseServings === item ? 'pill-active' : ''}}" data-val="{{item}}" bindtap="onSelectBaseServings">{{item}}人</view>
+      </view>
+    </view>
+    <view class="scale-row">
+      <text class="input-label">目标人数</text>
+      <view class="pill-wrap">
+        <view wx:for="{{[1,2,3,4,5,6]}}" wx:key="*this" class="pill {{targetServings === item ? 'pill-active' : ''}}" data-val="{{item}}" bindtap="onSelectTargetServings">{{item}}人</view>
+      </view>
+    </view>
+
+    <view class="result-list">
+      <view wx:for="{{scaledItems}}" wx:key="ingredient_id" class="result-row">
+        <text class="res-name">{{item.name}}</text>
+        <text class="res-val tabular-num">{{item.amount_text}}</text>
+      </view>
+    </view>
+  </view>
+</view>

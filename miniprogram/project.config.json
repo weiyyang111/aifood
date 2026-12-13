@@ -1,0 +1,40 @@
+{
+  "description": "食有方（aifood）微信小程序配置",
+  "packOptions": {
+    "ignore": [
+      { "value": "tests", "type": "folder" },
+      { "value": "scripts", "type": "folder" },
+      { "value": "node_modules", "type": "folder" },
+      { "value": "README.md", "type": "file" },
+      { "value": "package.json", "type": "file" },
+      { "value": "package-lock.json", "type": "file" },
+      { "value": "tsconfig.json", "type": "file" },
+      { "value": "tsconfig.test.json", "type": "file" }
+    ]
+  },
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "preloadBackgroundData": false,
+    "minified": true,
+    "newFeature": true,
+    "autoAudits": false,
+    "uglifyFileName": false,
+    "checkInvalidKey": true,
+    "uploadWithSourceMap": true,
+    "compileHotReLoad": true,
+    "useCompilerPlugins": ["typescript"],
+    "babelSetting": {
+      "ignore": [],
+      "disablePlugins": [],
+      "outputPath": ""
+    }
+  },
+  "compileType": "miniprogram",
+  "libVersion": "3.4.0",
+  "appid": "touristappid",
+  "projectname": "shiyoufang",
+  "condition": {}
+}

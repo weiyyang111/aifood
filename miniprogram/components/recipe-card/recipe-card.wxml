@@ -1,0 +1,13 @@
+<view class="recipe-card" bindtap="onTapCard">
+  <view class="rc-left">
+    <view class="rc-top">
+      <text class="role-badge">{{roleLabel}}</text>
+      <text class="rc-time tabular-num">约 {{displayTime}} 分钟</text>
+    </view>
+    <text class="rc-title">{{recipe.title}}</text>
+  </view>
+  <view class="rc-right">
+    <view wx:if="{{showSwap}}" class="swap-btn" catchtap="onTapSwap">换一道</view>
+    <text class="arrow">做法 ›</text>
+  </view>
+</view>

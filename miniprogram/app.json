@@ -1,0 +1,66 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/library/library",
+    "pages/family/family",
+    "pages/profile/profile",
+    "pages/recommend-result/recommend-result",
+    "pages/cooking-schedule/cooking-schedule",
+    "pages/recipe-detail/recipe-detail"
+  ],
+  "subpackages": [
+    {
+      "root": "subpackages/scene",
+      "pages": [
+        "pages/index/index"
+      ]
+    },
+    {
+      "root": "subpackages/science",
+      "pages": [
+        "pages/ingredient-detail/ingredient-detail",
+        "pages/article-detail/article-detail"
+      ]
+    },
+    {
+      "root": "subpackages/tools",
+      "pages": [
+        "pages/index/index"
+      ]
+    }
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#FBF9F5",
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "食有方",
+    "backgroundColor": "#FBF9F5",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "color": "#7C6F64",
+    "selectedColor": "#C85A32",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/library/library",
+        "text": "食材库"
+      },
+      {
+        "pagePath": "pages/family/family",
+        "text": "我的家庭"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "我的"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

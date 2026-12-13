@@ -1,0 +1,56 @@
+<view class="page-container">
+  <view wx:if="{{degraded}}" class="degraded-banner">
+    AI 思考较慢，已为您优先匹配经典数据库方案（本次未扣减当日 AI 次数）
+  </view>
+  <view wx:elif="{{cacheHit}}" class="cache-banner">
+    已命中相似食材高效搭配方案（本次未消耗 AI 次数）
+  </view>
+
+  <view wx:if="{{plans.length === 0}}" class="empty-state">
+    暂无方案数据，请返回首页重新选择食材。
+  </view>
+
+  <view wx:for="{{plans}}" wx:key="plan_key" class="card plan-card">
+    <view class="section-header">
+      <text class="badge badge-terracotta">{{item.badgeLabel}}</text>
+      <text class="time-est tabular-num">并行约 {{item.estimated_total_minutes}} 分钟</text>
+    </view>
+
+    <text class="plan-title">{{item.plan_title}}</text>
+    <text class="plan-reason">{{item.pairing_reason}}</text>
+
+    <view wx:if="{{item.extra_ingredients_needed.length > 0}}" class="extra-box">
+      <text class="extra-title">需补充食材：</text>
+      <view wx:for="{{item.extra_ingredients_needed}}" wx:for-item="ext" wx:key="name" class="extra-item">
+        <text class="extra-name">· {{ext.name}}</text>
+        <text class="extra-reason">（{{ext.reason}}）</text>
+      </view>
+    </view>
+
+    <view class="recipe-list">
+      <recipe-card
+        wx:for="{{item.recipes}}"
+        wx:for-item="rec"
+        wx:key="recipe_id"
+        recipe="{{rec}}"
+        bind:tapcard="onTapRecipe"
+      />
+    </view>
+
+    <view class="plan-actions">
+      <button
+        class="btn-primary action-main"
+        data-index="{{index}}"
+        bindtap="onTapSchedule"
+      >
+        查看做饭顺序（省时时间线）
+      </button>
+    </view>
+  </view>
+
+  <button wx:if="{{mealPlanId}}" class="btn-secondary fav-plan-btn" bindtap="onFavoritePlan">
+    收藏这组推荐记录
+  </button>
+
+  <ai-disclaimer showSafetyTip="{{true}}" />
+</view>

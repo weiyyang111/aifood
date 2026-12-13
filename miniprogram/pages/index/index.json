@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "食有方",
+  "usingComponents": {
+    "ingredient-picker": "../../components/ingredient-picker/ingredient-picker"
+  }
+}

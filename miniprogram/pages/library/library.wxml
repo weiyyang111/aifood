@@ -1,0 +1,115 @@
+<view class="page-container">
+  <!-- Segmented Tabs -->
+  <view class="seg-bar">
+    <view
+      class="seg-item {{activeTab === 'ingredients' ? 'seg-active' : ''}}"
+      data-tab="ingredients"
+      bindtap="onSwitchTab"
+    >
+      食材档案
+    </view>
+    <view
+      class="seg-item {{activeTab === 'science' ? 'seg-active' : ''}}"
+      data-tab="science"
+      bindtap="onSwitchTab"
+    >
+      厨房科学
+    </view>
+    <view
+      class="seg-item {{activeTab === 'tools' ? 'seg-active' : ''}}"
+      data-tab="tools"
+      bindtap="onSwitchTab"
+    >
+      实用工具
+    </view>
+  </view>
+
+  <!-- Tab 1: Ingredients -->
+  <view wx:if="{{activeTab === 'ingredients'}}">
+    <view class="card search-card">
+      <input
+        class="lib-input"
+        placeholder="搜索食材 / 别名 / 拼音首字母（如 土豆 / xhs）"
+        value="{{ingQuery}}"
+        bindinput="onIngSearchInput"
+      />
+    </view>
+
+    <scroll-view scroll-x class="cat-scroll">
+      <view class="cat-row">
+        <view
+          wx:for="{{ingCategories}}"
+          wx:key="code"
+          class="pill {{ingCategory === item.code ? 'pill-active' : ''}}"
+          data-code="{{item.code}}"
+          bindtap="onSelectIngCat"
+        >
+          {{item.label}}
+        </view>
+      </view>
+    </scroll-view>
+
+    <view class="ing-grid">
+      <view
+        wx:for="{{ingredients}}"
+        wx:key="id"
+        class="ing-tile"
+        data-id="{{item.id}}"
+        bindtap="onOpenIngredient"
+      >
+        <text class="ing-tile-name">{{item.name}}</text>
+        <text wx:if="{{item.aliases.length > 0}}" class="ing-tile-alias">{{item.aliases[0]}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- Tab 2: Kitchen Science -->
+  <view wx:if="{{activeTab === 'science'}}">
+    <scroll-view scroll-x class="cat-scroll">
+      <view class="cat-row">
+        <view
+          wx:for="{{sciTypes}}"
+          wx:key="code"
+          class="pill {{sciType === item.code ? 'pill-active' : ''}}"
+          data-code="{{item.code}}"
+          bindtap="onSelectSciType"
+        >
+          {{item.label}}
+        </view>
+      </view>
+    </scroll-view>
+
+    <view
+      wx:for="{{articles}}"
+      wx:key="id"
+      class="card"
+      data-id="{{item.id}}"
+      bindtap="onOpenArticle"
+    >
+      <view class="section-header">
+        <text class="badge badge-herb">{{item.typeLabel}}</text>
+        <text class="badge badge-muted">科学食研室 · 已审校</text>
+      </view>
+      <text class="art-title">{{item.title}}</text>
+      <text class="art-conc">{{item.one_line_conclusion}}</text>
+    </view>
+  </view>
+
+  <!-- Tab 3: Tools -->
+  <view wx:if="{{activeTab === 'tools'}}">
+    <view
+      wx:for="{{toolCards}}"
+      wx:key="key"
+      class="card tool-row"
+      data-key="{{item.key}}"
+      bindtap="onOpenTool"
+    >
+      <text class="tool-icon">{{item.icon}}</text>
+      <view class="tool-info">
+        <text class="tool-title">{{item.title}}</text>
+        <text class="tool-desc">{{item.desc}}</text>
+      </view>
+      <text class="tool-go">打开 ›</text>
+    </view>
+  </view>
+</view>

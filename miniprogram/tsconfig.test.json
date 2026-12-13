@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "outDir": ".tmp-test",
+    "rootDir": ".",
+    "types": ["node"]
+  },
+  "include": [
+    "utils/**/*.ts",
+    "tests/**/*.ts"
+  ]
+}

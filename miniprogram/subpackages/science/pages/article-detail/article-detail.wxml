@@ -1,0 +1,92 @@
+<view wx:if="{{article}}" class="page-container">
+  <view class="card">
+    <view class="section-header">
+      <text class="badge badge-herb">{{typeLabel}}</text>
+      <text class="badge badge-muted">科学食研室 · 已审校</text>
+    </view>
+    <text class="art-title">{{article.title}}</text>
+
+    <view class="conclusion-box">
+      <text class="conclusion-label">一句话结论</text>
+      <text class="conclusion-text">{{article.one_line_conclusion}}</text>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="sec-block">
+      <text class="sec-title">🔬 背后科学原理</text>
+      <text class="sec-body">{{article.scientific_principle}}</text>
+    </view>
+
+    <view class="divider"></view>
+
+    <view class="sec-block">
+      <text class="sec-title">✅ 正确操作方法</text>
+      <text class="sec-body">{{article.correct_method}}</text>
+    </view>
+
+    <view wx:if="{{article.exceptions_and_limits}}" class="divider"></view>
+    <view wx:if="{{article.exceptions_and_limits}}" class="sec-block">
+      <text class="sec-title">⚠️ 适用条件与例外</text>
+      <text class="sec-body warn">{{article.exceptions_and_limits}}</text>
+    </view>
+
+    <view wx:if="{{article.source_reference}}" class="ref-line">
+      参考依据：{{article.source_reference}}
+    </view>
+  </view>
+
+  <!-- Related Entities -->
+  <view
+    wx:if="{{article.related_ingredients.length > 0 || article.related_recipes.length > 0}}"
+    class="card"
+  >
+    <text class="section-title">关联食材与菜谱</text>
+    <view class="rel-tags">
+      <view
+        wx:for="{{article.related_ingredients}}"
+        wx:key="id"
+        class="pill"
+        data-id="{{item.id}}"
+        bindtap="onOpenIngredient"
+      >
+        食材：{{item.name}} ›
+      </view>
+      <view
+        wx:for="{{article.related_recipes}}"
+        wx:key="recipe_id"
+        class="pill"
+        data-id="{{item.recipe_id}}"
+        bindtap="onOpenRecipe"
+      >
+        菜谱：{{item.title}} ›
+      </view>
+    </view>
+  </view>
+
+  <!-- Follow-up Q&A -->
+  <view class="card">
+    <view class="section-header">
+      <text class="section-title">还有疑问？继续追问小方</text>
+      <text class="muted-text" bindtap="onFavoriteArticle">收藏卡片 ☆</text>
+    </view>
+    <view class="ask-row">
+      <input
+        class="ask-input"
+        placeholder="例如：家里没有料酒用啤酒行吗？"
+        value="{{question}}"
+        bindinput="onQuestionInput"
+      />
+      <button class="btn-primary ask-btn" loading="{{asking}}" bindtap="onAskQuestion">提问</button>
+    </view>
+
+    <view wx:if="{{answerMarkdown}}" class="answer-box">
+      <text class="badge badge-terracotta">
+        {{answerSource === 'rag_llm' ? '小方 AI 解答' : '科学库解答'}}
+      </text>
+      <text class="answer-text">{{answerMarkdown}}</text>
+      <ai-disclaimer />
+    </view>
+  </view>
+</view>
+<view wx:else class="empty-state">加载科普文章中...</view>

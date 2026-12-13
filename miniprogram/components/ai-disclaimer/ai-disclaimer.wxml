@@ -1,0 +1,6 @@
+<view class="disclaimer-box">
+  <text class="disclaimer-text">{{text}}</text>
+  <text wx:if="{{showSafetyTip}}" class="safety-text">
+    AI 无法识别食材变质或隐藏交叉过敏风险，烹饪前请人工核验食材新鲜度与配料表。
+  </text>
+</view>

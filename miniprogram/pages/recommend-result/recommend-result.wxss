@@ -1,0 +1,83 @@
+.degraded-banner {
+  padding: 16rpx 20rpx;
+  border-radius: 14rpx;
+  background-color: #FEF3C7;
+  color: #92400E;
+  font-size: 24rpx;
+  margin-bottom: 20rpx;
+}
+
+.cache-banner {
+  padding: 14rpx 20rpx;
+  border-radius: 14rpx;
+  background-color: #E9F4EE;
+  color: #3B7A57;
+  font-size: 24rpx;
+  margin-bottom: 20rpx;
+}
+
+.plan-title {
+  display: block;
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #2B241E;
+  margin-bottom: 8rpx;
+}
+
+.plan-reason {
+  display: block;
+  font-size: 25rpx;
+  color: #5C5046;
+  margin-bottom: 16rpx;
+}
+
+.time-est {
+  font-size: 24rpx;
+  font-weight: 600;
+  color: #3B7A57;
+}
+
+.extra-box {
+  background-color: #FFF7ED;
+  border: 1rpx solid #FDE68A;
+  border-radius: 12rpx;
+  padding: 14rpx 18rpx;
+  margin-bottom: 16rpx;
+}
+
+.extra-title {
+  font-size: 24rpx;
+  font-weight: 600;
+  color: #B45309;
+  display: block;
+  margin-bottom: 6rpx;
+}
+
+.extra-item {
+  font-size: 23rpx;
+  color: #78350F;
+  margin-bottom: 4rpx;
+}
+
+.extra-name {
+  font-weight: 600;
+}
+
+.recipe-list {
+  margin-top: 8rpx;
+}
+
+.plan-actions {
+  margin-top: 12rpx;
+}
+
+.action-main {
+  width: 100%;
+  font-size: 28rpx;
+  padding: 18rpx 24rpx;
+}
+
+.fav-plan-btn {
+  width: 100%;
+  margin-top: 8rpx;
+}

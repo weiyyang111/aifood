@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "并行做饭顺序",
+  "usingComponents": {
+    "timer-floating-bar": "../../components/timer-floating-bar/timer-floating-bar",
+    "ai-disclaimer": "../../components/ai-disclaimer/ai-disclaimer"
+  }
+}
