@@ -149,7 +149,7 @@ async def recommend_by_ingredients(
                 "missing_ingredients": [m["name"] for m in c.missing_items],
                 "taste_tags": list(c.recipe.taste_tags or []),
             }
-            for c in candidates
+            for c in candidates[:10]
         ]
         messages = build_meal_plan_messages(
             compact_candidates,

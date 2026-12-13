@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from functools import lru_cache
+import os
 from pathlib import Path
 
 from pydantic_settings import BaseSettings, SettingsConfigDict
@@ -44,10 +45,22 @@ class Settings(BaseSettings):
 
     # LLM / Embedding Gateway
     LLM_API_KEY: str = ""
+    LLM_API_KEY_ENV: str = ""
     LLM_BASE_URL: str = ""
-    LLM_MODEL: str = "gpt-4o-mini"
-    LLM_TIMEOUT_SECONDS: float = 8.0
+    LLM_MODEL: str = "deepseek/deepseek-v4-flash"
+    LLM_TIMEOUT_SECONDS: float = 45.0
     EMBEDDING_MODEL: str = ""
+
+    @property
+    def resolved_llm_api_key(self) -> str:
+        """Resolve API key from LLM_API_KEY or indirect environment variable name LLM_API_KEY_ENV."""
+        direct = self.LLM_API_KEY.strip()
+        if direct:
+            return direct
+        env_name = self.LLM_API_KEY_ENV.strip()
+        if env_name:
+            return os.getenv(env_name, "").strip()
+        return ""
 
 
 @lru_cache(maxsize=1)
