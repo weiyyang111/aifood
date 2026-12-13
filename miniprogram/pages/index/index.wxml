@@ -1,0 +1,130 @@
+<view class="page-container">
+  <!-- Top Status Bar -->
+  <view class="top-bar">
+    <view>
+      <text class="brand-title">食有方</text>
+      <text class="brand-sub">家里有什么，就能做什么</text>
+    </view>
+    <view class="quota-pill tabular-num" bindtap="onGoAllergenSettings">
+      今日余 {{quotaRemaining === null ? '无限' : quotaRemaining}} 次 AI
+    </view>
+  </view>
+
+  <!-- Core Input Card -->
+  <view class="card">
+    <view class="section-header">
+      <text class="section-title">今天家里有什么食材？</text>
+    </view>
+
+    <ingredient-picker
+      selected="{{selectedIngredients}}"
+      quickPills="{{quickPills}}"
+      maxCount="{{12}}"
+      bind:change="onIngredientsChange"
+    />
+
+    <view class="divider"></view>
+
+    <!-- Pantry Toggle -->
+    <view class="pantry-row" bindtap="onTogglePantry">
+      <text class="pantry-label">默认家里已有基础调料（盐/生抽/油/葱姜蒜）</text>
+      <text class="pantry-status {{assumeCommonPantry ? 'on' : ''}}">
+        {{assumeCommonPantry ? '已勾选 ✓' : '未勾选'}}
+      </text>
+    </view>
+
+    <!-- Constraints -->
+    <view class="constraint-group">
+      <text class="constraint-title">就餐人数</text>
+      <view class="pill-row">
+        <view
+          wx:for="{{servingOptions}}"
+          wx:key="*this"
+          class="pill {{servings === item ? 'pill-active' : ''}}"
+          data-val="{{item}}"
+          bindtap="onSelectServings"
+        >
+          {{item === 5 ? '5人以上' : item + '人'}}
+        </view>
+      </view>
+    </view>
+
+    <view class="constraint-group">
+      <text class="constraint-title">时间上限</text>
+      <view class="pill-row">
+        <view
+          wx:for="{{timeOptions}}"
+          wx:key="value"
+          class="pill {{maxMinutes === item.value ? 'pill-active' : ''}}"
+          data-val="{{item.value}}"
+          bindtap="onSelectMaxMinutes"
+        >
+          {{item.label}}
+        </view>
+      </view>
+    </view>
+
+    <view class="constraint-group">
+      <text class="constraint-title">厨房灶具</text>
+      <view class="pill-row">
+        <view
+          wx:for="{{stoveOptions}}"
+          wx:key="value"
+          class="pill {{stoveCount === item.value ? 'pill-active' : ''}}"
+          data-val="{{item.value}}"
+          bindtap="onSelectStove"
+        >
+          {{item.label}}
+        </view>
+      </view>
+    </view>
+
+    <view class="allergen-bar" bindtap="onGoAllergenSettings">
+      <text class="allergen-label">过敏原硬过滤：{{allergenDisplay}}</text>
+      <text class="allergen-edit">修改 ›</text>
+    </view>
+
+    <button
+      class="btn-primary submit-btn"
+      loading="{{submitting}}"
+      disabled="{{submitting}}"
+      bindtap="onTapSubmitBtn"
+    >
+      {{submitting ? '正在搭配方案...' : '生成 3 套推荐方案'}}
+    </button>
+  </view>
+
+  <!-- 4 Quick Entrances -->
+  <view class="quick-entries">
+    <view class="entry-card" bindtap="onGoScene">
+      <text class="entry-icon">🍽</text>
+      <text class="entry-name">今天吃什么</text>
+      <text class="entry-desc">10大场景直选</text>
+    </view>
+    <view class="entry-card" bindtap="onGoDemoSchedule">
+      <text class="entry-icon">⏱</text>
+      <text class="entry-name">做饭顺序</text>
+      <text class="entry-desc">多灶并行不手忙</text>
+    </view>
+    <view class="entry-card" bindtap="onGoLibraryScience">
+      <text class="entry-icon">🔬</text>
+      <text class="entry-name">厨房科学</text>
+      <text class="entry-desc">讲透原理防翻车</text>
+    </view>
+    <view class="entry-card" bindtap="onGoTools">
+      <text class="entry-icon">🧮</text>
+      <text class="entry-name">实用工具箱</text>
+      <text class="entry-desc">料汁腌肉蒸蛋算</text>
+    </view>
+  </view>
+
+  <!-- Daily Kitchen Science Spotlight -->
+  <view wx:if="{{spotlightArticle}}" class="card spotlight-card" bindtap="onOpenSpotlightArticle">
+    <view class="section-header">
+      <text class="badge badge-herb">科学食研室 · 已审校</text>
+      <text class="muted-text">阅读科普 ›</text>
+    </view>
+    <text class="spotlight-title">{{spotlightArticle.title}}</text>
+    <text class="spotlight-summary">{{spotlightArticle.one_line_conclusion}}</text>
+  </view>
+</view>

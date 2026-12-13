@@ -1,0 +1,165 @@
+<view wx:if="{{recipe}}" class="page-container-with-bar">
+  <!-- Header Card -->
+  <view class="card">
+    <view class="section-header">
+      <text class="badge badge-herb">{{roleLabel}}</text>
+      <text class="muted-text tabular-num">
+        备菜 {{recipe.prep_time_min}} 分 + 烹饪 {{recipe.cook_time_min}} 分
+      </text>
+    </view>
+    <text class="recipe-title">{{recipe.title}}</text>
+    <text wx:if="{{recipe.subtitle}}" class="recipe-sub">{{recipe.subtitle}}</text>
+
+    <view wx:if="{{recipe.taste_tags.length > 0}}" class="tags-row">
+      <text wx:for="{{recipe.taste_tags}}" wx:key="*this" class="badge badge-muted">
+        {{item}}
+      </text>
+    </view>
+
+    <!-- Dynamic Serving Scaler (L0 local calculation) -->
+    <view class="divider"></view>
+    <view class="serving-bar">
+      <text class="serving-label">按人数换算分量</text>
+      <view class="serving-pills">
+        <view
+          wx:for="{{servingOptions}}"
+          wx:key="*this"
+          class="pill {{targetServings === item ? 'pill-active' : ''}}"
+          data-val="{{item}}"
+          bindtap="onSelectServings"
+        >
+          {{item}}人份
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- Ingredients List -->
+  <view class="card">
+    <view class="section-header">
+      <text class="section-title">食材清单</text>
+      <text class="muted-text">调味已按 {{targetServings}} 人非线性校准</text>
+    </view>
+
+    <view wx:if="{{mainIngredients.length > 0}}" class="ing-group">
+      <text class="group-label">主料</text>
+      <view wx:for="{{mainIngredients}}" wx:key="ingredient_id" class="ing-row">
+        <text class="ing-name">{{item.name}}</text>
+        <text class="ing-amt tabular-num">{{item.amount_text}}</text>
+      </view>
+    </view>
+
+    <view wx:if="{{subIngredients.length > 0}}" class="ing-group">
+      <text class="group-label">辅料</text>
+      <view wx:for="{{subIngredients}}" wx:key="ingredient_id" class="ing-row">
+        <text class="ing-name">{{item.name}}{{item.is_optional ? '（可选）' : ''}}</text>
+        <text class="ing-amt tabular-num">{{item.amount_text}}</text>
+      </view>
+    </view>
+
+    <view wx:if="{{seasoningIngredients.length > 0}}" class="ing-group">
+      <text class="group-label">调味料</text>
+      <view wx:for="{{seasoningIngredients}}" wx:key="ingredient_id" class="ing-row">
+        <text class="ing-name">{{item.name}}{{item.is_optional ? '（可选）' : ''}}</text>
+        <text class="ing-amt tabular-num">{{item.amount_text}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- Three Signature Buttons -->
+  <view class="card">
+    <view class="section-header">
+      <text class="section-title">小方实验室 · 问问看</text>
+      <text class="muted-text">优先查库不扣配额</text>
+    </view>
+    <view class="three-btns">
+      <view class="feature-btn" bindtap="onAskWhyPairing">为什么这样搭配？</view>
+      <view class="feature-btn" bindtap="onOpenMissingPicker">缺食材怎么办？</view>
+      <view class="feature-btn accent" bindtap="onAskHowBetter">怎样做得更好吃？</view>
+    </view>
+  </view>
+
+  <!-- Steps -->
+  <view class="card">
+    <view class="section-header">
+      <text class="section-title">分步做法</text>
+    </view>
+    <view wx:for="{{recipe.steps}}" wx:key="step_no" class="step-row">
+      <view class="step-num tabular-num">{{item.step_no}}</view>
+      <view class="step-body">
+        <view class="step-meta">
+          <text class="badge badge-muted tabular-num">{{item.duration_min}} 分钟</text>
+          <text wx:if="{{item.heat}}" class="badge badge-terracotta">{{item.heat}}</text>
+        </view>
+        <text class="step-text">{{item.action}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- Success Keys & Pitfalls -->
+  <view class="card">
+    <view wx:if="{{recipe.success_keys.length > 0}}" class="tips-block">
+      <text class="section-title">✅ 关键操作（不翻车秘诀）</text>
+      <text wx:for="{{recipe.success_keys}}" wx:key="*this" class="tip-line">· {{item}}</text>
+    </view>
+    <view wx:if="{{recipe.pitfalls.length > 0}}" class="tips-block">
+      <text class="section-title">⚠️ 容易失败的原因</text>
+      <text wx:for="{{recipe.pitfalls}}" wx:key="*this" class="tip-line warn">· {{item}}</text>
+    </view>
+  </view>
+
+  <!-- Fixed Bottom Bar -->
+  <view class="bottom-bar">
+    <button class="btn-secondary bottom-fav" bindtap="onToggleFavorite">
+      {{favorited ? '已收藏 ★' : '收藏菜谱 ☆'}}
+    </button>
+    <button class="btn-primary bottom-schedule" bindtap="onGoSchedule">
+      查看做饭时间线
+    </button>
+  </view>
+
+  <!-- Missing Ingredient Picker Modal -->
+  <view wx:if="{{showMissingPicker}}" class="modal-mask">
+    <view class="modal-card">
+      <view class="section-header">
+        <text class="section-title">家里缺了哪样食材？</text>
+        <text class="muted-text" bindtap="onCloseMissingPicker">关闭</text>
+      </view>
+      <view class="missing-list">
+        <view
+          wx:for="{{recipe.ingredients}}"
+          wx:key="ingredient_id"
+          class="pill"
+          data-id="{{item.ingredient_id}}"
+          bindtap="onPickMissingIngredient"
+        >
+          {{item.name}}
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- Ask Answer Sheet -->
+  <view wx:if="{{askResult}}" class="modal-mask">
+    <view class="modal-card">
+      <view class="section-header">
+        <text class="badge {{askResult.source === 'db' ? 'badge-herb' : 'badge-terracotta'}}">
+          {{askResult.source === 'db' ? '知识库直出 · 不耗次数' : askResult.source === 'rag_llm' ? '小方 AI 解答' : '知识库进阶要点'}}
+        </text>
+        <text class="muted-text" bindtap="onCloseAskResult">关闭</text>
+      </view>
+      <text class="ask-title">{{askResult.answer_title}}</text>
+      <text class="ask-body">{{askResult.answer_markdown}}</text>
+
+      <view wx:if="{{askResult.substitutions.length > 0}}" class="sub-cards">
+        <view wx:for="{{askResult.substitutions}}" wx:key="name" class="sub-item">
+          <text class="sub-name">{{item.name}}（{{item.ratio_hint}}）</text>
+          <text class="sub-impact">{{item.flavor_impact}}</text>
+        </view>
+      </view>
+
+      <ai-disclaimer wx:if="{{askResult.source !== 'db'}}" />
+    </view>
+  </view>
+</view>
+<view wx:else class="empty-state">加载菜谱详情中...</view>

@@ -1,0 +1,97 @@
+.art-title {
+  display: block;
+  font-size: 36rpx;
+  font-weight: 700;
+  color: #2B241E;
+  margin-bottom: 18rpx;
+}
+
+.conclusion-box {
+  background-color: #E9F4EE;
+  border-radius: 14rpx;
+  padding: 18rpx 20rpx;
+}
+
+.conclusion-label {
+  display: block;
+  font-size: 22rpx;
+  font-weight: 600;
+  color: #3B7A57;
+  margin-bottom: 6rpx;
+}
+
+.conclusion-text {
+  display: block;
+  font-size: 27rpx;
+  font-weight: 500;
+  color: #1F4E35;
+  line-height: 1.6;
+}
+
+.sec-title {
+  display: block;
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #2B241E;
+  margin-bottom: 10rpx;
+}
+
+.sec-body {
+  display: block;
+  font-size: 26rpx;
+  color: #463B32;
+  line-height: 1.7;
+}
+
+.sec-body.warn {
+  color: #B45309;
+}
+
+.ref-line {
+  margin-top: 20rpx;
+  font-size: 22rpx;
+  color: #7C6F64;
+}
+
+.rel-tags {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 14rpx;
+}
+
+.ask-row {
+  display: flex;
+  gap: 12rpx;
+  align-items: center;
+}
+
+.ask-input {
+  flex: 1;
+  background-color: #FBF9F5;
+  border: 1rpx solid #E5DDD0;
+  border-radius: 999rpx;
+  padding: 14rpx 20rpx;
+  font-size: 26rpx;
+}
+
+.ask-btn {
+  padding: 14rpx 28rpx;
+  font-size: 26rpx;
+}
+
+.answer-box {
+  margin-top: 20rpx;
+  padding: 18rpx;
+  border-radius: 14rpx;
+  background-color: #FBF9F5;
+  border: 1rpx solid #EFE9DF;
+}
+
+.answer-text {
+  display: block;
+  margin-top: 10rpx;
+  font-size: 26rpx;
+  color: #2B241E;
+  line-height: 1.65;
+  white-space: pre-wrap;
+}

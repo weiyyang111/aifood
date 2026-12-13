@@ -1,0 +1,126 @@
+import { API_BASE_URL, ERR_CODES, STORAGE_KEYS } from "./config";
+
+export interface ApiEnvelope<T> {
+  code: number;
+  message: string;
+  data: T;
+  request_id: string;
+}
+
+export class ApiError extends Error {
+  code: number;
+  httpStatus: number;
+  data: unknown;
+  requestId: string;
+
+  constructor(
+    code: number,
+    message: string,
+    httpStatus = 400,
+    data: unknown = null,
+    requestId = ""
+  ) {
+    super(message);
+    this.name = "ApiError";
+    this.code = code;
+    this.httpStatus = httpStatus;
+    this.data = data;
+    this.requestId = requestId;
+  }
+}
+
+export interface RequestOptions {
+  url: string;
+  method?: "GET" | "POST" | "PUT" | "DELETE";
+  data?: Record<string, unknown>;
+  skipAuthRetry?: boolean;
+  timeout?: number;
+}
+
+type ReloginFn = () => Promise<string>;
+
+let reloginHandler: ReloginFn | null = null;
+let refreshPromise: Promise<string> | null = null;
+
+export function setReloginHandler(fn: ReloginFn): void {
+  reloginHandler = fn;
+}
+
+function getFreshToken(): Promise<string> {
+  if (!reloginHandler) {
+    return Promise.reject(new ApiError(ERR_CODES.UNAUTHORIZED, "未注册登录处理器", 401));
+  }
+  if (!refreshPromise) {
+    refreshPromise = reloginHandler().finally(() => {
+      refreshPromise = null;
+    });
+  }
+  return refreshPromise;
+}
+
+function rawWxRequest<T>(options: RequestOptions, token: string): Promise<ApiEnvelope<T>> {
+  const fullUrl = options.url.startsWith("http")
+    ? options.url
+    : `${API_BASE_URL}${options.url.startsWith("/") ? "" : "/"}${options.url}`;
+
+  const headers: Record<string, string> = {
+    "Content-Type": "application/json",
+  };
+  if (token) {
+    headers.Authorization = `Bearer ${token}`;
+  }
+
+  return new Promise((resolve, reject) => {
+    wx.request({
+      url: fullUrl,
+      method: options.method || "GET",
+      data: options.data,
+      header: headers,
+      timeout: options.timeout ?? 15000,
+      success(res) {
+        const body = res.data as Partial<ApiEnvelope<T>> | undefined;
+        const code = typeof body?.code === "number" ? body.code : res.statusCode >= 400 ? res.statusCode : 0;
+        const msg = body?.message || (res.statusCode >= 400 ? "请求失败" : "ok");
+        const reqId = body?.request_id || "";
+
+        if (res.statusCode === 401 || code === ERR_CODES.UNAUTHORIZED) {
+          reject(new ApiError(ERR_CODES.UNAUTHORIZED, msg, 401, body?.data ?? null, reqId));
+          return;
+        }
+        if (res.statusCode >= 400 || code !== 0) {
+          reject(new ApiError(code, msg, res.statusCode, body?.data ?? null, reqId));
+          return;
+        }
+        resolve({
+          code: 0,
+          message: msg,
+          data: body?.data as T,
+          request_id: reqId,
+        });
+      },
+      fail(err) {
+        reject(new ApiError(-1, err.errMsg || "网络请求失败，请检查后端服务是否启动", 0));
+      },
+    });
+  });
+}
+
+export async function request<T>(options: RequestOptions): Promise<T> {
+  const token = String(wx.getStorageSync(STORAGE_KEYS.ACCESS_TOKEN) || "");
+  try {
+    const res = await rawWxRequest<T>(options, token);
+    return res.data;
+  } catch (err) {
+    if (
+      err instanceof ApiError &&
+      err.code === ERR_CODES.UNAUTHORIZED &&
+      !options.skipAuthRetry &&
+      reloginHandler
+    ) {
+      const freshToken = await getFreshToken();
+      const retryRes = await rawWxRequest<T>(options, freshToken);
+      return retryRes.data;
+    }
+    throw err;
+  }
+}

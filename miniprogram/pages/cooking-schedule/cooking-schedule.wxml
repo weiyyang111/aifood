@@ -1,0 +1,136 @@
+<view class="page-container-with-bar">
+  <!-- Instant Re-arrange Bar -->
+  <view class="card control-bar">
+    <view class="stove-tabs">
+      <view
+        class="pill {{stoveCount === 2 ? 'pill-active' : ''}}"
+        data-count="2"
+        bindtap="onSwitchStove"
+      >
+        双灶并行
+      </view>
+      <view
+        class="pill {{stoveCount === 1 ? 'pill-active' : ''}}"
+        data-count="1"
+        bindtap="onSwitchStove"
+      >
+        单灶顺序
+      </view>
+    </view>
+    <view class="rice-toggle" bindtap="onToggleRice">
+      <text class="rice-text">{{cookRice ? '🍚 含煮米饭 ✓' : '🍚 含煮米饭'}}</text>
+    </view>
+  </view>
+
+  <!-- Summary Banner -->
+  <view class="summary-card">
+    <view class="summary-col">
+      <text class="summary-label">串行原需</text>
+      <text class="summary-val muted tabular-num">{{serialMinutes}} 分钟</text>
+    </view>
+    <view class="summary-arrow">→</view>
+    <view class="summary-col">
+      <text class="summary-label">并行统筹</text>
+      <text class="summary-val accent tabular-num">{{parallelMinutes}} 分钟</text>
+    </view>
+    <view class="saved-badge tabular-num">省时 {{savedMinutes}} 分钟</view>
+  </view>
+
+  <view wx:if="{{loading}}" class="empty-state">正在智能排程无冲突时间线...</view>
+
+  <!-- Timeline Steps -->
+  <view wx:for="{{timelineSteps}}" wx:key="step_id" class="card step-card">
+    <view class="step-top">
+      <view class="step-left">
+        <text class="step-time tabular-num">{{item.start_min}}:00 - {{item.end_min}}:00</text>
+        <text class="station-tag {{item.stationClass}}">{{item.station_label}}</text>
+      </view>
+      <text
+        wx:if="{{item.recipe_id > 0}}"
+        class="recipe-link"
+        data-recipe-id="{{item.recipe_id}}"
+        bindtap="onOpenRecipe"
+      >
+        {{item.recipe_title}} ›
+      </text>
+      <text wx:else class="recipe-name-plain">{{item.recipe_title}}</text>
+    </view>
+
+    <text class="step-instruction">{{item.instruction}}</text>
+
+    <view class="step-footer">
+      <text class="muted-text tabular-num">本步耗时约 {{item.timerMinutes}} 分钟</text>
+      <view
+        wx:if="{{item.need_timer || item.duration_sec > 0}}"
+        class="timer-btn"
+        data-index="{{index}}"
+        bindtap="onStartStepTimer"
+      >
+        ⏱ 开始计时
+      </view>
+    </view>
+  </view>
+
+  <!-- Completion Feedback CTA -->
+  <button class="btn-primary finish-btn" bindtap="onOpenFeedback">
+    我做好了，记录这次体验
+  </button>
+
+  <ai-disclaimer showSafetyTip="{{true}}" />
+
+  <!-- Feedback Drawer / Modal -->
+  <view wx:if="{{showFeedbackModal}}" class="modal-mask">
+    <view class="modal-card">
+      <view class="section-header">
+        <text class="section-title">这顿饭做得怎么样？</text>
+        <text class="muted-text" bindtap="onCloseFeedback">关闭</text>
+      </view>
+
+      <view class="rating-grid">
+        <view
+          wx:for="{{ratingTags}}"
+          wx:key="code"
+          class="pill {{selectedRating === item.code ? 'pill-active' : ''}}"
+          data-code="{{item.code}}"
+          bindtap="onSelectRating"
+        >
+          {{item.label}}
+        </view>
+      </view>
+
+      <view class="field-row">
+        <text class="field-label">实际总耗时（分钟）</text>
+        <input
+          class="field-input tabular-num"
+          type="number"
+          value="{{actualMinutesInput}}"
+          bindinput="onActualMinutesInput"
+          placeholder="例如 25"
+        />
+      </view>
+
+      <textarea
+        class="note-input"
+        placeholder="记一句下回微调备忘（例如：少放半勺盐 / 孩子很爱吃）"
+        maxlength="240"
+        value="{{feedbackNote}}"
+        bindinput="onNoteInput"
+      />
+
+      <button
+        class="btn-primary submit-fb-btn"
+        loading="{{submittingFeedback}}"
+        bindtap="onSubmitFeedback"
+      >
+        保存反馈记录
+      </button>
+    </view>
+  </view>
+
+  <timer-floating-bar
+    timers="{{timers}}"
+    bind:pause="onPauseTimer"
+    bind:resume="onResumeTimer"
+    bind:remove="onRemoveTimer"
+  />
+</view>

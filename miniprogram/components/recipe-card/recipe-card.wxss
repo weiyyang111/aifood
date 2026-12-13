@@ -1,0 +1,64 @@
+.recipe-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18rpx 20rpx;
+  border-radius: 16rpx;
+  background-color: #FBF9F5;
+  border: 1rpx solid #EFE9DF;
+  margin-bottom: 14rpx;
+}
+
+.rc-left {
+  flex: 1;
+  min-width: 0;
+  padding-right: 16rpx;
+}
+
+.rc-top {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+  margin-bottom: 6rpx;
+}
+
+.role-badge {
+  font-size: 20rpx;
+  padding: 2rpx 12rpx;
+  border-radius: 6rpx;
+  background-color: #E9F4EE;
+  color: #3B7A57;
+  font-weight: 500;
+}
+
+.rc-time {
+  font-size: 22rpx;
+  color: #7C6F64;
+}
+
+.rc-title {
+  display: block;
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #2B241E;
+}
+
+.rc-right {
+  display: flex;
+  align-items: center;
+  gap: 14rpx;
+}
+
+.swap-btn {
+  padding: 8rpx 18rpx;
+  border-radius: 999rpx;
+  background-color: #FFF5F0;
+  color: #C85A32;
+  border: 1rpx solid #F0C4B3;
+  font-size: 22rpx;
+}
+
+.arrow {
+  font-size: 24rpx;
+  color: #C85A32;
+}

@@ -1,0 +1,42 @@
+<view class="page-container">
+  <view class="card">
+    <view class="section-header">
+      <text class="section-title">选一个今天的生活场景</text>
+      <text class="badge badge-herb">不扣 AI 次数</text>
+    </view>
+    <view class="scene-grid">
+      <view
+        wx:for="{{scenes}}"
+        wx:key="code"
+        class="scene-chip {{selectedScene === item.code ? 'scene-chip-active' : ''}}"
+        data-code="{{item.code}}"
+        bindtap="onSelectScene"
+      >
+        <text class="scene-name">{{item.label}}</text>
+        <text class="scene-sub">{{item.sub}}</text>
+      </view>
+    </view>
+  </view>
+
+  <view wx:if="{{recipes.length > 0}}" class="card">
+    <view class="section-header">
+      <text class="section-title">{{sceneTitle}}</text>
+      <text class="muted-text tabular-num">约 {{estimatedMinutes}} 分钟</text>
+    </view>
+
+    <recipe-card
+      wx:for="{{recipes}}"
+      wx:key="recipe_id"
+      recipe="{{item}}"
+      showSwap="{{true}}"
+      bind:tapcard="onTapRecipe"
+      bind:swap="onSwapDish"
+    />
+
+    <view class="scene-actions">
+      <button class="btn-secondary act-btn" bindtap="onSwapTable">换一桌</button>
+      <button class="btn-primary act-btn main" bindtap="onGoSchedule">查看做饭顺序</button>
+    </view>
+    <button class="share-btn" open-type="share">分享给家人确认菜单</button>
+  </view>
+</view>

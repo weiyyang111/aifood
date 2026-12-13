@@ -1,0 +1,33 @@
+<view wx:if="{{displayTimers.length > 0}}" class="floating-bar">
+  <view class="bar-header">
+    <text class="bar-title">⏱ 进行中的厨房计时（{{displayTimers.length}}）</text>
+  </view>
+  <scroll-view scroll-x class="timer-scroll">
+    <view class="timer-list">
+      <view
+        wx:for="{{displayTimers}}"
+        wx:key="id"
+        class="timer-chip {{item.status === 'finished' ? 'timer-done' : ''}}"
+      >
+        <view class="timer-meta">
+          <text class="timer-label">{{item.label}}</text>
+          <text class="timer-clock tabular-num">
+            {{item.status === 'finished' ? '时间到!' : item.formattedRemaining}}
+          </text>
+        </view>
+        <view class="timer-ops">
+          <text
+            wx:if="{{item.status !== 'finished'}}"
+            class="op-btn"
+            data-id="{{item.id}}"
+            data-status="{{item.status}}"
+            bindtap="onTogglePause"
+          >
+            {{item.status === 'running' ? '暂停' : '继续'}}
+          </text>
+          <text class="op-btn close" data-id="{{item.id}}" bindtap="onRemove">✕</text>
+        </view>
+      </view>
+    </view>
+  </scroll-view>
+</view>

@@ -1,0 +1,29 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "types": ["miniprogram-api-typings"],
+    "baseUrl": "."
+  },
+  "include": [
+    "app.ts",
+    "services/**/*.ts",
+    "utils/**/*.ts",
+    "components/**/*.ts",
+    "pages/**/*.ts",
+    "subpackages/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "tests",
+    "scripts",
+    ".tmp-test"
+  ]
+}

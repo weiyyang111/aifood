@@ -1,0 +1,84 @@
+<view class="page-container">
+  <view class="card">
+    <view class="section-header">
+      <text class="section-title">过敏原硬过滤（安全红线）</text>
+      <text class="badge badge-danger">100% 强制排除</text>
+    </view>
+    <text class="muted-text desc-line">
+      勾选过敏原后，首页推荐与场景推荐将从数据库底层硬隔离所有含相关成分的菜谱。
+    </text>
+
+    <view class="allergen-grid">
+      <view
+        wx:for="{{allergenChoices}}"
+        wx:key="code"
+        class="pill {{item.selected ? 'pill-active' : ''}}"
+        data-code="{{item.code}}"
+        bindtap="onToggleAllergen"
+      >
+        {{item.label}}{{item.selected ? ' ✓' : ''}}
+      </view>
+    </view>
+  </view>
+
+  <view class="card">
+    <view class="section-header">
+      <text class="section-title">默认厨房配置</text>
+    </view>
+
+    <view class="pref-group">
+      <text class="pref-label">默认就餐人数</text>
+      <view class="pill-row">
+        <view
+          wx:for="{{servingOptions}}"
+          wx:key="*this"
+          class="pill {{defaultServings === item ? 'pill-active' : ''}}"
+          data-val="{{item}}"
+          bindtap="onSelectServings"
+        >
+          {{item}}人
+        </view>
+      </view>
+    </view>
+
+    <view class="pref-group">
+      <text class="pref-label">常用灶具数量</text>
+      <view class="pill-row">
+        <view
+          class="pill {{defaultStoveCount === 2 ? 'pill-active' : ''}}"
+          data-val="2"
+          bindtap="onSelectStove"
+        >
+          双灶
+        </view>
+        <view
+          class="pill {{defaultStoveCount === 1 ? 'pill-active' : ''}}"
+          data-val="1"
+          bindtap="onSelectStove"
+        >
+          单灶
+        </view>
+      </view>
+    </view>
+
+    <view class="switch-row" bindtap="onToggleRiceCooker">
+      <text class="pref-label">家有电饭煲（参与做饭顺序协同）</text>
+      <text class="switch-val">{{hasRiceCooker ? '已开启 ✓' : '未开启'}}</text>
+    </view>
+
+    <button class="btn-primary save-btn" loading="{{saving}}" bindtap="onSavePreferences">
+      保存个人厨房偏好
+    </button>
+  </view>
+
+  <!-- Phase 3 Preview Card -->
+  <view class="card preview-card">
+    <view class="section-header">
+      <text class="section-title">家庭管家（三期敬请期待）</text>
+      <text class="badge badge-muted">Phase 3 预留</text>
+    </view>
+    <text class="preview-desc">
+      即将支持最多 6 位家庭成员档案（宝宝辅食/老人软烂/控辣忌口兼容）与智能冰箱库存记忆。
+    </text>
+  </view>
+</view>

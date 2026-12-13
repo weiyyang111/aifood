@@ -1,0 +1,22 @@
+.disclaimer-box {
+  margin-top: 24rpx;
+  padding: 18rpx 20rpx;
+  border-radius: 14rpx;
+  background-color: #F4EFE6;
+  text-align: center;
+}
+
+.disclaimer-text {
+  display: block;
+  font-size: 22rpx;
+  color: #7C6F64;
+  line-height: 1.5;
+}
+
+.safety-text {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 22rpx;
+  color: #B45309;
+  line-height: 1.5;
+}

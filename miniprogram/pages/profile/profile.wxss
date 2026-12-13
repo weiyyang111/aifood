@@ -1,0 +1,98 @@
+.profile-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.user-name {
+  display: block;
+  font-size: 34rpx;
+  font-weight: 700;
+  color: #2B241E;
+}
+
+.quota-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14rpx;
+}
+
+.quota-box {
+  background-color: #FBF9F5;
+  border: 1rpx solid #EFE9DF;
+  border-radius: 16rpx;
+  padding: 18rpx 12rpx;
+  text-align: center;
+}
+
+.quota-num {
+  display: block;
+  font-size: 36rpx;
+  font-weight: 700;
+  color: #C85A32;
+}
+
+.quota-name {
+  display: block;
+  font-size: 22rpx;
+  color: #7C6F64;
+  margin-top: 6rpx;
+}
+
+.fav-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16rpx 0;
+  border-bottom: 1rpx solid #F4EFE6;
+}
+
+.fav-row:last-child {
+  border-bottom: none;
+}
+
+.fav-left {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+  flex: 1;
+}
+
+.fav-title {
+  font-size: 27rpx;
+  color: #2B241E;
+}
+
+.del-btn {
+  font-size: 24rpx;
+  color: #7C6F64;
+  padding-left: 16rpx;
+}
+
+.fb-row {
+  padding: 14rpx 0;
+  border-bottom: 1rpx solid #F4EFE6;
+}
+
+.fb-row:last-child {
+  border-bottom: none;
+}
+
+.fb-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.fb-tag {
+  font-size: 26rpx;
+  font-weight: 600;
+  color: #2B241E;
+}
+
+.fb-note {
+  display: block;
+  font-size: 24rpx;
+  color: #5C5046;
+  margin-top: 6rpx;
+}
