@@ -1,0 +1,28 @@
+# 虚拟环境与缓存
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# 密钥与本地环境配置
+.env
+*.key
+
+# 原始书籍与大文件 PDF
+*.pdf
+*.epub
+*.mobi
+
+# 提取文本、中间产物、数据库与向量（防止版权原文入库）
+01_raw/
+02_cleaned/
+03_chunks/
+04_structured/
+05_database/*.db
+05_database/*.db-*
+06_vector/
+07_review/*.xlsx
+07_review/*.png
+07_review/sample_scans/
+08_exports/
+checkpoint*.json

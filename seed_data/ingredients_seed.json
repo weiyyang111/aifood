@@ -1,0 +1,3288 @@
+[
+  {
+    "name": "西红柿",
+    "aliases": [
+      "番茄",
+      "洋柿子"
+    ],
+    "pinyin_abbr": "xhs",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": true,
+    "allergen_tag": null,
+    "avg_price_per_500g": 4.0,
+    "characteristics": "风味分布高度分层：外果壁集中了大部分糖分、谷氨酸等鲜味氨基酸和芳香物质；包裹籽粒的半液态果胶与浆汁中有机酸（柠檬酸、苹果酸）含量约为外果壁的两倍；表皮也富含香气分子。天然富含谷氨酸与脂溶性番茄红素。",
+    "selection_tips": "选择果蒂青翠完整、果身饱满微软且有沉甸感、带自然清香的沙瓤或粉果品种；避免硬如青石且颜色发白发青的未熟果。",
+    "storage_guide": {
+      "room_days": 5,
+      "fridge_days": 0,
+      "freezer_days": 30,
+      "tips": "完全成熟前的西红柿低于13°C极易受冻伤，果肉会变得粉烂无味；已熟透的西红柿冷藏也会让产香酵素失活、风味变淡。建议常温阴凉存放；若已冷藏过，食用前可提前在室温回温1~2天以部分恢复香气。"
+    },
+    "prep_guide": "做炒菜或浓汤时无需盲目丢弃含籽的果胶浆汁（否则酸味与鲜度会失衡）；若嫌带皮口感粗糙，可用沸水烫15秒去皮后保留全部果胶浆汁下锅。",
+    "cooking_science": "西红柿中的柠檬酸与苹果酸不易挥发，炖煮浓缩时酸味会留在锅中；切碎或压泥后若想熬出浓稠番茄汁，建议直接中大火快速煮沸使果胶酶失活，从而保留完整长链果胶来增稠（若长时间温热浸泡反而会让酵素把果胶切碎变稀）。番茄红素为脂溶性，与油脂同炒更利于风味融合与吸收。",
+    "common_pitfalls": "1. 把未完全熟透的西红柿长期放进冰箱冷藏，导致失去番茄香气且果肉发粉；2. 炒番茄时把中间带籽浆汁全部挖掉，导致成菜只有甜味缺乏酸香层次；3. 购买含钙质加固的罐头番茄丁来熬细腻浓酱，会因钙离子加固细胞壁而久煮不化。",
+    "recommended_methods": [
+      "炒",
+      "炖",
+      "煮汤",
+      "凉拌",
+      "熬酱"
+    ],
+    "review_status": "approved",
+    "safety_notes": "表皮破损渗水或出现霉斑的西红柿易滋生霉菌，建议整颗丢弃。",
+    "evidence_sources": [
+      {
+        "external_id": "vegetables_fruits_spices_grains-ch002-s0047",
+        "book": "食物与厨艺·蔬果香料谷物",
+        "chapter": "chapter 2"
+      },
+      {
+        "external_id": "vegetables_fruits_spices_grains-ch002-s0049",
+        "book": "食物与厨艺·蔬果香料谷物",
+        "chapter": "chapter 2"
+      },
+      {
+        "external_id": "dough_sauces_desserts_drinks-ch002-s0159",
+        "book": "食物与厨艺·面食酱料甜点饮料",
+        "chapter": "chapter 1"
+      },
+      {
+        "external_id": "dough_sauces_desserts_drinks-ch002-s0160",
+        "book": "食物与厨艺·面食酱料甜点饮料",
+        "chapter": "chapter 1"
+      }
+    ]
+  },
+  {
+    "name": "土豆",
+    "aliases": [
+      "马铃薯",
+      "洋芋"
+    ],
+    "pinyin_abbr": "td",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": true,
+    "allergen_tag": null,
+    "avg_price_per_500g": 2.5,
+    "characteristics": "地下块茎类蔬菜，干物质中淀粉占比高。按淀粉与水分比例可分为粉质型（干松蓬松，适合炖煮、烤制、做土豆泥）与蜡质型（含水量较高、煮后不易散，适合切丝清炒或凉拌）。煮熟的土豆比生土豆更香，部分源于挥发性香气物质以及维生素C带来的轻微抗氧化保护。",
+    "selection_tips": "挑选表皮光滑、芽眼浅、拿在手里硬实无发软皱缩的土豆；避开表皮发绿、已经出芽或带有明显黑斑伤痕的块茎。",
+    "storage_guide": {
+      "room_days": 14,
+      "fridge_days": 0,
+      "freezer_days": 0,
+      "tips": "应放在7~10°C的阴凉避光通风处保存。切忌直接放入普通冰箱冷藏室（低温会导致部分淀粉转化为还原糖，下锅煎炒或炸制时更容易提前焦黑并带出异味）；同时避免光照以免变绿产毒。"
+    },
+    "prep_guide": "切丝或切薄片后用冷水浸泡冲洗掉表面破损细胞释放出的游离淀粉，清炒时爽脆不粘锅；做土豆泥时宜轻柔压捣而非高速搅拌机猛打，以免打碎过多细胞壁释放黏稠糊化淀粉，最后拌入温牛奶与油脂更顺滑。",
+    "cooking_science": "加热过程中细胞内的淀粉粒吸水膨大并发生糊化，使粉质品种的细胞彼此分离呈绵密口感；干煎或烘烤时表层发生美拉德褐变反应，产生麦芽香和烘烤香气。另注意土豆熟食冷藏超过2天或长时间保温，维生素C耗尽后胞膜脂质氧化，容易产生类似硬纸板的陈旧味，建议现做现吃。",
+    "common_pitfalls": "1. 表皮泛绿或发芽的土豆含有较高浓度的苦味有毒生物碱（茄碱/龙葵素与卡茄碱），光照与储存不当会使其成倍升高，即使普通烹煮也无法完全破坏，不可勉强食用；2. 生土豆放进冰箱冷藏后炒菜容易发甜变黑。",
+    "recommended_methods": [
+      "炒",
+      "炖",
+      "蒸",
+      "烤",
+      "捣泥"
+    ],
+    "review_status": "approved",
+    "safety_notes": "【食安提示】土豆发芽或表皮大面积变绿说明茄碱等有毒糖苷生物碱显著升高；若发苦或绿变严重应整颗丢弃，切勿仅挖掉芽眼凑合吃。",
+    "evidence_sources": [
+      {
+        "external_id": "vegetables_fruits_spices_grains-ch002-s0002",
+        "book": "食物与厨艺·蔬果香料谷物",
+        "chapter": "chapter 2"
+      },
+      {
+        "external_id": "vegetables_fruits_spices_grains-ch002-s0003",
+        "book": "食物与厨艺·蔬果香料谷物",
+        "chapter": "chapter 2"
+      },
+      {
+        "external_id": "vegetables_fruits_spices_grains-ch002-s0004",
+        "book": "食物与厨艺·蔬果香料谷物",
+        "chapter": "chapter 2"
+      },
+      {
+        "external_id": "vegetables_fruits_spices_grains-ch002-s0005",
+        "book": "食物与厨艺·蔬果香料谷物",
+        "chapter": "chapter 2"
+      },
+      {
+        "external_id": "dough_sauces_desserts_drinks-ch002-s0148",
+        "book": "食物与厨艺·面食酱料甜点饮料",
+        "chapter": "chapter 1"
+      }
+    ]
+  },
+  {
+    "name": "青椒",
+    "aliases": [
+      "菜椒",
+      "柿子椒",
+      "甜椒"
+    ],
+    "pinyin_abbr": "qj",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": true,
+    "allergen_tag": null,
+    "avg_price_per_500g": 4.5,
+    "characteristics": "茄科辣椒属果实，富含维生素C，果壁脆嫩多汁、自带清甜草本香气。辣度随品种差异较大，普通菜椒几乎不辣，薄皮螺丝椒微辣提香。",
+    "selection_tips": "选择果皮紧绷光亮、色泽深绿均匀、捏起来肉厚有弹性、果蒂鲜绿的青椒；发蔫起皱说明已失水。",
+    "storage_guide": {
+      "room_days": 2,
+      "fridge_days": 7,
+      "freezer_days": 0,
+      "tips": "擦干表面水汽放入透气的保鲜袋置于冰箱冷藏室（7~10°C最佳），避免贴壁冻伤发软。"
+    },
+    "prep_guide": "去蒂后对半剖开剔除白色辣筋和籽（辣味主要集中在胎座筋膜上），切丝或滚刀块后直接急火快炒。",
+    "cooking_science": "青椒细胞壁较薄且含水量高，长时间加热果胶溶出后会迅速塌软失去脆度；中大火短时快炒既能激发出芳香挥发物又保留爽脆口感，或高温干煸虎皮制造焦香。",
+    "common_pitfalls": "青椒过早下锅与肉类一起久炖，不仅失去翠绿颜色和脆感，还会产生闷煮的生青菜味。",
+    "recommended_methods": [
+      "炒",
+      "虎皮煎",
+      "凉拌",
+      "酿肉"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "洋葱",
+    "aliases": [
+      "圆葱",
+      "葱头"
+    ],
+    "pinyin_abbr": "yc",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": true,
+    "allergen_tag": null,
+    "avg_price_per_500g": 3.0,
+    "characteristics": "由膨大叶基组成的地下鳞茎，含水量约90%，不像土豆储存淀粉，而是将能量以果糖链形式储存。生切时释放刺鼻含硫化合物防御物质，但经过充分加热后会转化成类似肉香与果甜的醇厚底味。",
+    "selection_tips": "挑选干燥外皮紧实完整、没有发芽或底部渗水变软、整体饱满沉手的洋葱；红皮洋葱辛辣爽脆适合生拌或快炒，黄皮/白皮洋葱偏甜适合慢炒焦糖化与炖煮。",
+    "storage_guide": {
+      "room_days": 21,
+      "fridge_days": 5,
+      "freezer_days": 0,
+      "tips": "完整带皮的干洋葱宜放在干燥通风阴凉处保存，无需冷藏以免吸潮发霉或萌芽；切开后的半颗洋葱需用保鲜膜严密包裹后放入冰箱冷藏，并尽早用完。"
+    },
+    "prep_guide": "切洋葱前放入冰水或冰箱预冷30分钟，可显著减缓细胞破损后的酵素反应速度，大幅减少挥发性催泪硫化物喷发；若切丝用于凉拌生食，切好后用冷水冲洗表面可带走多余刺鼻硫化物。",
+    "cooking_science": "洋葱原本辛辣的含硫分子仅在细胞破损、酵素与前体物质混合时才会瞬间生成，受热后酵素失活、辣味迅速减弱；同时鳞茎内丰富的果糖链在中低温慢炒下分解出显著甜味并参与美拉德褐变反应，成为家常炖肉与炒菜的天然提鲜甜基。",
+    "common_pitfalls": "1. 生切时直接把室温洋葱切碎再久放暴露空气，刺鼻辣味会越来越冲；2. 用极高火猛爆未沥水的洋葱容易外焦里苦，不如中小火耐心煸炒出甜香。",
+    "recommended_methods": [
+      "炒",
+      "煎",
+      "烤",
+      "炖",
+      "凉拌"
+    ],
+    "review_status": "approved",
+    "safety_notes": "出现霉斑或腐烂渗液的洋葱应弃用，切忌仅剥掉表层霉斑食用。",
+    "evidence_sources": [
+      {
+        "external_id": "vegetables_fruits_spices_grains-ch002-s0018",
+        "book": "食物与厨艺·蔬果香料谷物",
+        "chapter": "chapter 2"
+      },
+      {
+        "external_id": "vegetables_fruits_spices_grains-ch002-s0019",
+        "book": "食物与厨艺·蔬果香料谷物",
+        "chapter": "chapter 2"
+      },
+      {
+        "external_id": "vegetables_fruits_spices_grains-ch002-s0020",
+        "book": "食物与厨艺·蔬果香料谷物",
+        "chapter": "chapter 2"
+      },
+      {
+        "external_id": "vegetables_fruits_spices_grains-ch001-s0052",
+        "book": "食物与厨艺·蔬果香料谷物",
+        "chapter": "食物与厨艺[蔬•果•香料•谷物]"
+      }
+    ]
+  },
+  {
+    "name": "黄瓜",
+    "aliases": [
+      "青瓜",
+      "胡瓜"
+    ],
+    "pinyin_abbr": "hg",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": true,
+    "allergen_tag": null,
+    "avg_price_per_500g": 3.5,
+    "characteristics": "含水量高达95%以上，清香爽脆主要源于细胞破损时脂肪氧合酶生成的挥发性九碳醛醇。生食脆爽解腻，也可急火快炒。",
+    "selection_tips": "挑选瓜身直挺、粗细均匀、表面刺瘤明显且饱满坚硬的鲜嫩黄瓜；底部泛黄软塌或瓜头粗大空心说明已老化。",
+    "storage_guide": {
+      "room_days": 2,
+      "fridge_days": 5,
+      "freezer_days": 0,
+      "tips": "黄瓜不耐过低温，冰箱冷藏不宜低于7°C且最好用厨房纸吸干包裹放保鲜层，一般3~5天内吃完，远离苹果和西红柿以免被乙烯催黄。"
+    },
+    "prep_guide": "凉拌时用刀面拍裂比直刀切片表面积更大、更容易挂住料汁；切片炒制前可用少许盐抓腌5分钟挤出多余水分，炒出来更脆不出汤。",
+    "cooking_science": "黄瓜的清香气味来自细胞受损瞬间生成的芳香醛，若拍好后久置不拌或反复水洗会流失香气；炒制时仅适合最后下锅大火翻匀30秒。",
+    "common_pitfalls": "拍黄瓜提前半小时拌好放置，导致渗透压把黄瓜水分全部杀出，整盘水汪汪且变软不脆。",
+    "recommended_methods": [
+      "凉拌",
+      "快炒",
+      "做汤",
+      "腌制"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "大白菜",
+    "aliases": [
+      "白菜",
+      "黄芽白",
+      "大头菜"
+    ],
+    "pinyin_abbr": "dbc",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": true,
+    "allergen_tag": null,
+    "avg_price_per_500g": 1.8,
+    "characteristics": "十字花科叶菜，菜帮厚实脆嫩多汁、菜叶薄软易入味，天然富含游离谷氨酸与清甜糖分，是冬季家庭炖菜和醋溜的百搭之选。",
+    "selection_tips": "选叶球包心紧实、分量沉手、外叶完整无黑斑腐烂的白菜；黄心品种口感更甜嫩。",
+    "storage_guide": {
+      "room_days": 7,
+      "fridge_days": 14,
+      "freezer_days": 0,
+      "tips": "整颗用纸袋或保鲜膜包裹根部立放于阴凉处或冰箱冷藏，切开的白菜用保鲜膜封切面冷藏3~5天。"
+    },
+    "prep_guide": "炒白菜时必须将菜帮与菜叶分开处理：菜帮斜刀片成薄片更易熟透和挂汁，菜叶手撕成大块后下锅。",
+    "cooking_science": "白菜帮与菜叶的耐热和失水速度完全不同，分批下锅能防止叶子烂糊而菜帮夹生；斜片菜帮能切断纵向纤维让调味汁顺切面渗入。",
+    "common_pitfalls": "整片大叶和厚帮一起下锅，或小火慢炒导致白菜大量出水变成水煮白菜。",
+    "recommended_methods": [
+      "炒",
+      "炖",
+      "煮汤",
+      "做馅",
+      "醋溜"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "菠菜",
+    "aliases": [
+      "波斯菜",
+      "赤根菜"
+    ],
+    "pinyin_abbr": "bc",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": true,
+    "allergen_tag": null,
+    "avg_price_per_500g": 4.5,
+    "characteristics": "叶绿素丰富、叶质柔嫩，但含有较高浓度的水溶性草酸，直接清炒会带有明显的干涩感，也会结合钙质影响口感。",
+    "selection_tips": "选叶片肥厚舒展、色泽深绿、根部微红完整且没有发黄烂叶的菠菜。",
+    "storage_guide": {
+      "room_days": 1,
+      "fridge_days": 4,
+      "freezer_days": 30,
+      "tips": "用厨房纸吸干表面水分后松散装入袋中放入冰箱冷藏，2~4天内吃完最佳。"
+    },
+    "prep_guide": "根部泥沙多须反复洗净（带红根营养好可剖开留用）；烹饪前建议沸水加几滴油和少许盐快速焯烫20~30秒，捞出过凉挤干水分。",
+    "cooking_science": "草酸易溶于沸水，短时沸水焯烫可去除绝大部分涩口草酸，同时令多酚氧化酶失活从而锁住鲜绿色泽；过久加热叶绿素脱镁则会泛黄褐。",
+    "common_pitfalls": "菠菜不焯水直接做菠菜豆腐汤或清炒，成菜涩口拉嗓子、发黑且易出水。",
+    "recommended_methods": [
+      "凉拌",
+      "快炒",
+      "做汤",
+      "焯拌"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "西兰花",
+    "aliases": [
+      "绿花椰菜",
+      "青花菜"
+    ],
+    "pinyin_abbr": "xlh",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 5.5,
+    "characteristics": "十字花科未开放的花蕾簇，富含维生素C和硫代葡萄糖苷；花冠缝隙多易藏尘虫，花茎削掉外层硬皮后其实同样清脆甜嫩。",
+    "selection_tips": "挑选花球紧实饱满、颜色呈浓翠绿、花蕾未发黄散开、茎部切口水润无空心的西兰花。",
+    "storage_guide": {
+      "room_days": 1,
+      "fridge_days": 5,
+      "freezer_days": 60,
+      "tips": "套袋扎小孔置于冰箱冷藏室（0~4°C）；若提前分朵焯水冷却冻存可保存1~2个月。"
+    },
+    "prep_guide": "掰成均匀小朵，用淡盐水浸泡10分钟后流动水冲洗干净；粗茎削去老皮切片同炒不浪费。沸水加盐和油焯40秒至翠绿半熟再下锅快炒。",
+    "cooking_science": "西兰花直接生炒很难受热均匀，花茎未熟时小花蕾已发黄变软且散发刺鼻含硫烂菜味；先焯烫40秒再过凉，既杀青护绿又能大幅缩短炒锅时间。",
+    "common_pitfalls": "直接下锅干炒不加盖或过度闷煮，导致花蕾发黄软烂、硫味过重。",
+    "recommended_methods": [
+      "焯水快炒",
+      "白灼",
+      "蒜蓉拌",
+      "烘烤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "胡萝卜",
+    "aliases": [
+      "红萝卜",
+      "丁香萝卜"
+    ],
+    "pinyin_abbr": "hlb",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 2.8,
+    "characteristics": "质地致密且含大量果胶与脂溶性β-胡萝卜素，淀粉极少因此久煮仍能保持温润绵软而不是发粉散架，自带温和甜味。",
+    "selection_tips": "选表皮光滑橙亮、根形匀称、顶端茎基小、拿在手里硬实有重量的胡萝卜；分叉或表皮龟裂往往纤维偏老。",
+    "storage_guide": {
+      "room_days": 5,
+      "fridge_days": 14,
+      "freezer_days": 0,
+      "tips": "切掉顶部残余绿叶以免抽走根部水分，装入保鲜袋冷藏；远离苹果等释放乙烯的水果以防生苦味。"
+    },
+    "prep_guide": "去皮后根据菜品切薄片、细丝或滚刀块；细丝与油脂同炒几秒即可软化出甜香，炖肉时切滚刀块不易碎。",
+    "cooking_science": "β-胡萝卜素属于脂溶性色素与营养前体，加热软化细胞壁后配合油脂烹调，不仅风味物质更易释放，吸收率也显著高于直接生啃。",
+    "common_pitfalls": "与土豆、青椒等快熟蔬菜一起切得过厚同炒，导致胡萝卜仍硬脆生涩；或者完全不放油水煮导致寡淡。",
+    "recommended_methods": [
+      "炒",
+      "炖",
+      "煮汤",
+      "蒸",
+      "做馅"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "白萝卜",
+    "aliases": [
+      "大萝卜",
+      "菜头"
+    ],
+    "pinyin_abbr": "blb",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 2.0,
+    "characteristics": "含水量高达92%以上，内含芥子油苷与催化酶，切破细胞时会产生辛辣冲味，但经炖煮后辛辣挥发转化出清甜鲜爽滋味。",
+    "selection_tips": "挑表面洁白光滑、沉甸甸水分足、手指轻弹声音清脆的萝卜；若重量发轻、尾部发蔫则多半已糠心。",
+    "storage_guide": {
+      "room_days": 4,
+      "fridge_days": 14,
+      "freezer_days": 0,
+      "tips": "去除顶部绿缨子防止继续消耗水分导致糠心，包裹保鲜膜放冰箱冷藏。"
+    },
+    "prep_guide": "接近表皮处纤维较粗且辛辣味较浓，炖煮前建议削去稍厚一点的外皮；凉拌或腌制前先用盐杀水15分钟再挤干，能显著去掉生辣味。",
+    "cooking_science": "白萝卜组织内部多空腔且富含果胶，炖汤时先用冷水下锅或用米汤/淡盐水焯煮10分钟，能有效去除生土涩味并使细胞壁受热柔和渗透进肉汤鲜味。",
+    "common_pitfalls": "滚水直接短煮块状萝卜即出锅，导致萝卜外软内硬且保留浓重辣嗓子的生萝卜味。",
+    "recommended_methods": [
+      "炖汤",
+      "红烧",
+      "腌制",
+      "做馅"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "冬瓜",
+    "aliases": [
+      "白瓜",
+      "东瓜"
+    ],
+    "pinyin_abbr": "dg",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 2.0,
+    "characteristics": "瓜肉含水量超过95%，自身味道极清淡，但组织呈海绵微孔状，极擅长吸收海鲜、排骨、菌菇的鲜汤与油脂香味。",
+    "selection_tips": "选果肉厚实洁白、瓜瓤紧凑少籽、按压不软烂的切片冬瓜；青皮冬瓜肉质紧实耐炖，白粉皮冬瓜更软糯易入味。",
+    "storage_guide": {
+      "room_days": 2,
+      "fridge_days": 7,
+      "freezer_days": 0,
+      "tips": "切开的冬瓜容易从瓜瓤处长霉变滑，需挖掉软瓤并用保鲜膜贴面包裹冷藏，3~5天内食用。"
+    },
+    "prep_guide": "削去坚硬外皮并挖干净内侧松软瓜瓤和籽；炖汤切厚片或麻将块，红烧或清炒切薄片更易快熟入味。",
+    "cooking_science": "冬瓜自身不含淀粉且壁薄多汁，红烧时如直接放太多水会出水寡淡，先在锅中干煸或小油煎至边缘微透明，让水分略微析出后再调味收汁更容易挂味。",
+    "common_pitfalls": "炖冬瓜汤过早放盐或煮太久变成烂糊泥状，冬瓜应煮至半透明、用筷子能轻松扎透即停火。",
+    "recommended_methods": [
+      "煮汤",
+      "红烧",
+      "清炒",
+      "蒸"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "茄子",
+    "aliases": [
+      "紫茄",
+      "长茄",
+      "圆茄"
+    ],
+    "pinyin_abbr": "qz",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 4.0,
+    "characteristics": "果肉内部布满充气海绵状细胞间隙，生茄子下锅会疯狂吸油，但一旦受热组织塌陷排出空气，吸进去的油又会被挤压吐出。",
+    "selection_tips": "看果蒂萼片与果实衔接处的白绿色嫩环（俗称「茄眼」），环越宽说明越嫩籽少；外皮紫亮发紧、手感轻盈有弹性。",
+    "storage_guide": {
+      "room_days": 3,
+      "fridge_days": 5,
+      "freezer_days": 0,
+      "tips": "茄子怕冷伤（低于10°C易褐变软烂），常温阴凉可放2~3天；套纸袋放冰箱蔬果保鲜抽屉不宜超5天。"
+    },
+    "prep_guide": "切条或切块后避免直接大量冷油下锅。家庭少油做法推荐三选一：1. 淡盐水浸泡10分钟挤干再炒；2. 撒少许干淀粉拌匀；3. 蒸锅大火蒸6分钟至软再回锅调味。",
+    "cooking_science": "茄子细胞间隙里的空气是吸油的根源，且切开暴露空气极易被多酚氧化酶氧化发黑。通过蒸制、盐杀水或淀粉封孔先赶走空气，就能把用油量减少70%以上并锁住鲜紫色。",
+    "common_pitfalls": "切好放很久变黑才下锅，或者冷锅冷油直接翻炒导致吸满油变成油腻大块，随后出油糊锅。",
+    "recommended_methods": [
+      "烧",
+      "蒸",
+      "焖",
+      "煎",
+      "拌"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "豆角",
+    "aliases": [
+      "四季豆",
+      "扁豆",
+      "长豇豆"
+    ],
+    "pinyin_abbr": "dj",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 5.0,
+    "characteristics": "豆荚类蔬菜，质感脆嫩或绵软耐炖。生豆角（尤其是四季豆、扁豆）含有植物血球凝集素与皂苷等抗营养素，必须充分加热彻底熟透。",
+    "selection_tips": "选豆荚饱满翠绿、表面绒毛新鲜、折断时清脆无老筋、豆粒尚未过度鼓起的嫩豆角。",
+    "storage_guide": {
+      "room_days": 1,
+      "fridge_days": 4,
+      "freezer_days": 60,
+      "tips": "装入透气袋放冰箱冷藏3~4天；过量可先沸水焯熟3分钟过凉沥干冷冻保存。"
+    },
+    "prep_guide": "摘去两头顺带撕掉两侧老筋，折成寸段；干煸或清炒前，家庭最稳妥的做法是先在加盐的沸水中焯煮3~4分钟至豆角变软呈深翠绿再下锅快炒。",
+    "cooking_science": "四季豆与扁豆所含皂苷和植物血球凝集素需在接近100°C的高温湿热条件下持续加热数分钟才能彻底破坏失活；提前焯水煮透不仅确保食品安全，还能防止直接急火翻炒外焦里生。",
+    "common_pitfalls": "追求脆绿口感只大火快炒1~2分钟就起锅，豆角仍带生豆腥味和硬脆感，存在引发急性胃肠不适的食安风险。",
+    "recommended_methods": [
+      "干煸",
+      "焖",
+      "清炒",
+      "焯煮后凉拌"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "西葫芦",
+    "aliases": [
+      "角瓜",
+      "搅瓜",
+      "白瓜"
+    ],
+    "pinyin_abbr": "xhl",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 3.0,
+    "characteristics": "葫芦科嫩瓜，皮薄肉嫩含水量约94%，风味清淡微甜，极快熟且适合搭配鸡蛋、蒜末或虾仁快炒，也常用来擦丝做蛋饼。",
+    "selection_tips": "选瓜身短小均匀、表皮翠绿或浅绿带光泽、指甲轻掐即有汁液渗出的嫩瓜；过大过粗的西葫芦中间瓤松籽老。",
+    "storage_guide": {
+      "room_days": 2,
+      "fridge_days": 6,
+      "freezer_days": 0,
+      "tips": "擦干表面水分用纸巾包裹装袋放入冰箱冷藏，5~6天内食用。"
+    },
+    "prep_guide": "带皮清洗干净即可无需去皮，对半剖开后如发现籽较多可用勺子刮掉中心软瓤以减少炒制出水，切半圆片；做馅或蛋饼须提前加盐杀水10分钟并攥干。",
+    "cooking_science": "西葫芦细胞壁极其纤弱，长时间翻炒会迅速破裂出汤导致菜肴水涝；热锅热油大火快炒1.5~2分钟，最后起锅前再撒盐最能保持片形与脆甜。",
+    "common_pitfalls": "炒制中途加盖焖煮或太早放盐，造成整锅变成西葫芦汤。",
+    "recommended_methods": [
+      "快炒",
+      "烙饼",
+      "煮汤",
+      "做馅"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "生菜",
+    "aliases": [
+      "叶用莴苣",
+      "结球生菜"
+    ],
+    "pinyin_abbr": "sc",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 4.0,
+    "characteristics": "质地脆嫩、含水量高达95%，叶片细胞内含丰富水分支撑膨压，几乎无草酸与辛辣苦味，最适合白灼、蚝油淋汁或生食包肉。",
+    "selection_tips": "选叶片舒展翠绿、无黄叶烂边、叶柄洁白饱满且无空心发软的新鲜生菜。",
+    "storage_guide": {
+      "room_days": 1,
+      "fridge_days": 5,
+      "freezer_days": 0,
+      "tips": "整颗清洗沥干或仅用干纸巾包裹叶片放入保鲜袋冷藏（0~4°C），注意远离蔬菜冷风直吹口以免冻烂。"
+    },
+    "prep_guide": "逐叶掰下流动水洗净泥沙，下锅前务必用沥水篮彻底沥干；若做白灼生菜，沸水加几滴油和盐烫10秒即捞出摆盘。",
+    "cooking_science": "生菜细胞壁很薄，超过20秒的高温水煮就会导致叶绿素塌陷变软塌；先白灼定型再淋熬好的蒜蓉蚝油汁，既锁水又脆绿不油腻。",
+    "common_pitfalls": "把带大量生水的生菜直接丢入锅里炒太久，结果出水发黄缩成一小撮。",
+    "recommended_methods": [
+      "白灼",
+      "蚝油淋",
+      "快炒",
+      "生食"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "油麦菜",
+    "aliases": [
+      "莜麦菜",
+      "凤尾菜"
+    ],
+    "pinyin_abbr": "ymc",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 4.0,
+    "characteristics": "长叶莴苣的近亲，叶片修长脆嫩且带有独特清香微苦回甘，比生菜更耐炒、不易软塌，特别适合蒜蓉清炒或配豆豉鲮鱼。",
+    "selection_tips": "挑叶片色泽嫩绿不发暗、长度适中、根部切口洁白水灵无空心的油麦菜。",
+    "storage_guide": {
+      "room_days": 1,
+      "fridge_days": 4,
+      "freezer_days": 0,
+      "tips": "用厨房纸吸干表面水分装袋冷藏，建议3~4天内吃掉以保持脆感。"
+    },
+    "prep_guide": "切去老根洗净甩干水分，折成三段（菜梗与菜叶分开放），下锅时先爆蒜末再先下梗、后下叶大火快炒1分钟。",
+    "cooking_science": "菜梗与菜叶比表面积不同，分开入锅可在1分钟内同时达标；高油温蒜蓉快炒锁住内部水分，避免变软出黑水。",
+    "common_pitfalls": "折断后浸泡在水中太久再下锅炒，导致吸满水炒不脆；或出锅盖锅盖焖黄。",
+    "recommended_methods": [
+      "蒜蓉清炒",
+      "凉拌",
+      "白灼"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "芹菜",
+    "aliases": [
+      "香芹",
+      "西芹",
+      "旱芹"
+    ],
+    "pinyin_abbr": "qc",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": "celery",
+    "avg_price_per_500g": 3.8,
+    "characteristics": "伞形科蔬菜，叶柄含有丰富纵向维管束纤维与芳香苯酞类物质，加热后散发出浓烈鲜香，特别擅长衬托猪肉、牛肉与豆干风味。",
+    "selection_tips": "选茎秆挺拔翠绿、叶片鲜嫩不发黄、掐断时脆嫩无过多拉丝粗筋的芹菜；香芹香味更冲，西芹肉厚多汁。",
+    "storage_guide": {
+      "room_days": 2,
+      "fridge_days": 7,
+      "freezer_days": 0,
+      "tips": "用锡纸或保鲜膜包裹根茎装袋冷藏，可维持一周脆度；嫩芹菜叶富含香气可摘下另炒鸡蛋或煮汤。"
+    },
+    "prep_guide": "若使用粗西芹，可用削皮刀从背脊处顺势撕掉或削去表层粗筋；斜切段或细丝增大截面受热面积。",
+    "cooking_science": "芹菜的纤维素在普通炒制温度下不分解，保持其特有爽脆的关键在于水分不流失；斜切急火快炒1.5分钟出锅，既释放香气又留住脆度。",
+    "common_pitfalls": "直接把整把带老筋的粗西芹炖煮太久，导致发软发黄且满口嚼不烂的粗丝；或者把营养和香气最浓的嫩芹叶直接扔掉。",
+    "recommended_methods": [
+      "炒",
+      "焯后凉拌",
+      "做馅",
+      "配肉提香"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "莲藕",
+    "aliases": [
+      "藕",
+      "莲菜"
+    ],
+    "pinyin_abbr": "lo",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 5.0,
+    "characteristics": "莲的地下根状茎，孔道发达。按品种分为九孔脆藕（多水少淀粉，适合清炒凉拌）和七孔粉藕（高淀粉少水，适合炖排骨粉糯拉丝）。",
+    "selection_tips": "选外皮呈自然微黄泥土色（避开异常雪白刺鼻的漂白藕）、藕节粗短饱满、孔洞干净无淤泥阻塞、气味清甜的莲藕。",
+    "storage_guide": {
+      "room_days": 3,
+      "fridge_days": 7,
+      "freezer_days": 0,
+      "tips": "带泥完整藕可阴凉存放或套袋冷藏；切开的莲藕切面裹保鲜膜冷藏并尽快用完防褐变。"
+    },
+    "prep_guide": "去皮切片或切块后立即浸入加了几滴白醋或柠檬汁的清水中，防止多酚氧化酶作用发黑；千万不要用铁锅长时间炖莲藕。",
+    "cooking_science": "莲藕富含多酚类单宁物质，极易在切开遇氧以及与铁锅铁离子结合后发生酶促褐变发黑发紫；加少许酸抑制酶活性并使用砂锅/不锈钢锅炖煮即可保持粉白诱人。",
+    "common_pitfalls": "用铁锅直接炖莲藕排骨汤导致整锅汤色发黑；或者把七孔粉藕拿去做爽脆凉拌藕片（发粉不脆）。",
+    "recommended_methods": [
+      "炖汤",
+      "清炒",
+      "凉拌",
+      "炸藕盒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "山药",
+    "aliases": [
+      "淮山",
+      "铁棍山药",
+      "菜山药"
+    ],
+    "pinyin_abbr": "sy",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 7.0,
+    "characteristics": "富含淀粉与水溶性多糖黏液蛋白。铁棍山药细长表皮带铁锈斑，口感粉面香甜适合蒸炖；菜山药粗壮白净含水多，口感脆爽适合清炒木耳。",
+    "selection_tips": "选拿在手里沉重、表皮无大面积破损烂斑、须毛细密自然的山药；切口发黄发黏变味则已变质。",
+    "storage_guide": {
+      "room_days": 14,
+      "fridge_days": 7,
+      "freezer_days": 0,
+      "tips": "整根山药常温阴凉干燥通风存放比冰箱冷藏更好；切开后断面蘸少许盐或裹保鲜膜冷藏并在2天内用完。"
+    },
+    "prep_guide": "削皮时山药黏液里的植物碱与草酸钙针晶极易刺激皮肤发痒，务必戴一次性手套处理（或先上锅整根蒸10分钟再剥皮）；切好片立即泡醋水防氧化发黑。",
+    "cooking_science": "山药黏液遇酸或高温会部分破坏致痒结构并凝固；清炒菜山药先沸水焯15秒定型再快炒，既去掉多余黏滑感又锁住清脆雪白。",
+    "common_pitfalls": "徒手直接刮生山药皮导致手腕剧烈发痒红肿；把粉面铁棍山药切薄片拿去清炒导致碎成一团糊。",
+    "recommended_methods": [
+      "蒸",
+      "炖汤",
+      "清炒",
+      "拔丝"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "包菜",
+    "aliases": [
+      "卷心菜",
+      "圆白菜",
+      "甘蓝",
+      "莲花白"
+    ],
+    "pinyin_abbr": "bc",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 2.0,
+    "characteristics": "十字花科结球甘蓝，叶片紧实含糖量较高，耐储藏。尖头牛心包菜叶软清甜适合手撕爆炒；扁平包菜耐炒，适合配粉丝或干锅。",
+    "selection_tips": "挑叶球抱合饱满但按压微有弹性、外叶翠绿、底芯切口洁白新鲜的包菜（过分硬如石头的包菜菜帮偏厚老）。",
+    "storage_guide": {
+      "room_days": 5,
+      "fridge_days": 14,
+      "freezer_days": 0,
+      "tips": "完整包菜套塑料袋扎微孔放冰箱冷藏可存2周，从外部逐片剥着吃比从中间剖开更保鲜。"
+    },
+    "prep_guide": "手撕包菜效果远胜刀切：避开粗硬主叶脉只撕下大片嫩叶，充分沥干生水；爆炒前准备好蒜片、干辣椒与少许生抽、陈醋。",
+    "cooking_science": "手撕留下的不规则粗糙毛边比锋利刀切面更容易挂住油脂与酱汁；高温锅气猛火快炒80秒并沿锅边淋醋，能激发焦香且避免产生久煮甘蓝的刺鼻三硫化物气味。",
+    "common_pitfalls": "带水下锅且小火翻炒超过3分钟，炒出一锅发黄发软还有臭硫味的炖包菜。",
+    "recommended_methods": [
+      "手撕爆炒",
+      "干锅",
+      "凉拌",
+      "做馅"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "韭菜",
+    "aliases": [
+      "起阳草",
+      "扁菜"
+    ],
+    "pinyin_abbr": "jc",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 4.5,
+    "characteristics": "葱属植物，叶片含高活性硫化物香气，细窄宽叶各有风味；极易熟且出汁极快，是炒鸡蛋、做饺子/盒子馅的灵魂提香蔬菜。",
+    "selection_tips": "选根部切口整齐洁白、叶片直挺脆绿、叶尖没有发黄枯萎、叶片肥厚饱满的韭菜。",
+    "storage_guide": {
+      "room_days": 1,
+      "fridge_days": 3,
+      "freezer_days": 0,
+      "tips": "用微湿厨房纸裹住根部、装入保鲜袋竖放冰箱冷藏，最好在2~3天内尽快食用。"
+    },
+    "prep_guide": "摘净烂叶后充分漂洗并摊开彻底晾干（尤其拌饺子馅时生水是出水祸首）；做馅时切碎后先拌入食用油或香油锁住切口，最后临包之前再放盐。",
+    "cooking_science": "韭菜切破细胞后释放大量芳香硫化物并易渗透出水；先油封隔绝盐分，能防止高渗透压把菜汁提前逼出；炒韭菜全过程不超过40秒即可。",
+    "common_pitfalls": "拌馅时过早放盐导致韭菜馅变成汤；或者把韭菜下锅久炒变老变成塞牙的草绳。",
+    "recommended_methods": [
+      "快炒",
+      "做馅",
+      "摊蛋饼",
+      "烤韭菜"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "莴笋",
+    "aliases": [
+      "莴苣",
+      "青笋"
+    ],
+    "pinyin_abbr": "ws",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 3.5,
+    "characteristics": "以肥厚脆嫩肉质茎为主食部位，色泽翠绿碧透、自带独特坚果清香；嫩莴笋叶同样营养丰富可炒食或凉拌。",
+    "selection_tips": "选茎杆粗壮均匀、表皮皱纹少、叶子鲜绿无黄烂、用指甲掐底部无明显白心空腔的鲜嫩莴笋。",
+    "storage_guide": {
+      "room_days": 2,
+      "fridge_days": 6,
+      "freezer_days": 0,
+      "tips": "若不立刻吃，将叶子与茎分离分别套袋冷藏（否则叶子会持续抽干茎杆水分导致空心发软）。"
+    },
+    "prep_guide": "削皮时需把表皮下方白色纤维筋膜层一并削净，露出通透翡翠色嫩肉才不会发老发苦；切片或切丝后可用少许盐抓腌3分钟挤去生水再炒或凉拌。",
+    "cooking_science": "莴笋脆感来自完整细胞的膨压，短时间大火快炒或直接凉拌能最大程度保留翠绿清脆；过久加热会导致果胶崩解、纤维变绵。",
+    "common_pitfalls": "削皮太薄留有白色老筋层，吃起来又韧又塞牙；炒太久发黄发软。",
+    "recommended_methods": [
+      "清炒",
+      "凉拌",
+      "配肉片",
+      "做火锅配菜"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "苦瓜",
+    "aliases": [
+      "凉瓜",
+      "锦荔枝"
+    ],
+    "pinyin_abbr": "kg",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 4.5,
+    "characteristics": "葫芦科果实，含有葫芦素类苦味苷物质，清脆回甘。搭配咸蛋黄、豆豉、肉片或鸡蛋，能将苦味转化为爽口回甘的风味层次。",
+    "selection_tips": "挑表面瘤状颗粒饱满粗大（瘤越密越大往往越不苦）、色泽翠绿光亮、瓜身硬实的苦瓜；泛黄发红说明已过熟。",
+    "storage_guide": {
+      "room_days": 2,
+      "fridge_days": 5,
+      "freezer_days": 0,
+      "tips": "用纸巾包好装入保鲜袋放冰箱冷藏，4~5天内食用，注意避开苹果等易催熟水果。"
+    },
+    "prep_guide": "去苦关键两步：对半切开后用金属勺把中间白瓤和贴壁的那层白色海绵膜彻底刮净（绝大部分苦味集中在内白膜）；切片后用盐抓腌5分钟挤水或沸水加少许糖盐焯20秒过冰水。",
+    "cooking_science": "苦味苷易溶于水并可被盐分与适度咸鲜/油脂感官抑制；通过刮净内白膜加盐渍或短时焯水，能滤出半数以上苦味物质并维持脆嫩口感。",
+    "common_pitfalls": "没刮干净内部白膜直接切厚片炒制，结果整盘苦到难以入口。",
+    "recommended_methods": [
+      "炒蛋",
+      "酿肉",
+      "冰镇凉拌",
+      "炖排骨汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "南瓜",
+    "aliases": [
+      "倭瓜",
+      "金瓜",
+      "板栗南瓜"
+    ],
+    "pinyin_abbr": "ng",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 3.0,
+    "characteristics": "富含淀粉、果胶与类胡萝卜素。贝贝小南瓜粉糯甜如板栗适合整颗蒸烤；长老南瓜水分多软甜适合熬粥、炖煮和做面点。",
+    "selection_tips": "挑果梗干枯木质化（成熟度高）、表皮硬实有蜡粉、表面无破损霉斑、手感沉甸的南瓜。",
+    "storage_guide": {
+      "room_days": 30,
+      "fridge_days": 7,
+      "freezer_days": 30,
+      "tips": "完整未切开的老南瓜可在干燥通风室温存放1个月以上；切开后必须挖出瓜瓤和籽，切面裹保鲜膜冷藏5~7天内吃完。"
+    },
+    "prep_guide": "老南瓜外皮坚硬，可先整块上锅微波2分钟或隔水蒸3分钟软化后再削皮切块，省力又安全；去瓤后连皮蒸贝贝南瓜营养风味更浓。",
+    "cooking_science": "南瓜中的β-淀粉酶在55~70°C慢热区间最活跃，能将部分淀粉转化为麦芽糖从而大幅提升甜度；因此用中火慢蒸或熬煮往往比瞬间高压更显甘甜粉糯。",
+    "common_pitfalls": "切开的带瓤南瓜常温裸露放置，两天内瓜瓤即发酸发黏甚至长白毛；或者去皮硬劈导致切伤手。",
+    "recommended_methods": [
+      "蒸",
+      "煮粥",
+      "炖",
+      "烤",
+      "咸蛋黄焗"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "玉米",
+    "aliases": [
+      "甜玉米",
+      "糯玉米",
+      "包谷"
+    ],
+    "pinyin_abbr": "ym",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 4.0,
+    "characteristics": "常见分甜玉米（清脆多汁糖分高，适合炖汤配菜炒粒）与糯玉米（支链淀粉近100%，软糯弹牙适合整根水煮或蒸）。",
+    "selection_tips": "挑玉米须干爽微黑但苞叶翠绿新鲜、剥开一点看到籽粒排列紧密饱满、指甲掐之有乳白浆汁的鲜嫩玉米。",
+    "storage_guide": {
+      "room_days": 1,
+      "fridge_days": 4,
+      "freezer_days": 90,
+      "tips": "甜玉米采摘后糖分会迅速转化为淀粉导致不甜，买回若不立刻吃应带最内层两片苞叶冷藏；剥粒或煮熟后冷冻可存3个月。"
+    },
+    "prep_guide": "煮整根玉米留1~2层最贴近籽粒的内苞叶一同冷水下锅，水开后煮12~15分钟；剥玉米粒时先纵向切下一排作为突破口，再用拇指整排拨下最完整不碎。",
+    "cooking_science": "留内层苞叶煮能保留谷壳青香并减少水溶性糖分外流；糯玉米的支链淀粉充分糊化吸饱水分后软糯不粘牙，冷后略变硬回生复蒸即可恢复。",
+    "common_pitfalls": "甜玉米在常温放好几天再煮，变得寡淡无味如嚼蜡；煮玉米时全程加大量盐导致表皮脱水起皱。",
+    "recommended_methods": [
+      "水煮",
+      "清蒸",
+      "炖汤",
+      "炒玉米粒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "葱",
+    "aliases": [
+      "大葱",
+      "小葱",
+      "香葱"
+    ],
+    "pinyin_abbr": "c",
+    "category": "vegetable",
+    "is_common_pantry": true,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 4.0,
+    "characteristics": "中式厨房三大辛香料「葱姜蒜」之首。大葱葱白厚实甜润适合炝锅爆香、炖肉去腥；细香葱香气清新挥发性强适合出锅前撒葱花增香。",
+    "selection_tips": "挑葱白洁白硬实、葱叶翠绿无枯黄打蔫、黏液不过度发黏腐烂的新鲜葱。",
+    "storage_guide": {
+      "room_days": 2,
+      "fridge_days": 7,
+      "freezer_days": 30,
+      "tips": "用微湿厨房纸裹住根部、套袋竖直冷藏可保鲜一周；洗净晾干切好的葱花装密封盒冷冻，随用随抓不化冻直接撒锅。"
+    },
+    "prep_guide": "炝锅爆香用大葱葱白斜刀切段或丝；出锅点缀与提鲜用小葱绿叶切细葱花；去腥葱姜水用葱叶拍碎揉挤出汁。",
+    "cooking_science": "葱含多种有机硫化物和挥发性芳香醚，低温油炸（葱油）能将脂溶性香气溶入油脂，而高油温久炸则会焦黑发苦；细葱花极不耐热，临出锅前撒入香气最鲜活。",
+    "common_pitfalls": "热锅滚油直接把细葱花最先倒进去炸糊发黑；或者刚洗完带满生水切葱花直接冷冻导致冻成硬冰坨。",
+    "recommended_methods": [
+      "炝锅",
+      "熬葱油",
+      "点缀增香",
+      "腌制去腥"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "姜",
+    "aliases": [
+      "生姜",
+      "老姜",
+      "嫩姜"
+    ],
+    "pinyin_abbr": "j",
+    "category": "vegetable",
+    "is_common_pantry": true,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 6.0,
+    "characteristics": "根茎类香料，辛辣温热源于姜辣素和姜烯酚（不同于蒜葱的酵素产物，姜辣素在未切前即已储存在细胞中，加热能将部分姜辣素转化为更温润的姜酮）。",
+    "selection_tips": "挑表皮呈淡黄或土黄色、质地紧实饱满、无发软水渍或硫磺熏制刺鼻味的生姜；发芽不产生毒素但会抽干营养变柴，烂姜坚决不吃。",
+    "storage_guide": {
+      "room_days": 14,
+      "fridge_days": 10,
+      "freezer_days": 60,
+      "tips": "生姜怕低温高湿，整块放在阴凉干燥通风处（如埋入干沙或用纸袋装）最耐久存；切片分装冷冻随用随取也很方便。"
+    },
+    "prep_guide": "拍松或擦成姜蓉比整片切更能释放姜汁与风味；滑炒菜肴用姜末或细丝，炖煮焖烧用拍松姜片。",
+    "cooking_science": "姜的去腥并非「掩盖」，而是姜辣素与挥发油能与鱼肉中带来腥味的碱性胺类、脂肪酸发生感官中和与脂溶性融合，在油爆或水煮中迅速扩散。",
+    "common_pitfalls": "「烂姜不烂味」是危险误区——腐烂生姜会产生有毒黄樟素，无论切掉腐烂部位与否都应整块丢弃；油温过高下姜末也极易焦苦。",
+    "recommended_methods": [
+      "爆香",
+      "去腥炖煮",
+      "熬姜汤",
+      "调馅"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "蒜",
+    "aliases": [
+      "大蒜",
+      "蒜瓣",
+      "蒜头"
+    ],
+    "pinyin_abbr": "s",
+    "category": "vegetable",
+    "is_common_pantry": true,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 6.0,
+    "characteristics": "蒜瓣含水量低于60%（远低于洋葱的90%），糖分和果糖链浓度高，因此煎炒时比洋葱更快变褐焦化；蒜素在蒜瓣被拍碎切开后才由蒜氨酸酶催化瞬时生成。",
+    "selection_tips": "挑整头紧实饱满、蒜瓣硬实无发软干瘪、未大面积发绿出芽、无黑霉斑的大蒜。",
+    "storage_guide": {
+      "room_days": 30,
+      "fridge_days": 0,
+      "freezer_days": 0,
+      "tips": "整头放干燥阴凉通风网兜处常温保存；切忌整头进冰箱冷藏（低温高湿反而刺激萌芽并导致大蒜特有香气流失）。"
+    },
+    "prep_guide": "刀拍后切末静置1~2分钟，蒜素生成更充分；做金银蒜或爆炒防糊可先冷水淘洗一次蒜末表面黏液并沥干，再中小火油煸至微金黄。",
+    "cooking_science": "大蒜含糖量高且水分少，猛火爆炒3秒即碳化发黑变苦；想出浓蒜香宜在温油（约120~140°C）下慢慢煸香，或者分两次下锅（一半先煸香，一半起锅前放保留鲜辣蒜气）。",
+    "common_pitfalls": "滚油冒烟时先丢蒜末爆锅导致焦苦；把大蒜放进潮湿冰箱导致快速生芽干瘪。",
+    "recommended_methods": [
+      "爆香",
+      "凉拌调味",
+      "蒜蓉蒸",
+      "烤整蒜"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "猪里脊",
+    "aliases": [
+      "里脊肉",
+      "小里脊",
+      "通脊"
+    ],
+    "pinyin_abbr": "zlj",
+    "category": "meat",
+    "is_common_pantry": false,
+    "is_quick_pill": true,
+    "allergen_tag": null,
+    "avg_price_per_500g": 18.0,
+    "characteristics": "猪脊背内侧运动量最少的纯瘦肉，几乎不含脂肪与坚韧筋膜，肌纤维细嫩、口感软滑，但缺乏油脂保护极易因过度加热失水变柴。",
+    "selection_tips": "选色泽淡红均匀、表面湿润不粘手、按压有弹性且无酸腥异味的新鲜冷鲜肉。",
+    "storage_guide": {
+      "room_days": 0,
+      "fridge_days": 3,
+      "freezer_days": 60,
+      "tips": "0~4°C冷藏不超过3天；切丝或切块按每次用量分装冷冻，食用前提前半天放入冷藏室解冻。"
+    },
+    "prep_guide": "逆纹或斜切细丝/薄片（切太粗不易熟且易老），遵循「盐水打底 + 少量水/葱姜水抓匀吸收 + 干淀粉 + 封油」的上浆顺序腌10分钟。",
+    "cooking_science": "里脊纯瘦肉在70°C以上快速收缩挤出汁液；通过淀粉糊化和表层封油形成保护屏障，中温滑油1~2分钟至刚变白定型即刻捞出，能留住最多内部汁水。",
+    "common_pitfalls": "不腌制直接用大火干炒，或将里脊肉拿来长时间炖煮，结果口感干硬塞牙。",
+    "recommended_methods": [
+      "滑炒",
+      "糖醋炸",
+      "水煮滑片",
+      "涮"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "五花肉",
+    "aliases": [
+      "三层肉",
+      "肋条肉"
+    ],
+    "pinyin_abbr": "whr",
+    "category": "meat",
+    "is_common_pantry": false,
+    "is_quick_pill": true,
+    "allergen_tag": null,
+    "avg_price_per_500g": 18.0,
+    "characteristics": "肥瘦相间五层分布、带猪皮与丰富结缔组织，油脂含量高且自带肉类内酯甜香；既可中小火煸出油脂做回锅/小炒，也最适合慢炖红烧。",
+    "selection_tips": "挑肥瘦层次分明（下五花最佳）、猪皮洁白干净有弹性、肥肉部分紧实不松散的肋条肉。",
+    "storage_guide": {
+      "room_days": 0,
+      "fridge_days": 3,
+      "freezer_days": 90,
+      "tips": "洗净擦干按单次炖或炒的份量整块分装冷冻；想切极薄五花肉片可把肉冷冻至半硬状态再切。"
+    },
+    "prep_guide": "炖红烧肉时带皮块冷水下锅加葱姜料酒焯水去腥，再小火干煸出部分肥油至四面微黄；做小炒肉时先将薄片小火煸至卷曲微焦出油最不腻。",
+    "cooking_science": "猪皮与瘦肉间含有大量胶原蛋白，须在90°C左右微沸慢炖45~60分钟才能转化为软糯入口即化的明胶，同时肥油部分析出并与糖色焦糖化反应融合。",
+    "common_pitfalls": "红烧肉焯水后直接用冷水冲或炖煮中途加冷水，造成肉质紧缩发硬；火太大导致外糊内不软糯。",
+    "recommended_methods": [
+      "红烧",
+      "小炒",
+      "回锅",
+      "扣肉蒸",
+      "干煸"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "猪排骨",
+    "aliases": [
+      "排骨",
+      "肋排",
+      "小排"
+    ],
+    "pinyin_abbr": "zpg",
+    "category": "meat",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 26.0,
+    "characteristics": "骨肉相连且含骨髓与肌间筋膜，中段纯肋排（小排）肉嫩骨细适合糖醋、清蒸或红烧；脊骨与筒骨适合长时间炖汤。",
+    "selection_tips": "挑颜色淡红鲜亮、骨截面呈红润色而非暗黑发干、肉紧贴骨头不松垮、闻着无酸臭味的小排。",
+    "storage_guide": {
+      "room_days": 0,
+      "fridge_days": 2,
+      "freezer_days": 90,
+      "tips": "请摊主剁好合适大小，回家尽量不沾生水或只控干后直接按顿分装密封冷冻；食用前冷藏室缓慢解冻。"
+    },
+    "prep_guide": "清蒸排骨不用焯水，改用加了面粉或盐的清水抓洗浸泡15分钟彻底去尽血水沥干再腌；炖汤或红烧则用冷水加料酒姜片焯去浮沫后热水下锅。",
+    "cooking_science": "肋骨周围包裹着富含风味氨基酸的结缔组织，炖煮时慢慢溶出鲜味；焯水必须用冷水缓慢升温，才能让血红蛋白充分凝固为浮沫排出而非被热水瞬间封死在内部。",
+    "common_pitfalls": "排骨用滚烫开水直接焯水把血水锁死在骨肉里发腥；炖排骨汤前段就放足盐导致肉质紧缩发柴且汤不易白。",
+    "recommended_methods": [
+      "炖汤",
+      "红烧",
+      "糖醋",
+      "清蒸",
+      "焖饭"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "猪肉末",
+    "aliases": [
+      "肉馅",
+      "肉糜",
+      "猪肉馅"
+    ],
+    "pinyin_abbr": "zrm",
+    "category": "meat",
+    "is_common_pantry": false,
+    "is_quick_pill": true,
+    "allergen_tag": null,
+    "avg_price_per_500g": 16.0,
+    "characteristics": "机械绞碎或手工剁碎的猪肉（三肥七瘦最佳），极易熟且出香迅速，是麻婆豆腐、肉末茄子、肉饼蒸蛋、饺子丸子的核心提味搭档。",
+    "selection_tips": "选带30%左右肥肉的前腿或梅花肉现场绞制或手剁，纯瘦肉末做肉丸或肉馅容易干硬发渣。",
+    "storage_guide": {
+      "room_days": 0,
+      "fridge_days": 1,
+      "freezer_days": 45,
+      "tips": "绞碎肉表面积巨大、微生物极易繁殖，买回当天不用必须压平密封冷冻（按薄片状冻好，解冻极快），冷藏绝不可超过24小时。"
+    },
+    "prep_guide": "下锅炒散时冷油或温油下锅用锅铲背压散炒至变白吐油后再加料酒调料；做肉饼或丸子需顺同一方向分次打入葱姜水搅拌上劲。",
+    "cooking_science": "热锅直接倒整团肉末极易外层瞬间凝固抱成大肉坨；温油慢滑打散既能把颗粒炒散酥香，又能逼出猪油包裹蔬菜或豆腐。",
+    "common_pitfalls": "买回成品肉馅常温放置或冷藏两三天再吃（极易变质）；干锅高温直接下团状肉末炒成硬肉疙瘩。",
+    "recommended_methods": [
+      "煸炒",
+      "蒸肉饼",
+      "丸子",
+      "调饺子馅"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "鸡胸肉",
+    "aliases": [
+      "鸡脯肉",
+      "鸡大胸"
+    ],
+    "pinyin_abbr": "jxr",
+    "category": "meat",
+    "is_common_pantry": false,
+    "is_quick_pill": true,
+    "allergen_tag": null,
+    "avg_price_per_500g": 10.0,
+    "characteristics": "由白肌纤维为主构成的高蛋白低脂肉类，脂肪与结缔组织极少，熟得非常快但过熟时失水率极高，几乎没有油脂润滑很容易吃起来如木屑。",
+    "selection_tips": "选颜色呈粉白透亮、肉质紧实有弹性、按压无大量出水积液的新鲜鸡胸肉。",
+    "storage_guide": {
+      "room_days": 0,
+      "fridge_days": 2,
+      "freezer_days": 90,
+      "tips": "表面水分吸干后按单餐份量密封冷冻；若提前切丁腌好再冷冻，解冻直接下锅更入味快手。"
+    },
+    "prep_guide": "切丁或片成蝴蝶薄片后，采用盐+少许糖（盐水腌渍）或蛋清+淀粉+封油腌15分钟；水煮手撕鸡丝则水开后下整块鸡胸转最小火焖熟12分钟即可。",
+    "cooking_science": "鸡胸肉内部温度达到68~72°C即已安全熟透且多汁，超过75°C肌纤维会猛烈挤压水分。用蛋清淀粉裹浆滑炒或低温焖煮，是解决发柴的核心。",
+    "common_pitfalls": "整块厚鸡胸肉不片薄直接大火煎到全熟（外焦干内夹生），或放沸水中猛滚20分钟煮成柴丝。",
+    "recommended_methods": [
+      "滑炒",
+      "水煮手撕",
+      "香煎",
+      "烤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "鸡腿肉",
+    "aliases": [
+      "琵琶腿",
+      "鸡全腿",
+      "鸡腿肉丁"
+    ],
+    "pinyin_abbr": "jtr",
+    "category": "meat",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 12.0,
+    "characteristics": "运动量较大的红肌与白肌混合部位，肌红蛋白、结缔组织及皮下脂肪明显高于鸡胸，久炖耐煎不易发柴，口感弹嫩丰腴。",
+    "selection_tips": "挑鸡皮完整淡黄透亮、肌肉紧实、骨节无淤血青紫的冰鲜琵琶腿或大鸡腿。",
+    "storage_guide": {
+      "room_days": 0,
+      "fridge_days": 2,
+      "freezer_days": 90,
+      "tips": "清洗沥干分装密封冷冻；鸡皮油脂丰富，长期冷冻尽量抽空空气防氧化哈喇味。"
+    },
+    "prep_guide": "做照烧或焖鸡块推荐用剪刀沿骨剃出整块去骨鸡腿肉，鸡皮面朝下冷锅中小火煎出多余鸡油至金黄脆香；剁块炖煮则提前泡洗净血水。",
+    "cooking_science": "鸡腿肉中胶原蛋白较多且脂肪耐煎，安全熟度可耐受75~82°C仍保持鲜嫩多汁；自带鸡皮煎出的鸡油本身就是极佳的增香介质。",
+    "common_pitfalls": "去骨煎鸡腿时皮朝下立刻大火猛煎导致鸡皮焦糊而内部厚肉仍带血丝。",
+    "recommended_methods": [
+      "香煎照烧",
+      "红烧焖炖",
+      "黄焖",
+      "烤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "三黄鸡",
+    "aliases": [
+      "整鸡",
+      "童子鸡",
+      "清远鸡"
+    ],
+    "pinyin_abbr": "shj",
+    "category": "meat",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 16.0,
+    "characteristics": "中式白切、焖鸡与煲汤代表品种，饲养周期适中，皮薄肉嫩、皮下脂肪适度黄润，煮后鸡皮脆爽、汤汁鲜美。",
+    "selection_tips": "选肉质紧实、皮色淡黄有光泽、胸骨软硬适中（白切选1斤半到2斤嫩鸡，煲汤选年份稍长的母鸡）、腹腔内干净无腥臭的整鸡。",
+    "storage_guide": {
+      "room_days": 0,
+      "fridge_days": 2,
+      "freezer_days": 90,
+      "tips": "彻底清除内脏残余血块并擦干，整鸡或斩块分装密封冷冻，冷藏勿超48小时。"
+    },
+    "prep_guide": "白切/白斩鸡讲究「三提三放」让腹腔内外受热均匀，水开转微沸（约85~90°C）加盖焖浸18分钟再立刻投入冰水浴激冷；炒焖鸡块需尽量斩成大小一致的块。",
+    "cooking_science": "微沸低温浸熟配合冰水急冷能让鸡皮下胶原溶化后迅速凝胶收缩形成「皮脆肉滑骨髓带微红」效果（家庭烹调为确保彻底熟透可适当延长微沸焖熟时间至骨周无生血）。",
+    "common_pitfalls": "整鸡直接丢进大滚沸水持续猛煮30分钟，把鸡胸煮得干柴如木屑、鸡皮破裂脱皮。",
+    "recommended_methods": [
+      "白切浸熟",
+      "煲汤",
+      "焖炖",
+      "盐焗",
+      "汽锅蒸"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "牛肉",
+    "aliases": [
+      "黄牛肉",
+      "鲜牛肉",
+      "肥牛"
+    ],
+    "pinyin_abbr": "nr",
+    "category": "meat",
+    "is_common_pantry": false,
+    "is_quick_pill": true,
+    "allergen_tag": null,
+    "avg_price_per_500g": 42.0,
+    "characteristics": "肌红蛋白含量高故呈深红褐泽，不同部位肌肉运动量差异极大：背部少活动的里脊、西冷细嫩适快炒煎烤；经常承重活动的颈、肩、牛腩及腱子部位结缔组织胶原蛋白丰富，必须靠湿热慢炖转化为明胶才能软烂多汁。",
+    "selection_tips": "按烹饪方式选部位：快炒选牛里脊/上脑（纹理细腻、脂肪适中），炖煮选牛腩/牛腱（筋膜与脂肪分布均匀）；新鲜牛肉色泽红润有光泽、按压有弹性、无刺鼻酸败味且不过度渗水。",
+    "storage_guide": {
+      "room_days": 0,
+      "fridge_days": 3,
+      "freezer_days": 90,
+      "tips": "生鲜牛肉买回后如2~3天内食用可置于0~4°C冷藏下层（避免血水滴落污染熟食）；长期保存须按单次用量分装抽空或紧裹保鲜膜放入-18°C冷冻，提前一夜转入冷藏室缓慢解冻以减少汁液流失。"
+    },
+    "prep_guide": "快炒牛肉必须逆着肌肉纤维纹理切片或切丝以缩短肌纤维长度；切好后可用少量盐、生抽、清水分次抓打上浆，再用淀粉和少许食用油封住水分。",
+    "cooking_science": "肌肉细胞内蛋白质加热至约70°C时已大量收缩并挤出占肉重约35%~40%的汁液，若继续大火猛炒会让里脊迅速变柴咬不动；相反，牛腩与牛腱中绳索状交叉链接的胶原蛋白只有在湿热环境中持续加热，才会解旋溶化成滑润粘稠的明胶，既软化肉质又让汤汁浓郁。",
+    "common_pitfalls": "1. 把适合炖煮的牛腱、牛腩拿去大火爆炒，咬起来硬如橡皮；2. 把牛里脊长期炖煮，导致肌纤维彻底干柴缩水；3. 顺着肉丝纹理直切，炒完塞牙嚼不断。",
+    "recommended_methods": [
+      "炒",
+      "炖",
+      "煎",
+      "烤",
+      "涮"
+    ],
+    "review_status": "approved",
+    "safety_notes": "【食安提示】生牛肉处理砧板与刀具须与熟食、凉拌菜严格分开；绞碎牛肉馅表面积大更易混入细菌，家庭烹饪牛肉馅饼或肉末务必完全熟透。",
+    "evidence_sources": [
+      {
+        "external_id": "milk_eggs_meat_fish-ch004-s0189",
+        "book": "食物与厨艺·奶蛋肉鱼",
+        "chapter": "乳与乳制品"
+      },
+      {
+        "external_id": "milk_eggs_meat_fish-ch004-s0195",
+        "book": "食物与厨艺·奶蛋肉鱼",
+        "chapter": "乳与乳制品"
+      },
+      {
+        "external_id": "milk_eggs_meat_fish-ch004-s0201",
+        "book": "食物与厨艺·奶蛋肉鱼",
+        "chapter": "乳与乳制品"
+      },
+      {
+        "external_id": "dough_sauces_desserts_drinks-ch002-s0123",
+        "book": "食物与厨艺·面食酱料甜点饮料",
+        "chapter": "chapter 1"
+      }
+    ]
+  },
+  {
+    "name": "牛腩",
+    "aliases": [
+      "牛肋腩",
+      "坑腩",
+      "牛腩块"
+    ],
+    "pinyin_abbr": "nl",
+    "category": "meat",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 38.0,
+    "characteristics": "牛腹部带筋膜、脂肪与瘦肉的复合部位，富含交联度高的绳索状胶原蛋白，生吃咬不动，但经长时慢炖转化成明胶后软烂弹滑无比。",
+    "selection_tips": "挑肥瘦相间带清晰白色筋膜（如牛肋条或坑腩）、肉色深红有弹性、不带过厚纯白肥油块的牛腩。",
+    "storage_guide": {
+      "room_days": 0,
+      "fridge_days": 3,
+      "freezer_days": 90,
+      "tips": "切大块分装密封冷冻，使用前冷藏缓慢解冻。"
+    },
+    "prep_guide": "切3~4厘米大块（炖后缩水明显，切太小易碎）；冷水浸泡30分钟泡出血水，再冷水下锅加料酒姜片焯水后用热水洗净。",
+    "cooking_science": "牛腩里的胶原蛋白在70~85°C开始解旋，在持续微沸（约90~95°C）状态下维持60~90分钟（或高压锅压25分钟）才能彻底水解成润滑明胶，同时不把肌纤维过度脱水。",
+    "common_pitfalls": "拿去爆炒当小炒牛肉；或者炖煮中途加冷水、火太旺把肉汁逼干，仅炖20分钟就出锅咬不动。",
+    "recommended_methods": [
+      "番茄炖",
+      "红烧土豆炖",
+      "咖喱焖",
+      "清炖萝卜"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "羊肉",
+    "aliases": [
+      "羊腿肉",
+      "羊排",
+      "羊肉卷"
+    ],
+    "pinyin_abbr": "yr",
+    "category": "meat",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 40.0,
+    "characteristics": "脂肪中富含独特的支链脂肪酸与百里酚挥发物，形成标志性温润羊香（膻味来源）。羔羊腿肉嫩适爆炒烤，羊腩羊排适搭配白萝卜慢炖。",
+    "selection_tips": "选色泽鲜红略深、脂肪洁白细密、肌纤维细嫩、无刺鼻氨臭味的羊肉；羊腿或羊排最百搭。",
+    "storage_guide": {
+      "room_days": 0,
+      "fridge_days": 3,
+      "freezer_days": 90,
+      "tips": "密封冷冻保存，避免直接裸放吸收冰箱串味；羊肉卷切忌反复解冻再冻。"
+    },
+    "prep_guide": "炖羊肉冷水浸泡1小时去血水，焯水加葱姜、白萝卜块或少量料酒、花椒、橘皮去膻；爆炒羊肉片需用大葱、孜然、洋葱和大火快炒。",
+    "cooking_science": "羊肉膻味分子大多溶于脂肪，与白萝卜、葱姜蒜、孜然、花椒等芳香物同炖，能借助挥发性香气中和支链脂肪酸气味并随水蒸气散出。",
+    "common_pitfalls": "炖羊肉加过多八角桂皮等重香料反而遮盖羊肉本身鲜香（行话「猪不椒、羊不料」）；冷水洗焯好的羊肉或中途添凉水。",
+    "recommended_methods": [
+      "清炖萝卜",
+      "葱爆",
+      "红焖",
+      "涮火锅",
+      "烤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "腊肠",
+    "aliases": [
+      "广式香肠",
+      "川味腊肠",
+      "风干肠"
+    ],
+    "pinyin_abbr": "lc",
+    "category": "meat",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 32.0,
+    "characteristics": "经过腌制与风干脱水的熟成肉制品，水分低、盐分与风味氨基酸浓度极高。广式腊肠偏甜带酒香，川味腊肠麻辣烟熏感足，仅需极少量即可给整道菜提鲜。",
+    "selection_tips": "看外观干爽紧实、肥瘦颗粒分明（白肉透亮不发黄出哈喇油）、闻着有纯正酒香或熏香无酸败味。",
+    "storage_guide": {
+      "room_days": 14,
+      "fridge_days": 60,
+      "freezer_days": 180,
+      "tips": "真空包装常温阴凉可放半月，开封后用保鲜袋包好放冰箱冷藏或直接冷冻，防止脂肪氧化泛黄。"
+    },
+    "prep_guide": "斜刀切片以增大表面积释放风味（也可先整根温水洗净上锅蒸5分钟回软更好切不碎）；与青椒、荷兰豆、米饭同蒸同炒时整道菜务必少放盐。",
+    "cooking_science": "腊肠在腌制风干中蛋白质已被蛋白酶部分分解出大量谷氨酸和肌苷酸等鲜味小分子，且脂肪易在温热时缓慢溶出包裹米饭或素菜。",
+    "common_pitfalls": "冷油或大火干煎腊肠太久导致糖分焦黑发苦、瘦肉干硬咬不动；搭配素菜时按正常量放盐造成整道菜咸齁。",
+    "recommended_methods": [
+      "煲仔焖饭",
+      "快炒",
+      "蒸切片"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "鲜虾",
+    "aliases": [
+      "基围虾",
+      "白灼虾",
+      "虾仁"
+    ],
+    "pinyin_abbr": "xx",
+    "category": "seafood",
+    "is_common_pantry": false,
+    "is_quick_pill": true,
+    "allergen_tag": "shellfish",
+    "avg_price_per_500g": 35.0,
+    "characteristics": "甲壳类水产，富含甘氨酸（带来天然清甜）与呈鲜肌苷酸；虾肉肌纤维极短且几乎无胶原结缔组织，受热极快熟、极易过火缩成橡皮球。",
+    "selection_tips": "活虾选活跃弹跳、虾壳青亮透明、虾头与虾身连接紧密无黑头脱落；冰鲜虾选头尾完整、闻着只有淡淡海鲜清味无氨臭的。",
+    "storage_guide": {
+      "room_days": 0,
+      "fridge_days": 1,
+      "freezer_days": 60,
+      "tips": "活虾当餐烹饪最佳；需要冻存时将鲜虾装入矿泉水瓶或保鲜盒加水没过虾身冷冻（冰封隔绝氧气），化冻后几乎保持鲜弹口感。"
+    },
+    "prep_guide": "用牙签从虾背第二节挑出黑色虾线并剪去长须与枪刺；开背虾仁更易入味且受热卷曲漂亮。炒虾仁可用少许盐、白胡椒和半个蛋清、淀粉抓匀。",
+    "cooking_science": "虾青素与蛋白质结合呈青灰色，受热变性分离后显现鲜艳虾红；虾肉在55~65°C即已熟嫩，刚蜷曲成「C」字形即可出锅，卷成紧实「O」字形往往已经老了。",
+    "common_pitfalls": "白灼鲜虾水煮超过3~5分钟导致肉质紧缩发柴；冰冻虾仁在室温泡水半天解冻导致鲜味尽失、煮出腥味。",
+    "recommended_methods": [
+      "白灼",
+      "油焖",
+      "清炒",
+      "蒜蓉蒸",
+      "做汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "鲈鱼",
+    "aliases": [
+      "海鲈鱼",
+      "加州鲈鱼"
+    ],
+    "pinyin_abbr": "ly",
+    "category": "seafood",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": "fish",
+    "avg_price_per_500g": 20.0,
+    "characteristics": "肉质洁白成蒜瓣状、刺少无肌间小刺、油脂适中腥味较淡，是最适合家庭清蒸与老人孩子食用的经典海淡两用鱼。",
+    "selection_tips": "选鱼眼清澈饱满微凸、鱼鳃鲜红无黏液、鱼腹紧实不鼓胀、手指按压鱼身能迅速回弹的活鱼或冰鲜鱼（1~1.3斤左右清蒸火候最佳）。",
+    "storage_guide": {
+      "room_days": 0,
+      "fridge_days": 1,
+      "freezer_days": 30,
+      "tips": "宰杀刮鳞去净内脏及腹腔黑膜、贴骨血后控干，1天内做可冷藏，过夜需紧裹保鲜膜冷冻。"
+    },
+    "prep_guide": "清蒸前务必刮除鱼腹内贴脊骨的那层瘀血与黑膜，用厨房纸彻底抹干表面黏液（鱼腥味大户），在鱼身斜划几刀并用葱姜垫底架空盘面。",
+    "cooking_science": "鱼肉蛋白仅在50~60°C就开始凝固，结缔组织极少，水开后入蒸锅大火足汽蒸7~9分钟（视鱼大小）再虚蒸2分钟即达中心熟透且极致嫩滑；用葱姜架空盘面防止腥汤浸泡鱼背。",
+    "common_pitfalls": "未洗净腹内黑膜贴骨血，直接倒掉蒸出来的腥汤后又把蒸鱼豉油直接淋到生葱丝上而不浇热油激香；或一蒸就是20分钟变成干硬鱼干。",
+    "recommended_methods": [
+      "清蒸",
+      "红烧",
+      "酸菜鱼片",
+      "香煎"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "带鱼",
+    "aliases": [
+      "刀鱼",
+      "裙带鱼"
+    ],
+    "pinyin_abbr": "dy",
+    "category": "seafood",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": "fish",
+    "avg_price_per_500g": 22.0,
+    "characteristics": "深海无鳞鱼类，体表覆有一层富含不饱和脂肪酸的银白色「银脂」，肉质细腻紧实，干煎、糖醋或红烧极香；冰鲜或急冻品居多。",
+    "selection_tips": "选银脂完整银亮、鱼眼清亮、肉质紧实有弹性、中段宽度适中（约3~4指宽，东海小眼带鱼肉更细嫩）的带鱼。",
+    "storage_guide": {
+      "room_days": 0,
+      "fridge_days": 1,
+      "freezer_days": 60,
+      "tips": "带鱼富含不饱和脂肪容易氧化产生鱼油哈味，应切段擦干密封冷冻并尽量在2个月内食用。"
+    },
+    "prep_guide": "剪去背鳍和腹鳍（剔掉背刺），剖开鱼腹彻底刮除黑色膜与贴骨血，切段后两面划小刀，用盐、料酒、葱姜腌15分钟；煎前务必用厨房纸彻底吸干水分或拍极薄一层干淀粉。",
+    "cooking_science": "鱼皮薄极易粘锅破皮。锅烧透滑润热油（热锅凉油或生姜擦锅），擦干且扑薄粉的带鱼下锅后前2分钟切忌翻动，待底面蛋白质凝固金黄自然脱锅再翻面。",
+    "common_pitfalls": "使劲用钢丝球把营养丰富且提香的银脂全搓掉（仅刮去肚内黑膜即可）；下锅没吸干水湿漉漉就煎，导致油花四溅且鱼皮全粘在锅底。",
+    "recommended_methods": [
+      "干煎",
+      "红烧",
+      "糖醋",
+      "糟溜"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "黄花鱼",
+    "aliases": [
+      "大黄鱼",
+      "小黄鱼",
+      "黄鱼"
+    ],
+    "pinyin_abbr": "hhy",
+    "category": "seafood",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": "fish",
+    "avg_price_per_500g": 24.0,
+    "characteristics": "肌纤维极短且呈蒜瓣形排布，脂肪细腻鲜香、鱼肉嫩滑易碎，极适合清蒸、家烧（雪菜焖）或香煎小黄鱼。",
+    "selection_tips": "选鱼身金黄自然（忌过度艳黄疑似染色）、眼球明亮不混浊、鳃色鲜红、鱼体挺拔硬实的冰鲜黄花鱼。",
+    "storage_guide": {
+      "room_days": 0,
+      "fridge_days": 1,
+      "freezer_days": 45,
+      "tips": "处理干净内脏和鱼鳞擦干冷冻；冷藏不宜过夜。"
+    },
+    "prep_guide": "刮净细鳞并洗清腹腔黑膜；若做家烧黄鱼，煎鱼前用生姜片擦热锅底或拍薄粉下锅两面定型后直接加开水炖煮，切忌反复用铲子翻动鱼身。",
+    "cooking_science": "黄鱼胶原较少、肉质比鲈鱼更软嫩易散；煎定型后在炖汤阶段靠端锅轻晃受热，能保证鱼身完整且汤汁乳化浓白。",
+    "common_pitfalls": "炖鱼途中不断拿锅铲去翻面搅动，把鲜嫩黄鱼翻成一锅碎鱼渣。",
+    "recommended_methods": [
+      "家烧",
+      "清蒸",
+      "香煎",
+      "红烧"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "草鱼",
+    "aliases": [
+      "鲩鱼",
+      "草鲩"
+    ],
+    "pinyin_abbr": "cy",
+    "category": "seafood",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": "fish",
+    "avg_price_per_500g": 10.0,
+    "characteristics": "常见平价淡水鱼，肉厚实、油脂适中但自带淡水土腥味且脊背含细小肌间刺，特别适合片成鱼片做水煮/酸菜鱼，或切块红烧炖豆腐。",
+    "selection_tips": "选游动有力、体表滑亮无伤斑的活鱼（2~3斤肉质最佳），请摊主代为片鱼片或剁块。",
+    "storage_guide": {
+      "room_days": 0,
+      "fridge_days": 1,
+      "freezer_days": 30,
+      "tips": "淡水鱼腥味重极易腐败变味，买回当天吃最新鲜；切块后盐渍控水可短时冷藏。"
+    },
+    "prep_guide": "去土腥关键三点：刮净肚内黑膜、抽掉鱼身两侧白筋（腥线）、彻底洗净鱼血。鱼片用盐抓洗掉黏液后再用蛋清和淀粉上浆。",
+    "cooking_science": "淡水鱼土腥味部分源于泥土细菌代谢产物，多集中在体表黏液与腹膜血水中；鱼片上浆后利用微沸水（约85°C）分批滑烫30~40秒定型即可，久煮易散。",
+    "common_pitfalls": "草鱼带黑膜不抽腥线直接清蒸（土腥味极重，草鱼更适合酸菜、红烧、剁椒或酥炸）；水煮鱼片直接扔进翻滚沸水猛煮致碎。",
+    "recommended_methods": [
+      "酸菜鱼片",
+      "红烧鱼块",
+      "剁椒鱼",
+      "煎炖豆腐"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "蛤蜊",
+    "aliases": [
+      "花蛤",
+      "白蛤",
+      "文蛤"
+    ],
+    "pinyin_abbr": "gl",
+    "category": "seafood",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": "shellfish",
+    "avg_price_per_500g": 8.0,
+    "characteristics": "双壳贝类，富含牛磺酸、琥珀酸（贝类独有的浓郁鲜甜来源）以及矿物质。价格实惠、出鲜极强，配丝瓜/冬瓜煮汤或辣炒极其下饭。",
+    "selection_tips": "选外壳紧闭或轻触会迅速闭合、水盆中伸出水管喷水活跃、无臭腥味的活蛤蜊；浮在水面张大嘴不动的死贝务必挑出扔掉。",
+    "storage_guide": {
+      "room_days": 0,
+      "fridge_days": 1,
+      "freezer_days": 0,
+      "tips": "贝类死后极易滋生细菌变质，必须当日现买现吃；短时暂存可用湿毛巾盖住放冰箱冷藏（不要直接泡在淡水里会憋死）。"
+    },
+    "prep_guide": "吐沙：用接近海水浓度的淡盐水（约1升水加25~30克盐）没过蛤蜊，滴几滴食用油或放个铁勺，避光静置1~2小时吐尽泥沙，再用清水冲洗外壳。",
+    "cooking_science": "贝类加热到外壳自然张开即已熟透释放鲜味汤汁；过度加热会导致闭壳肌急剧收缩把蛤蜊肉缩成硬小疙瘩。若与鸡蛋做蒸蛋，先水焯开口取原汤滤沙兑蛋液鲜美无比。",
+    "common_pitfalls": "用完全无盐的纯自来水泡蛤蜊反而憋死不吐沙；煮汤或爆炒蛤蜊时有死贝混入毁掉一锅菜（不开口的死蛤蜊直接挑弃）。",
+    "recommended_methods": [
+      "辣炒",
+      "葱油焖",
+      "煮汤",
+      "蒸蛋"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "鱿鱼",
+    "aliases": [
+      "鲜鱿",
+      "鱿鱼须",
+      "小管"
+    ],
+    "pinyin_abbr": "yy",
+    "category": "seafood",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": "shellfish",
+    "avg_price_per_500g": 22.0,
+    "characteristics": "头足类海鲜，肌肉由纵横交叉的致密胶原和肌丝构成，不含脂肪且极易瞬间熟透（10~30秒即可），超时立即变得硬韧嚼不动。",
+    "selection_tips": "挑表面呈自然粉褐斑点、表膜完整湿润、肉身透明有弹性、闻起来没有氨水刺鼻味的鲜鱿鱼（警惕浸泡过强碱发白肿大的水发品）。",
+    "storage_guide": {
+      "room_days": 0,
+      "fridge_days": 1,
+      "freezer_days": 45,
+      "tips": "撕去表膜、抽掉透明软骨（海螵蛸/软骨）洗净控干后密封冷冻。"
+    },
+    "prep_guide": "撕去紫红薄皮，在内侧切交叉麦穗花刀（受热卷曲漂亮且易入味），先入加了料酒姜片的滚水快速焯15秒至刚刚打卷立刻捞出冰镇控干，再猛火快炒20秒挂汁。",
+    "cooking_science": "头足类肌肉受热约55~60°C即产生理想脆弹，一旦超过70°C长期加热则会迅速收缩挤出水分并使结缔组织紧绷，变得像橡胶一样嚼不烂（除非炖煮1小时以上彻底水解）。",
+    "common_pitfalls": "生鱿鱼直接入炒锅慢炒好几分钟，不仅出大量腥汤，鱿鱼卷还又缩水又嚼不烂。",
+    "recommended_methods": [
+      "爆炒",
+      "铁板煎",
+      "白灼",
+      "干煸"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "紫菜",
+    "aliases": [
+      "干紫菜",
+      "头水紫菜",
+      "烤海苔"
+    ],
+    "pinyin_abbr": "zc",
+    "category": "seafood",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 30.0,
+    "characteristics": "海洋红藻干制品，天然富含极高浓度的游离谷氨酸与肌苷酸，是家庭5分钟快手汤（紫菜蛋花汤）的核心天然鲜味引擎。",
+    "selection_tips": "选色泽乌黑带紫、叶片轻薄均匀、干燥无潮软、杂质少且带有清淡海藻鲜香的免洗头水紫菜。",
+    "storage_guide": {
+      "room_days": 90,
+      "fridge_days": 180,
+      "freezer_days": 365,
+      "tips": "极易受潮发软变质并散发腥味，开封后务必挤出空气严密密封置于阴凉避光处或冰箱冷藏/冷冻。"
+    },
+    "prep_guide": "免洗优质紫菜直接撕小块（带少量细沙的普通散装紫菜可快速过水沥干）；煮蛋花汤时先关小火淋蛋液再放撕碎紫菜，借余温泡软即可，最后滴香油和白胡椒粉。",
+    "cooking_science": "紫菜细胞壁薄且游离鲜味物质极易溶于热水，只需在热汤中浸泡十余秒即可完全释放鲜味；久煮反而会导致紫菜融烂发黑并破坏清爽海藻香气。",
+    "common_pitfalls": "紫菜从冷水一直猛煮10分钟煮成黑色烂泥，既影响卖相又发腥。",
+    "recommended_methods": [
+      "快手蛋花汤",
+      "馄饨汤底",
+      "紫菜包饭",
+      "拌饭"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "鸡蛋",
+    "aliases": [
+      "鸡子",
+      "笨鸡蛋",
+      "草鸡蛋"
+    ],
+    "pinyin_abbr": "jd",
+    "category": "egg_dairy",
+    "is_common_pantry": false,
+    "is_quick_pill": true,
+    "allergen_tag": "egg",
+    "avg_price_per_500g": 6.5,
+    "characteristics": "由浓稠/稀薄蛋白与卵磷脂含量丰富的蛋黄组成。随存放时间延长，蛋白逐渐偏碱性并变稀，气室因水分蒸发扩大；水煮、煎、炒、蒸全凭蛋白质热变性凝固，而蛋黄卵磷脂则是极佳的天然乳化剂。",
+    "selection_tips": "观察生产日期，挑选壳面完整、表面微带粉质感而非光亮打蜡、拿在手里坠手、摇晃无明显晃动水声的新鲜鸡蛋；若需做水煮剥壳蛋，反而适合选用冷藏存放数天的鸡蛋（更好剥壳）。",
+    "storage_guide": {
+      "room_days": 7,
+      "fridge_days": 30,
+      "freezer_days": 60,
+      "tips": "买回家后放在冰箱冷藏室深处稳固隔层（避免放在频繁震动开关门的门架上加速蛋白变稀），钝端朝上或平放均可；切勿水洗蛋壳后再冷藏以免破坏天然保护膜。敲开打散后的蛋液须密封冷藏并在1~2天内用完。"
+    },
+    "prep_guide": "蒸蛋羹前顺同一方向充分搅打后用细滤网过筛一次，并加1.2~1.5倍温水搅匀静置消泡；煎蛋、水波蛋优选新鲜浓蛋白多的高鲜度鸡蛋，避免摊成扁平散边。",
+    "cooking_science": "蛋白约62°C起开始凝固、蛋黄约68°C凝固；温度一旦逼近或超过沸点且加热过久，蛋白质网络会剧烈收缩挤出水分（蒸蛋出现蜂窝、炒蛋变柴），并产生更多硫化氢与铁离子反应使蛋黄表面发绿发灰。非常新鲜的鸡蛋蛋白偏酸、内壳膜粘附力强，水煮不易剥壳，稍放置几天蛋白碱性升高后反而极易剥壳。",
+    "common_pitfalls": "1. 带壳整颗放入冷冻室导致蛋液膨胀撑破蛋壳；2. 用100°C刚烧开的滚水冲蛋液直接大火猛蒸，导致表面起泡、内部布满蜂窝孔洞；3. 鸡蛋在冰箱存放前先用水冲洗干净，洗掉了阻挡细菌的壳表保护膜。",
+    "recommended_methods": [
+      "炒",
+      "蒸",
+      "煮",
+      "煎",
+      "炖汤"
+    ],
+    "review_status": "approved",
+    "safety_notes": "【过敏与食安提示】蛋白中的卵白蛋白是常见高发过敏原（尤其低龄儿童需留意）；生蛋液易携带微生物，家庭烹饪建议彻底加热凝固，打完生蛋液的碗筷与双手应及时清洗。",
+    "evidence_sources": [
+      {
+        "external_id": "milk_eggs_meat_fish-ch004-s0113",
+        "book": "食物与厨艺·奶蛋肉鱼",
+        "chapter": "乳与乳制品"
+      },
+      {
+        "external_id": "milk_eggs_meat_fish-ch004-s0114",
+        "book": "食物与厨艺·奶蛋肉鱼",
+        "chapter": "乳与乳制品"
+      },
+      {
+        "external_id": "milk_eggs_meat_fish-ch004-s0115",
+        "book": "食物与厨艺·奶蛋肉鱼",
+        "chapter": "乳与乳制品"
+      },
+      {
+        "external_id": "milk_eggs_meat_fish-ch004-s0117",
+        "book": "食物与厨艺·奶蛋肉鱼",
+        "chapter": "乳与乳制品"
+      },
+      {
+        "external_id": "milk_eggs_meat_fish-ch004-s0125",
+        "book": "食物与厨艺·奶蛋肉鱼",
+        "chapter": "乳与乳制品"
+      }
+    ]
+  },
+  {
+    "name": "咸鸭蛋",
+    "aliases": [
+      "咸蛋",
+      "盐蛋",
+      "咸蛋黄"
+    ],
+    "pinyin_abbr": "xyd",
+    "category": "egg_dairy",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": "egg",
+    "avg_price_per_500g": 12.0,
+    "characteristics": "经高盐腌制后，鸭蛋蛋黄脂肪聚集析出红油、蛋白高盐含鲜。单用咸蛋黄炒碎后极易呈起沙泡沫状，是焗南瓜、豆腐、玉米的天然浓郁咸鲜酱基底。",
+    "selection_tips": "挑外壳洁净无裂纹、摇晃无明显晃荡水声的熟制流油咸鸭蛋（若用生咸鸭蛋单独取蛋黄，需上锅喷白酒蒸10分钟再碾碎炒沙）。",
+    "storage_guide": {
+      "room_days": 30,
+      "fridge_days": 60,
+      "freezer_days": 0,
+      "tips": "熟制真空咸蛋可阴凉存放，已煮熟或散装宜放冰箱冷藏并于保质期内用完；单取出来的咸蛋白极咸不要浪费可加大量豆腐/冬瓜少放盐煮汤。"
+    },
+    "prep_guide": "做金沙（咸蛋黄焗）菜肴只取蛋黄压成细腻碎泥；冷油小火下锅不断铲炒蛋黄泥，直到表面冒出密集细白泡沫并泛沙起香时，迅速倒入预熟的主料翻匀挂沙。",
+    "cooking_science": "高盐分破坏了蛋黄脂蛋白微球稳定性使油脂释出；小火温油搅拌加热能把残留水汽蒸发、将微粒油脂与蛋白颗粒一起起泡，形成香气爆棚的金黄「蟹粉感」泡沫裹住主料。",
+    "common_pitfalls": "大火猛炒蛋黄瞬间焦黑结块；咸蛋黄焗菜时又额外按常规加盐导致过咸。",
+    "recommended_methods": [
+      "炒沙焗菜",
+      "做豆腐羹",
+      "蒸肉饼",
+      "配粥直接吃"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "鹌鹑蛋",
+    "aliases": [
+      "小蛋"
+    ],
+    "pinyin_abbr": "acd",
+    "category": "egg_dairy",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": "egg",
+    "avg_price_per_500g": 9.0,
+    "characteristics": "个头小巧（约10克/颗）、蛋白占比与韧性高、蛋黄浓香，耐卤耐炖不容易碎，特别适合红烧肉、可乐鸡翅或孩子一餐一两口吃完。",
+    "selection_tips": "选蛋壳花纹清晰、外壳完整干爽、摇晃无响声的新鲜鹌鹑蛋。",
+    "storage_guide": {
+      "room_days": 5,
+      "fridge_days": 25,
+      "freezer_days": 0,
+      "tips": "置于原盒内放冰箱冷藏深层保存，同样不要提前水洗外壳。"
+    },
+    "prep_guide": "冷水下锅水开后中小火煮4~5分钟即熟透；煮好后立刻投入冷水中，放进带盖密封盒里加少许凉水用力摇晃10秒使蛋壳碎成细网纹，10秒钟就能完整剥一大把。",
+    "cooking_science": "鹌鹑蛋内壳膜韧性较强，水煮后迅速冷水降温让蛋清微缩产生间隙，再摇晃震碎外壳顺膜剥离即可光滑无缺。",
+    "common_pitfalls": "放沸水直接煮导致炸壳；红烧时带湿下油锅虎皮炸导致猛烈炸锅溅油（煎虎皮前务必擦干表面水分）。",
+    "recommended_methods": [
+      "红烧焖肉",
+      "虎皮煎",
+      "五香卤",
+      "做汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "牛奶",
+    "aliases": [
+      "纯牛奶",
+      "鲜牛奶",
+      "牛乳"
+    ],
+    "pinyin_abbr": "nn",
+    "category": "egg_dairy",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": "milk",
+    "avg_price_per_500g": 7.5,
+    "characteristics": "由水、酪蛋白微胶粒、乳清蛋白和乳化良好的乳脂小球组成的天然乳浊液，耐热沸煮不易分层（但极不耐冷冻，解冻会油水分离）。既可做滑嫩炒蛋/炖奶，也可给鱼汤增白增香。",
+    "selection_tips": "日常炒蛋或做甜品选纯牛奶或巴氏鲜奶（配料表只有生牛乳），看清保质期与储藏条件。",
+    "storage_guide": {
+      "room_days": 180,
+      "fridge_days": 7,
+      "freezer_days": 0,
+      "tips": "常温灭菌盒装奶未开封避光常温存放，开封后必须冷藏并在2~3天内用完；切忌冷冻纯牛奶，冰晶会刺破脂肪球膜导致解冻后变成油渣。"
+    },
+    "prep_guide": "做牛奶滑蛋按2颗蛋加30ml纯牛奶的比例搅匀；做炖奶或双皮奶需先煮沸再静置晾出奶皮或过筛；不要在高温强酸汤汁里直接倒冷牛奶以免絮凝。",
+    "cooking_science": "酪蛋白在pH 4.6以下遇强酸会失去负电荷瞬间凝结成豆花状絮块；但加热时牛奶中磷脂与酪蛋白稳定乳化，与蛋液混合能稀释蛋白浓度提高凝固温度，让炒蛋像奶油般柔滑。",
+    "common_pitfalls": "把纯牛奶塞进冷冻室冻冰再化开煮菜出现大量漂浮油粒；煮牛奶猛火不搅导致锅底焦糊结奶皮。",
+    "recommended_methods": [
+      "滑炒蛋",
+      "甜品炖奶",
+      "燕麦粥",
+      "奶香浓汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "黄油",
+    "aliases": [
+      "牛油",
+      "奶油块",
+      "无盐黄油"
+    ],
+    "pinyin_abbr": "hy",
+    "category": "egg_dairy",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": "milk",
+    "avg_price_per_500g": 45.0,
+    "characteristics": "从牛奶稀奶油搅打分离出的约80%以上乳脂与少量水分乳固体混合物，富含丁酸等短链脂肪酸与浓郁奶香，但烟点较低（约150°C），不适合单独用来大火爆炒中餐。",
+    "selection_tips": "烹饪及烘焙首选配料仅有「稀奶油（或巴氏杀菌乳）」的动物性发酵或无盐黄油，避开含氢化植物油的人造黄油。",
+    "storage_guide": {
+      "room_days": 0,
+      "fridge_days": 30,
+      "freezer_days": 180,
+      "tips": "油脂极易吸收冰箱串味且氧化，按10~20克小块切分用油纸包好密封冷冻，日常放冷藏密封盒。"
+    },
+    "prep_guide": "煎牛排或炒口蘑时建议先下少许植物油打底提高混合油烟点，待关小火或临出锅前再放入一小块黄油激香（避免一上来用黄油冒黑烟）；炒西红柿酱加一小块黄油也能明显提升顺滑浓郁度。",
+    "cooking_science": "黄油中约15%的水分和少量乳蛋白在150°C左右就会焦化褐变甚至发黑（若控制得当呈榛子焦香称为「焦化黄油」，过头则发苦）。",
+    "common_pitfalls": "直接把黄油倒进中式大火铁锅里烧到冒烟爆炒，瞬间焦黑并产生油烟焦苦味。",
+    "recommended_methods": [
+      "煎牛排增香",
+      "炒蘑菇",
+      "烤蔬菜",
+      "烘焙"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "嫩豆腐",
+    "aliases": [
+      "南豆腐",
+      "内酯豆腐",
+      "水豆腐"
+    ],
+    "pinyin_abbr": "ndf",
+    "category": "soy",
+    "is_common_pantry": false,
+    "is_quick_pill": true,
+    "allergen_tag": "soy",
+    "avg_price_per_500g": 3.0,
+    "characteristics": "以葡萄糖酸内酯或石膏点卤凝结而成的高含水豆腐（含水约85%~90%），凝胶网络细腻柔嫩如布丁，吸味但极易翻炒碎裂。",
+    "selection_tips": "选盒装密封完好、表面洁白如玉、无发酸异味或浑浊粘液渗出的嫩豆腐；散装南豆腐需现买现吃。",
+    "storage_guide": {
+      "room_days": 0,
+      "fridge_days": 3,
+      "freezer_days": 0,
+      "tips": "未开封盒装内酯豆腐按包装保质期冷藏；已开封拆盒的豆腐须浸入凉白开加少许盐的保鲜盒中加盖冷藏，每天换水并在2天内用完（勿冷冻，否则会变成冻豆腐）。"
+    },
+    "prep_guide": "麻婆豆腐或烧豆腐防碎绝招：切块后放入加了一勺盐的开水（或微沸水）中浸泡/轻煮2分钟捞出沥干，切勿用铁铲大力翻拌，改用锅铲背面轻推或晃锅。",
+    "cooking_science": "淡盐微沸焯烫能瞬间去除部分豆腥味和石膏微涩感，同时高温让大豆蛋白凝胶微微收缩脱水，变得更有弹性韧性、下锅煮炖不容易烂碎。",
+    "common_pitfalls": "冷豆腐块直接下锅并频繁用铲子翻炒，一分钟变成一锅豆腐渣。",
+    "recommended_methods": [
+      "烧",
+      "做汤",
+      "清蒸",
+      "凉拌皮蛋豆腐"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "老豆腐",
+    "aliases": [
+      "北豆腐",
+      "卤水豆腐",
+      "板豆腐"
+    ],
+    "pinyin_abbr": "ldf",
+    "category": "soy",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": "soy",
+    "avg_price_per_500g": 3.5,
+    "characteristics": "以盐卤（氯化镁）点卤并经重压挤出部分水分制成，含水量比嫩豆腐低、蛋白质密度高、内部结构紧凑结实且带明显豆香，耐煎耐炖。",
+    "selection_tips": "选色泽微黄乳白、切面紧密、有淡淡清甜豆香、手感结实不发黏的老豆腐。",
+    "storage_guide": {
+      "room_days": 0,
+      "fridge_days": 3,
+      "freezer_days": 60,
+      "tips": "冷水加盐浸没冷藏保存2~3天；切成厚片或块冷冻一夜即成为孔洞饱满的「冻豆腐」，吸汁火锅极佳。"
+    },
+    "prep_guide": "煎老豆腐前切1厘米厚片，用厨房纸按压吸干表面游离水或提前盐水焯烫后沥干，热锅凉油中小火慢煎至两面金黄硬壳起泡再翻面（不要心急翻动）。",
+    "cooking_science": "卤水豆腐富含钙镁离子交联的粗蛋白网，表面经过油煎发生美拉德褐变形成焦香微脆外壳后，内部仍多汁且更易挂住红烧汁。",
+    "common_pitfalls": "锅没烧热或豆腐表面湿漉漉就下锅煎，还没结壳就拿铲子硬铲导致粘锅碎裂。",
+    "recommended_methods": [
+      "香煎",
+      "红烧",
+      "炖白菜粉条",
+      "做冻豆腐"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "豆腐干",
+    "aliases": [
+      "香干",
+      "白干",
+      "五香豆干"
+    ],
+    "pinyin_abbr": "dfg",
+    "category": "soy",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": "soy",
+    "avg_price_per_500g": 6.0,
+    "characteristics": "经进一步加压脱水的豆制品，蛋白质致密弹韧有嚼劲、耐炒不断，本身已有五香卤香或醇厚豆香，与芹菜、青椒或腊肉炒食极下饭。",
+    "selection_tips": "选质地紧实有弹性、表面干爽不发黏、无酸败味或刺鼻焦糊味的豆干。",
+    "storage_guide": {
+      "room_days": 0,
+      "fridge_days": 5,
+      "freezer_days": 0,
+      "tips": "真空包装按说明冷藏，散装买回尽快套袋冷藏并于2~3天内用完，发黏即不可食用。"
+    },
+    "prep_guide": "白干直接切片下锅不易入味且偏硬，建议切片后沸水焯烫30秒去豆腥并回软，或者小火略煎微黄后再配合调料翻炒。",
+    "cooking_science": "豆干含水量低，与含水适中的芹菜、青椒同炒时能吸收蔬菜和酱汁的咸鲜水汽而不渗水糊锅。",
+    "common_pitfalls": "散装白豆干在常温放太久长出黏膜拉丝，或者直接猛火干炒到边角发硬如皮革。",
+    "recommended_methods": [
+      "快炒",
+      "卤制",
+      "凉拌"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "千张",
+    "aliases": [
+      "百叶",
+      "干豆腐",
+      "豆腐皮"
+    ],
+    "pinyin_abbr": "qz",
+    "category": "soy",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": "soy",
+    "avg_price_per_500g": 7.0,
+    "characteristics": "极薄的压制豆皮（北方常称干豆腐，江南称千张或百叶），表面积大极易吸汁入味，既可切丝凉拌快炒，也可打结炖肉吸油。",
+    "selection_tips": "选薄厚均匀、色泽乳白微黄、柔软有韧性一折不断、闻着有清新豆香的千张。",
+    "storage_guide": {
+      "room_days": 0,
+      "fridge_days": 4,
+      "freezer_days": 30,
+      "tips": "吸干表面多余水汽套保鲜袋冷藏3~4天；吃不完可密封冷冻保存，用前解冻沸水焯烫即可恢复柔韧。"
+    },
+    "prep_guide": "切丝或切片后放入沸水锅，加一丁点小苏打（约1克）或半茶匙盐焯烫1分钟后捞出，立刻变得滑嫩柔软不发干（注意加小苏打后须再用清水略冲一次）。",
+    "cooking_science": "千张经压制后大豆蛋白交联较紧密、直接炒口感偏干韧；沸水（微碱性）焯烫能让蛋白纤维适度舒展吸水，大幅提升滑嫩度和入味能力。",
+    "common_pitfalls": "不做焯水直接干炒千张丝，炒出来干巴巴硬邦邦且不入味。",
+    "recommended_methods": [
+      "尖椒快炒",
+      "凉拌千张丝",
+      "打百叶结炖肉",
+      "涮火锅"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "腐竹",
+    "aliases": [
+      "豆腐皮干",
+      "枝竹"
+    ],
+    "pinyin_abbr": "fz",
+    "category": "soy",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": "soy",
+    "avg_price_per_500g": 18.0,
+    "characteristics": "热豆浆表面蛋白质与脂滴凝结晾干成的浓缩豆制品，含极高的蛋白质与豆脂香，泡发后口感柔韧吸汤，凉拌与红烧皆宜。",
+    "selection_tips": "选色泽呈自然淡黄有油润光泽、枝条完整易折断、断面呈空心蜂窝状、闻着只有豆香味的优质腐竹；过白过亮或韧如塑料的慎选。",
+    "storage_guide": {
+      "room_days": 180,
+      "fridge_days": 180,
+      "freezer_days": 0,
+      "tips": "干腐竹注意防潮防虫，严密密封置于阴凉干燥处；已泡发的腐竹务必24小时内冷藏吃完。"
+    },
+    "prep_guide": "冷水或温水（不超过40°C）加少许盐泡发30~60分钟，用重盘压住防浮在水面发硬不均；泡好后挤干水，切段沸水焯1分钟再凉拌或下锅烧。",
+    "cooking_science": "直接用滚烫开水泡干腐竹会导致外层蛋白瞬间糊化吸水烂糊、中心却仍是夹生硬芯；温水加少许盐利用渗透压柔和渗透，泡出来的腐竹全段均匀弹韧。",
+    "common_pitfalls": "图快直接用开水烫泡腐竹，造成外烂内硬；泡好放常温两天发酸黏滑。",
+    "recommended_methods": [
+      "凉拌",
+      "红烧焖肉",
+      "涮火锅",
+      "小炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "油豆腐",
+    "aliases": [
+      "豆腐泡",
+      "油果",
+      "豆泡"
+    ],
+    "pinyin_abbr": "ydf",
+    "category": "soy",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": "soy",
+    "avg_price_per_500g": 9.0,
+    "characteristics": "豆腐切小块高温油炸膨胀形成外焦香金黄、内里满是蜂窝气孔的豆制品，是天然的汤汁海绵，焖烧或煲汤时极擅长吸满肉汁。",
+    "selection_tips": "选色泽金黄自然、手感蓬松轻盈、捏起来有弹性且无浓重旧油哈喇味的油豆腐。",
+    "storage_guide": {
+      "room_days": 0,
+      "fridge_days": 5,
+      "freezer_days": 60,
+      "tips": "含油较高，买回尽量密封放冰箱冷藏4~5天内吃完，吃不完可直接密封冷冻，用时沸水烫一下即可。"
+    },
+    "prep_guide": "下锅前用沸水焯烫30秒后轻捏出部分表面浮油，再斜切一刀或扎孔以便内部吸汁（也适合塞肉末蒸烧）。",
+    "cooking_science": "焯水可洗去表面多余陈油及微尘，同时软化表皮让内部空腔在炖煮中与高汤产生对流，吸满汁水爆汁。",
+    "common_pitfalls": "不划口也不焯水直接整颗短炒，吃起来油腻且内部全是干瘪空气不入味。",
+    "recommended_methods": [
+      "酿肉焖",
+      "炖白菜粉丝",
+      "火锅",
+      "红烧"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "毛豆",
+    "aliases": [
+      "枝豆",
+      "菜用大豆"
+    ],
+    "pinyin_abbr": "md",
+    "category": "soy",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": "soy",
+    "avg_price_per_500g": 5.5,
+    "characteristics": "大豆在八成熟左右采摘的新鲜青荚状态，比干黄豆产气寡糖少、甜度高且豆腥味淡；整荚盐水煮或剥仁配丝瓜、雪菜炒食风味绝佳。",
+    "selection_tips": "选豆荚翠绿饱满、表面茸毛新鲜有光泽、每荚有2~3颗鼓起豆仁的嫩毛豆。",
+    "storage_guide": {
+      "room_days": 1,
+      "fridge_days": 4,
+      "freezer_days": 90,
+      "tips": "带荚装透气袋冷藏3天内煮食最佳，剥出的生毛豆仁沸水焯1分钟过凉沥干可冷冻3个月随取随炒。"
+    },
+    "prep_guide": "盐水煮毛豆前先剪去豆荚两端尖角，再用粗盐搓揉冲洗表皮茸毛；沸水加八角、花椒、足量盐开盖煮8~10分钟（开盖不盖盖能保留翠绿），关火泡在卤水里放凉更入味。",
+    "cooking_science": "剪掉两头打通通道，卤汁能迅速进入豆荚包裹豆粒；开盖沸煮让叶绿素产生挥发有机酸散出，就不会在酸性环境变黄发暗；毛豆必须彻底煮熟去除豆类抗营养蛋白凝集素。",
+    "common_pitfalls": "全程盖紧锅盖煮毛豆导致色泽发黄发暗；或者直接焯一下断生就吃未熟透豆仁导致胃肠不适。",
+    "recommended_methods": [
+      "五香盐水煮",
+      "剥仁快炒",
+      "糟卤",
+      "丝瓜烧毛豆"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "香菇",
+    "aliases": [
+      "花菇",
+      "冬菇",
+      "香蕈"
+    ],
+    "pinyin_abbr": "xg",
+    "category": "mushroom",
+    "is_common_pantry": false,
+    "is_quick_pill": true,
+    "allergen_tag": null,
+    "avg_price_per_500g": 12.0,
+    "characteristics": "真菌细胞壁由耐煮不变糊的几丁质构成，天然富含谷氨酸与鸟苷酸（核糖核酸分解产物）；干香菇在干燥与温水泡发过程中会合成大量「香菇香精」，鲜香远超鲜香菇。",
+    "selection_tips": "鲜香菇选菌盖厚实卷边、菌褶洁白整齐、无粘液变黑者；干香菇选伞盖肥厚带有裂纹的花菇，干燥清香。",
+    "storage_guide": {
+      "room_days": 180,
+      "fridge_days": 5,
+      "freezer_days": 0,
+      "tips": "干香菇严密密封防潮常温或冷藏保存；鲜香菇不可装在完全不透气湿塑料袋中，应用纸袋或厨房纸松散包裹放冰箱4~6°C冷藏4天内用完。"
+    },
+    "prep_guide": "鲜香菇不要久泡水，下锅前快速流动冲洗切去木质硬蒂后马上烹调；干香菇用40°C左右温水浸泡1~2小时（泡香菇的汤静置沉淀泥沙后取上层清液做菜极鲜）。",
+    "cooking_science": "香菇特有的肉感香气（香菇香精）靠泡发和干煸时的酶促反应生成；几丁质细胞壁不怕久炖且与鸡肉、牛肉中的肌苷酸产生「1+1>5」的鲜味协同倍增效应。",
+    "common_pitfalls": "泡干香菇图快用滚沸水，直接杀死酶促反应并把香气烫散；或者倒掉无比鲜美的泡香菇清汤。",
+    "recommended_methods": [
+      "烧鸡",
+      "油焖菜心",
+      "炖汤",
+      "炒肉片"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "金针菇",
+    "aliases": [
+      "冬菇",
+      "金菇"
+    ],
+    "pinyin_abbr": "jzg",
+    "category": "mushroom",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 4.5,
+    "characteristics": "细长洁白的丛生食用菌，几丁质含量高因此口感格外脆韧弹牙，极易吸收辣汤、肥牛汁与蒜蓉酱汁，做汤、涮锅和锡纸蒸烤绝佳。",
+    "selection_tips": "选菌盖未散开、通体乳白或淡米黄紧实干爽、根部干净无发软出水腐败味的整包金针菇。",
+    "storage_guide": {
+      "room_days": 1,
+      "fridge_days": 7,
+      "freezer_days": 0,
+      "tips": "未拆袋可直接4°C冷藏一周；拆袋后用厨房纸包好尽快在3天内吃完，发黏发酸即丢弃。"
+    },
+    "prep_guide": "切去底部约2~3厘米沾有培养基的老根，撕成小撮洗净；注意金针菇必须彻底加热煮熟至少3~5分钟，切勿涮两秒半生食用。",
+    "cooking_science": "几丁质人体无法完全消化，所以金针菇咀嚼和切短些更友好；生金针菇含微弱植物碱，经沸煮或足火蒸熟后完全分解安全。",
+    "common_pitfalls": "煮火锅涮几秒半生捞起食用；或者不撕散整坨捆一起烧导致内部不熟且外部塞牙。",
+    "recommended_methods": [
+      "蒜蓉粉丝蒸",
+      "肥牛汤煮",
+      "凉拌焯熟",
+      "培根卷煎"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "平菇",
+    "aliases": [
+      "凤尾菇",
+      "冻菌",
+      "蚝菇"
+    ],
+    "pinyin_abbr": "pg",
+    "category": "mushroom",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 4.5,
+    "characteristics": "含水量高达85%以上的薄肉菌菇，自身口感滑嫩带鲜菇醇香，极其适合做快手滚汤、椒盐酥炸或大火煸炒肉片。",
+    "selection_tips": "选菌伞饱满肥厚、边缘略微内卷、质地干爽柔韧而非水淋淋发黄烂边的平菇。",
+    "storage_guide": {
+      "room_days": 1,
+      "fridge_days": 4,
+      "freezer_days": 0,
+      "tips": "平菇代谢快极易冒出白色孢子粉或捂出水发暗，用透气牛皮纸袋或厨房纸松散裹好放冷藏，3天内尽快吃。"
+    },
+    "prep_guide": "手撕成适口大小的长条，冲洗干净后放入加少许盐的沸水中焯烫30秒，捞出过凉并用双手轻轻挤干水分再下锅爆炒或油炸。",
+    "cooking_science": "平菇气穴多吸水量巨大，不焯水挤干直接炒会瞬间渗出半锅汤变成水煮蘑菇；先焯烫挤水排出气穴空气后，再下锅炒肉片能吸满肉香锅气十足。",
+    "common_pitfalls": "洗完直接滴水下炒锅，出了一大锅灰汤还把菜肴味道冲淡。",
+    "recommended_methods": [
+      "手撕焯水爆炒",
+      "做鸡蛋番茄汤",
+      "椒盐干炸",
+      "肉片烧"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "杏鲍菇",
+    "aliases": [
+      "刺芹侧耳",
+      "鸡腿菇"
+    ],
+    "pinyin_abbr": "xbg",
+    "category": "mushroom",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 6.0,
+    "characteristics": "菌柄粗大肥厚、组织紧实致密，具有媲美鲍鱼与鸡胸肉的弹嫩多汁纤维质地与淡淡杏仁香气，切片干煎或手撕炒制风味浓厚。",
+    "selection_tips": "选菌盖小而未完全张开、菌柄粗壮白皙硬实（约12~15厘米）、捏起来无空心感的新鲜杏鲍菇。",
+    "storage_guide": {
+      "room_days": 2,
+      "fridge_days": 10,
+      "freezer_days": 0,
+      "tips": "用干燥厨房纸包裹套袋扎微孔放冰箱冷藏，是非常耐放的鲜菇类（可达10天）。"
+    },
+    "prep_guide": "切厚片两面切十字花刀做黑椒干煎，或者切滚刀块干煸不焯水，也可手撕成丝干炒至脱水微黄出鲜香。",
+    "cooking_science": "杏鲍菇含水量比平菇低得多、气室致密，非常适合「无油/少油干煸」：先中火逼出内部多余水分缩小体积，鲜味氨基酸浓缩后再加酱油蚝油黑胡椒，口感紧实如肉。",
+    "common_pitfalls": "杏鲍菇切片过厚大火速炒2分钟就起锅，结果毫无味道且中间带生菇土气。",
+    "recommended_methods": [
+      "干煸手撕",
+      "黑椒煎",
+      "鱼香焖",
+      "配牛肉粒炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "木耳",
+    "aliases": [
+      "黑木耳",
+      "云耳"
+    ],
+    "pinyin_abbr": "me",
+    "category": "mushroom",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 45.0,
+    "characteristics": "胶质菌类，细胞壁富含大量可溶性多糖与胶质，泡发后吸水量极大，口感爽脆弹滑，与鸡蛋、山药、青椒同炒口感与色彩对比强烈。",
+    "selection_tips": "选干爽轻薄、正面乌黑微有光泽、背面呈自然灰褐色、泡发率高且无霉味杂质的东北干黑木耳。",
+    "storage_guide": {
+      "room_days": 365,
+      "fridge_days": 365,
+      "freezer_days": 0,
+      "tips": "干木耳严密防潮常温存放；泡发好的木耳必须当餐或当日冷藏24小时内吃完，严禁长时间常温泡发隔夜。"
+    },
+    "prep_guide": "每次按当餐用量抓一小把用干净冷水浸泡1~2小时（或放入带盖保鲜盒加温水与少许白糖用力摇晃2分钟快速泡发），摘净根部硬蒂洗净；下炒锅前建议沸水焯烫1分钟再过凉。",
+    "cooking_science": "木耳胶质组织表层持水且封闭，若生木耳直接入高热油锅极易引发水汽炸锅噼啪溅油；提前焯水1分钟不仅安全熟透，还能大幅降低下炒锅炸油风险。",
+    "common_pitfalls": "【食安红线】干木耳一次性泡一大盆并在室温浸泡超过8小时甚至隔夜再吃，极易滋生椰毒假单胞菌产生耐高温致命毒素米酵菌酸；生炒木耳易炸锅烫伤。",
+    "recommended_methods": [
+      "凉拌",
+      "配山药鸡蛋快炒",
+      "鱼香肉丝配菜",
+      "炖汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "银耳",
+    "aliases": [
+      "白木耳",
+      "雪耳"
+    ],
+    "pinyin_abbr": "ye",
+    "category": "mushroom",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 40.0,
+    "characteristics": "胶质真菌，含有极其丰富的水溶性银耳多糖，经充分撕碎熬煮可析出浓稠黏滑植物胶质，是雪梨、红枣、莲子甜羹的核心。",
+    "selection_tips": "选色泽呈自然淡米黄（警惕过于雪白刺鼻的硫磺熏制品）、朵形完整蓬松、闻着有淡淡菌香的干银耳。",
+    "storage_guide": {
+      "room_days": 365,
+      "fridge_days": 365,
+      "freezer_days": 0,
+      "tips": "干银耳防潮密封阴凉保存；泡发后须当次炖煮，炖好的银耳汤冷藏不宜超过24小时。"
+    },
+    "prep_guide": "冷水浸泡30~40分钟至完全泡软，务必剪掉底部黄褐色硬蒂，并尽量用手或剪刀把银耳撕成越碎越小的碎瓣（表面积大十倍更易出胶）。",
+    "cooking_science": "银耳多糖锁在致密细胞壁内，只有剪碎增加接触面积并经过冷水下锅、沸后持续小火搅动熬煮30~40分钟（或焖烧杯焖），胶质才能大量溶出令汤汁黏稠起胶。",
+    "common_pitfalls": "整大朵不撕碎直接炖15分钟就关火，结果汤水清汤寡水完全不出胶；同样不可室温长时间过夜泡发以免变质产生米酵菌酸风险。",
+    "recommended_methods": [
+      "炖甜汤",
+      "凉拌",
+      "电饭煲慢熬"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "大米",
+    "aliases": [
+      "粳米",
+      "东北大米",
+      "丝苗米"
+    ],
+    "pinyin_abbr": "dm",
+    "category": "staple",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 3.5,
+    "characteristics": "按直链/支链淀粉比例分为粳米（圆短偏软黏，煮饭熬粥皆佳）与籼米（细长直链淀粉高，颗粒分明适合炒饭与煲仔饭）。",
+    "selection_tips": "选米粒饱满均匀、透明有光泽、碎米和白垩粒少、闻着有自然稻米清香无霉味的新米。",
+    "storage_guide": {
+      "room_days": 90,
+      "fridge_days": 180,
+      "freezer_days": 0,
+      "tips": "密封放入阴凉干燥防虫米桶；夏天潮湿易生米虫可放几瓣蒜或花椒，小袋装大米甚至可放冰箱冷藏防长虫陈化。"
+    },
+    "prep_guide": "淘洗2遍轻轻淘洗即可，切忌用力反复搓洗导致表面B族维生素与淀粉过度流失；蒸米饭米水比通常为 1:1.1~1.2（新米少水、陈米略多），煮前浸泡15分钟、跳闸后再焖10分钟。",
+    "cooking_science": "浸泡让水分缓慢渗透到米粒核心使内外淀粉同步糊化，跳闸后焖蒸则让表层多余水汽被重新吸收均匀，米饭粒粒油亮不夹生不粘锅。",
+    "common_pitfalls": "蒸好立刻开盖猛扒；煮炒饭用刚煮好粘软热米饭（炒饭宜选用隔夜冷藏米饭或减少水量煮硬一点的籼米）。",
+    "recommended_methods": [
+      "蒸饭",
+      "熬粥",
+      "蛋炒饭",
+      "煲仔焖饭"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "小米",
+    "aliases": [
+      "粟米",
+      "黄小米"
+    ],
+    "pinyin_abbr": "xm",
+    "category": "staple",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 6.0,
+    "characteristics": "脱壳谷子，颗粒微小富含油脂与可溶性淀粉，煮粥极易熬出表面浮一层香浓米油；搭配红枣、南瓜或红薯熬养胃早餐粥极佳。",
+    "selection_tips": "选色泽自然淡黄（避开染色亮黄、摸起来掉色的陈米）、颗粒大小整齐、闻着有微甜谷香的新鲜小米。",
+    "storage_guide": {
+      "room_days": 60,
+      "fridge_days": 180,
+      "freezer_days": 0,
+      "tips": "小米含脂量高于大米较易氧化哈喇，建议买小包装密封避光防潮或冷藏保存。"
+    },
+    "prep_guide": "轻淘1遍即可，不要搓洗（米油脂肪和营养都在外层）；煮粥建议「开水下米」并滴几滴香油或植物油防溢锅，水开后小火熬25~30分钟，最后关火焖10分钟。",
+    "cooking_science": "开水下锅使小米表层淀粉瞬间糊化，既防止小米沉在锅底糊锅，又能把谷粒中的水溶性成分和油脂快速释放到汤中形成浓稠米油。",
+    "common_pitfalls": "冷水猛大火干烧不搅动造成糊锅粘底；反复洗很多遍把最精华米香洗掉。",
+    "recommended_methods": [
+      "熬粥",
+      "二米蒸饭",
+      "蒸小米排骨"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "面粉",
+    "aliases": [
+      "小麦粉",
+      "中筋面粉",
+      "高筋面粉",
+      "低筋面粉"
+    ],
+    "pinyin_abbr": "mf",
+    "category": "staple",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": "wheat",
+    "avg_price_per_500g": 2.8,
+    "characteristics": "磨碎小麦胚乳而成，核心功能蛋白「麦谷蛋白与醇溶蛋白」遇水揉捏会结合形成具有弹性和延展性的「面筋网络」，家常饺子、烙饼、面条普遍使用普通中筋面粉。",
+    "selection_tips": "日常做面条、包子、煎饼买「中筋/通用小麦粉」最百搭；色泽呈自然乳白微黄（太白未必好），手感干爽无结块虫眼。",
+    "storage_guide": {
+      "room_days": 90,
+      "fridge_days": 180,
+      "freezer_days": 0,
+      "tips": "严格防潮防串味，密封夹紧放干燥柜中或冰箱冷藏室。"
+    },
+    "prep_guide": "做饺子皮/手擀面用冷水和面并醒面30分钟使面筋松弛有嚼劲；做烫面葱油饼先用80°C热水烫一半面再加冷水和匀，放凉后依然柔软不硬。",
+    "cooking_science": "和面后必须「醒面」20~30分钟：揉面使面筋绷紧回缩，静置能让淀粉充分吸饱水同时让蛋白质二硫键适度松弛延展，擀皮不回弹。",
+    "common_pitfalls": "面团揉完一秒都不醒直接强行擀开，面皮弹回像橡皮筋；或者糊浆炸物时用力画圈搅面糊把面筋搅出导致面衣发硬不酥。",
+    "recommended_methods": [
+      "烙饼",
+      "包饺子包子",
+      "手擀面",
+      "调面糊炸挂浆"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "面条",
+    "aliases": [
+      "挂面",
+      "鲜湿面",
+      "手擀面"
+    ],
+    "pinyin_abbr": "mt",
+    "category": "staple",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": "wheat",
+    "avg_price_per_500g": 4.0,
+    "characteristics": "以小麦粉成型熟化或干燥后的主食。干挂面耐存放煮时易粘汤；鲜湿切面口感筋道；碱水拉面弹滑耐泡不易坨。",
+    "selection_tips": "选购挂面留意配料表尽量简单（小麦粉、水、少量盐），观察钠含量（部分挂面含盐极高，煮汤面时要减少放盐）。",
+    "storage_guide": {
+      "room_days": 180,
+      "fridge_days": 5,
+      "freezer_days": 30,
+      "tips": "干挂面密封防潮常温存放；买回的鲜湿面条若当天不吃可薄撒干面粉或淀粉分份密封冷冻，下锅无需解冻直接沸水煮。"
+    },
+    "prep_guide": "煮干挂面水要宽，水微冒小泡（约90°C）下锅防外烂内生，沸腾后分1~2次点少量冷水（点水）让面芯熟透不糊汤；做拌面或炒面捞出后立即过凉水或拌少许香油防坨成一团。",
+    "cooking_science": "挂面下锅时表面淀粉快速糊化溶入汤里；大滚水会让外层糊化过头断掉而中间仍有白芯，点冷水能瞬间降温平衡内外熟度，保留筋道麦香。",
+    "common_pitfalls": "用小锅一点点水大火猛煮挂面变成一锅粘面糊；或者煮好不拌油放置5分钟全粘死在一起。",
+    "recommended_methods": [
+      "汤面",
+      "凉拌麻酱面",
+      "炒面",
+      "焖面"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "年糕",
+    "aliases": [
+      "宁波水磨年糕",
+      "韩式年糕条"
+    ],
+    "pinyin_abbr": "ngao",
+    "category": "staple",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 6.0,
+    "characteristics": "高支链淀粉粘米磨浆蒸压而成，吸水性强且表面极易糊化发黏，直接入锅煎炒很容易粘在锅底焦糊，是炒青菜肉丝或做糖醋年糕的省事主食。",
+    "selection_tips": "选配料只有大米与水、切面光滑瓷实、真空包装完好无漏气酸味的宁波水磨年糕片或年糕条。",
+    "storage_guide": {
+      "room_days": 7,
+      "fridge_days": 30,
+      "freezer_days": 90,
+      "tips": "未拆真空包装冷藏，开封后剩下的年糕浸没在每天更换的凉白开里冷藏（最多3天），或直接切片沥干冷冻。"
+    },
+    "prep_guide": "炒年糕前必须提前用沸水（或温水）焯煮1~2分钟至年糕刚刚变软即捞出过一遍冷水控干，再最后入炒锅快翻挂味。",
+    "cooking_science": "过一遍冷水能迅速洗掉年糕表层已经糊化的游离支链淀粉浆，大幅降低下锅粘锅并防止在锅里粘连成一团。",
+    "common_pitfalls": "硬邦邦的生年糕直接丢进干锅里与肉菜同炒，外层粘糊烧焦、中间仍硬得咬不动。",
+    "recommended_methods": [
+      "炒青菜肉丝",
+      "辣炒",
+      "红糖糍粑煎",
+      "煮火锅"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "粉丝",
+    "aliases": [
+      "龙口粉丝",
+      "绿豆粉丝",
+      "红薯粉条"
+    ],
+    "pinyin_abbr": "fs",
+    "category": "staple",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 10.0,
+    "characteristics": "由绿豆或红薯纯淀粉糊化挤丝干燥制成。绿豆粉丝细滑晶莹耐煮不易糊，适合蒜蓉蒸海鲜、凉拌或煮汤；红薯宽粉劲道吸汁，适合炖菜蚂蚁上树。",
+    "selection_tips": "绿豆粉丝选色泽洁白微透明、丝条细匀脆韧；纯红薯粉选颜色呈灰褐半透明（偏自然不刺眼）、折断不易掉粉的。",
+    "storage_guide": {
+      "room_days": 365,
+      "fridge_days": 0,
+      "freezer_days": 0,
+      "tips": "干燥密封阴凉避光保存；泡发后尽量当日烹调用完。"
+    },
+    "prep_guide": "做蒜蓉蒸虾或炒蚂蚁上树只需用温水浸泡15~20分钟至剪得动且芯仍有微韧即可沥干（切忌沸水久煮过烂）；红薯粉炖白菜则冷水泡40分钟再炖煮。",
+    "cooking_science": "干粉丝已预先经糊化老化成型，吸收温水后重新软化但保留一定结构骨架；若提前煮太软，进蒸锅或炒锅吸饱鲜汤后就会彻底化糊断碎。",
+    "common_pitfalls": "把泡太烂的粉丝再与娃娃菜蒸10分钟，结果底部糊成一团黏糕；或直接下炒锅粘在锅底烧糊。",
+    "recommended_methods": [
+      "蒜蓉蒸海鲜",
+      "蚂蚁上树",
+      "凉拌",
+      "炖白菜豆腐"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "红薯",
+    "aliases": [
+      "地瓜",
+      "番薯",
+      "蜜薯"
+    ],
+    "pinyin_abbr": "hs",
+    "category": "staple",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 3.0,
+    "characteristics": "淀粉与β-淀粉酶极丰富的根块作物，低温缓慢升温烤制时能转化大量麦芽糖流出糖汁（蜜薯），也常切块与大米、小米熬甜粥。",
+    "selection_tips": "挑体型纺锤匀称、表皮光滑无黑斑软烂（长黑斑的红薯含甘薯酮毒素不可食）、手感紧实的红薯；刚买回放在干燥室温放几天「糖化」后更甜。",
+    "storage_guide": {
+      "room_days": 21,
+      "fridge_days": 0,
+      "freezer_days": 0,
+      "tips": "红薯极怕冰箱低温（低于10°C发生冷害硬芯发黑且极易霉烂），必须放在干燥避光纸箱常温通风存放。"
+    },
+    "prep_guide": "烤红薯宜洗净擦干直接整颗入空气炸锅/烤箱中低温（180~200°C）慢烤45~60分钟；煮红薯粥则去皮切小块与米同熬。",
+    "cooking_science": "红薯内部β-淀粉酶在60~80°C糊化淀粉上大显身手催化出高浓度麦芽糖，因此逐步缓慢升温的烤、蒸法比瞬间微波快熟甜度高出数倍。",
+    "common_pitfalls": "【食安提示】发现表皮有明显黑褐色凹陷硬斑、发苦的红薯（黑斑病毒素耐高温蒸煮不灭），切勿削掉坏块凑合吃；切勿放冰箱冷藏。",
+    "recommended_methods": [
+      "整烤",
+      "清蒸",
+      "煮甜粥",
+      "拔丝"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "燕麦",
+    "aliases": [
+      "即食燕麦片",
+      "生燕麦片",
+      "燕麦米"
+    ],
+    "pinyin_abbr": "ym_grain",
+    "category": "staple",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 12.0,
+    "characteristics": "富含水溶性膳食纤维β-葡聚糖的优质全谷物，吸水性与黏稠度极强；生燕麦片需煮3~5分钟，即食燕麦片热奶冲泡即可成糊，也可用作无面粉煎饼基底。",
+    "selection_tips": "选配料表只有「100%纯燕麦」的无添加原味压片燕麦（颗粒越大完整度越高升糖越慢、口感越有嚼劲），避开高糖油烤水果麦片。",
+    "storage_guide": {
+      "room_days": 180,
+      "fridge_days": 365,
+      "freezer_days": 0,
+      "tips": "燕麦油脂含量在谷物中较高易受潮哈喇，封好封口条放在阴凉干燥处。"
+    },
+    "prep_guide": "做牛奶燕麦粥按 1份燕麦配4~5份牛奶/清水 小火煮沸2~3分钟再加蛋花或香蕉苹果丁；隔夜燕麦杯则需用牛奶/酸奶浸泡冷藏过夜让纤维彻底吸饱水分。",
+    "cooking_science": "β-葡聚糖溶入液体形成细腻粘滑凝胶，带来持久饱腹感；牛奶煮燕麦用小火并勤搅拌，以免黏稠燕麦沉底糊锅。",
+    "common_pitfalls": "用开水只泡1分钟硬啃生燕麦片，或牛奶燕麦大火煮溢出且糊满锅底。",
+    "recommended_methods": [
+      "煮牛奶粥",
+      "隔夜浸泡",
+      "鸡蛋香蕉煎饼"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "饺子皮",
+    "aliases": [
+      "水饺皮",
+      "馄饨皮"
+    ],
+    "pinyin_abbr": "jzp",
+    "category": "staple",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": "wheat",
+    "avg_price_per_500g": 4.0,
+    "characteristics": "工厂或菜市场已压制好的中筋面粉圆片，外薄内略厚或均匀厚薄，省去揉面擀皮步骤，除包饺子锅贴外还可直接擀薄烙葱油饼或做懒人面片汤。",
+    "selection_tips": "挑表面干净爽滑、片间撒有干粉不粘连、有新鲜麦香无酸腐黑点的当早现压饺子皮。",
+    "storage_guide": {
+      "room_days": 0,
+      "fridge_days": 2,
+      "freezer_days": 30,
+      "tips": "现买湿饺子皮尽快包完，剩皮可薄扑干面粉包保鲜膜冷藏（不超过2天），或者垫油纸冷冻保存。"
+    },
+    "prep_guide": "市售机器皮边缘水分较少，包馅时务必在半圈边缘抹一圈清水再捏合才能严实不破皮；做锅贴先煎至底脆再淋少许淀粉水加盖焖煎5分钟收干。",
+    "cooking_science": "表面涂水能使局部面筋蛋白重新吸水发黏形成强力封口；煮冻饺子宜用比冷水多点的微沸温水下锅，勤顺锅边推勺防粘锅底。",
+    "common_pitfalls": "干皮直接硬捏导致下锅全煮散成一锅面片汤；或者冷油大火干煎锅贴外焦里生。",
+    "recommended_methods": [
+      "水煮饺子",
+      "香煎锅贴",
+      "烙葱油饼",
+      "扯面片"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "花生",
+    "aliases": [
+      "花生米",
+      "落花生",
+      "生花生"
+    ],
+    "pinyin_abbr": "hs_nut",
+    "category": "staple",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": "peanut",
+    "avg_price_per_500g": 9.0,
+    "characteristics": "高脂肪高蛋白豆科种子（油脂含量约45%以上），脆香风味全靠美拉德与脂肪烘烤；是宫保鸡丁、老醋花生、凉拌菜与五香煮花生的点睛脆感来源。",
+    "selection_tips": "选颗粒饱满均匀、红衣完整有光泽、绝无霉斑皱缩和哈喇油味的干燥生花生米。",
+    "storage_guide": {
+      "room_days": 60,
+      "fridge_days": 180,
+      "freezer_days": 365,
+      "tips": "【食安重点】花生极易受潮滋生致癌物黄曲霉毒素，务必放在完全干燥密封罐中阴凉或冷藏；一旦发霉发苦立刻整包扔掉。"
+    },
+    "prep_guide": "脆炸花生米黄金法则：「冷锅冷油下干燥花生米」，全程中小火不断翻炒约4~5分钟，听到轻微噼啪爆响、红衣略深且试吃略微发脆（还带一丁点软意）立刻关火捞出铺平放凉！",
+    "cooking_science": "热油炸完捞出的花生内部余温极高还会继续加热1~2分钟，等到完全放凉才达到最完美酥脆状态；凉拌菜须在最后临上桌前才撒花生米，以免吸潮变皮。",
+    "common_pitfalls": "【安全注意】花生是强过敏原，家庭配菜前须核查过敏设置；热锅猛油炸花生米等到锅里已经焦红脆了才捞，凉透后全焦黑发苦。",
+    "recommended_methods": [
+      "冷油酥炸",
+      "老醋拌",
+      "宫保配料",
+      "五香煮",
+      "熬粥"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "盐",
+    "aliases": [
+      "食盐",
+      "精盐",
+      "海盐"
+    ],
+    "pinyin_abbr": "y",
+    "category": "seasoning",
+    "is_common_pantry": true,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 3.0,
+    "characteristics": "纯氯化钠晶体，是最核心的基础味觉骨架：少量盐既提供咸味，又能感官放大肉类、蔬果的天然鲜甜并抑制苦涩；同时通过渗透压调节食材水分。",
+    "selection_tips": "日常炒菜用普通细粒碘盐或低钠盐即可；需留意生抽、蚝油、豆瓣酱、咸蛋等已含高盐，合菜时应减半用盐。",
+    "storage_guide": {
+      "room_days": 1000,
+      "fridge_days": 0,
+      "freezer_days": 0,
+      "tips": "严密加盖防潮放在避开灶台水蒸气直射的调料架上。"
+    },
+    "prep_guide": "叶菜爆炒与炖汤尽量「后放盐」：叶菜临出锅前放盐保脆不出水，肉汤炖好快出锅放盐不紧肉质；腌肉排骨、煎鱼表面须「先放盐」入底味。",
+    "cooking_science": "钠离子与氯离子能增强唾液蛋白结合并改善肉类肌原纤维保水力；而在炒青菜早期放盐会迅速形成高渗透压将细胞水分杀出导致软塌出水。",
+    "common_pitfalls": "一上来热油就撒盐，或使用生抽蚝油的同时又放足量食盐，导致全家人钠摄入过高、菜肴过咸。",
+    "recommended_methods": [
+      "基础调味",
+      "腌制入味",
+      "杀水"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "食用油",
+    "aliases": [
+      "植物油",
+      "花生油",
+      "菜籽油",
+      "玉米油"
+    ],
+    "pinyin_abbr": "syy",
+    "category": "seasoning",
+    "is_common_pantry": true,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 9.0,
+    "characteristics": "高效导热介质与脂溶性芳香物载体。玉米油/葵花籽油味道清淡烟点高（适合清炒、烘焙、炒蛋），花生油/菜籽油自带浓香适合爆炒和红烧。",
+    "selection_tips": "优先选择大桶避光包装或深色小瓶装精炼植物油（一级油烟点高油烟少）；家庭可常备一瓶清淡油+一小瓶香味油轮换使用。",
+    "storage_guide": {
+      "room_days": 180,
+      "fridge_days": 0,
+      "freezer_days": 0,
+      "tips": "远离燃气灶高温热源和阳光直射（热量与紫外线加速油脂氧化产生哈喇味），紧盖避光保存。"
+    },
+    "prep_guide": "掌握「热锅冷油」：空锅先烧至微热，再倒冷油晃匀滑锅后立即下肉丝或蛋液，形成滑润不粘油膜且油温不过高产生致癌烟雾。",
+    "cooking_science": "油脂传热极快（比空气和蒸汽高得多），油温150~180°C即可诱发食材表面美拉德褐变反应；切忌把油烧到剧烈冒蓝烟（超过烟点220°C分解生成丙烯醛等有害物）。",
+    "common_pitfalls": "整瓶大油直接摆在炉灶火苗旁边天天烤着；炒菜油烧得浓烟滚滚才下菜。",
+    "recommended_methods": [
+      "炒",
+      "煎",
+      "炸",
+      "拌"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "生抽",
+    "aliases": [
+      "味极鲜",
+      "海鲜酱油",
+      "头道酱油"
+    ],
+    "pinyin_abbr": "sc_soy",
+    "category": "seasoning",
+    "is_common_pantry": true,
+    "is_quick_pill": false,
+    "allergen_tag": "soy",
+    "avg_price_per_500g": 10.0,
+    "characteristics": "大豆与小麦经微生物发酵酿造出的高鲜味调味液，颜色红褐透亮、富含游离谷氨酸钠等氨基酸和咸味，以提鲜与赋咸为主。",
+    "selection_tips": "查看瓶身配料表与「氨基酸态氮」指标（≥0.8g/100ml为特级鲜酱油，越高越鲜）；首选酿造酱油而非配制酱油。",
+    "storage_guide": {
+      "room_days": 90,
+      "fridge_days": 180,
+      "freezer_days": 0,
+      "tips": "酿造酱油开封后放在冰箱冷藏最能减缓香气挥发和防止长白醭（生花），也可置于阴凉避光柜。"
+    },
+    "prep_guide": "爆炒或焖烧时沿着高热的锅边一圈淋入生抽，高温锅壁瞬间汽化激发酱香「镬气」，随后翻匀迅速出锅；切勿拿生抽在热油中久煎以免发黑发苦。",
+    "cooking_science": "生抽含有天然糖分和丰富氨基酸，短瞬接触热锅壁产生美拉德焦香极其诱人，但过长时间干熬则会焦苦并破坏呈鲜氨基酸。",
+    "common_pitfalls": "刚倒油还没菜就把生抽当底油猛炸；忘记生抽已有很高盐度而照常猛放食盐。",
+    "recommended_methods": [
+      "炝锅边增香",
+      "拌凉菜",
+      "腌肉",
+      "红烧提鲜"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "老抽",
+    "aliases": [
+      "红烧酱油",
+      "草菇老抽"
+    ],
+    "pinyin_abbr": "lc_soy",
+    "category": "seasoning",
+    "is_common_pantry": true,
+    "is_quick_pill": false,
+    "allergen_tag": "soy",
+    "avg_price_per_500g": 9.0,
+    "characteristics": "在生抽基础上加入焦糖色延长晒制而成，质地较浓稠、咸度比生抽稍低、颜色深红棕亮，核心作用是给红烧肉、焖排骨、炒饭「上色」。",
+    "selection_tips": "挑选挂壁均匀、颜色枣红亮泽而非乌黑发暗的酿造老抽。",
+    "storage_guide": {
+      "room_days": 180,
+      "fridge_days": 365,
+      "freezer_days": 0,
+      "tips": "密封紧盖避光存放或冷藏，防止瓶口发霉结垢。"
+    },
+    "prep_guide": "上色用量宜少而精（一盘菜通常只需半茶匙到2茶匙），且不可在蒸排骨或清淡菜中放多，以免成品黑乎乎失去食欲。",
+    "cooking_science": "老抽自带焦糖化大分子色泽且黏度高，只需薄薄几滴包裹肉面炖煮收汁即可显出红亮诱人琥珀光泽。",
+    "common_pitfalls": "把老抽当生抽一样整勺整勺地倒进炒青菜或蒸蛋里，整盘菜变成一团黑炭色。",
+    "recommended_methods": [
+      "红烧上色",
+      "卤煮",
+      "炒饭上色"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "蚝油",
+    "aliases": [
+      "鲍鱼汁替代",
+      "鲜味蚝油"
+    ],
+    "pinyin_abbr": "hy_oy",
+    "category": "seasoning",
+    "is_common_pantry": true,
+    "is_quick_pill": false,
+    "allergen_tag": "shellfish",
+    "avg_price_per_500g": 12.0,
+    "characteristics": "牡蛎熬汁浓缩配制而成的复合鲜味酱汁，口感顺滑略稠、富含牛磺酸与多种游离鲜味肽，能给素菜和肉类赋予饱满肉汁质感与明亮光泽。",
+    "selection_tips": "看配料表第一二位最好直接是「蚝汁、水」，而非全部靠糖和增稠剂勾兑；挤挤瓶装比广口玻璃瓶更卫生易控量。",
+    "storage_guide": {
+      "room_days": 0,
+      "fridge_days": 180,
+      "freezer_days": 0,
+      "tips": "【极其重要】蚝油富含蛋白质与营养成分，开封后**必须放入冰箱冷藏**（0~4°C），否则在厨房常温下几天内极易发霉长毛。"
+    },
+    "prep_guide": "蚝油不耐长时间高温猛炒，应在菜肴炒至八九成熟、关火或即将出锅时下锅拌匀；用于凉拌生菜或芥兰则需预先调入温热酱汁拌化。",
+    "cooking_science": "蚝油内的淀粉增稠成分和呈鲜氨基酸遇长时间干锅高温易失鲜粘锅，临出锅余温下拌开既可保持镜面亮泽又全留鲜味。",
+    "common_pitfalls": "开封后直接长期放在热灶台边（极易滋生霉菌）；热油爆锅最先放蚝油粘死糊锅发黑。",
+    "recommended_methods": [
+      "出锅提鲜",
+      "白灼淋汁",
+      "腌肉",
+      "拌馅"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "料酒",
+    "aliases": [
+      "黄酒",
+      "葱姜料酒",
+      "花雕酒"
+    ],
+    "pinyin_abbr": "lj",
+    "category": "seasoning",
+    "is_common_pantry": true,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 8.0,
+    "characteristics": "以黄酒为基酒加入香辛料制成，利用乙醇低沸点挥发与酯类结合，在中式料理中专司去腥解腻、软化肉味与增香。",
+    "selection_tips": "看配料表优选不含太多食用酒精勾兑和色素的纯粮黄酒/酿造料酒。",
+    "storage_guide": {
+      "room_days": 180,
+      "fridge_days": 365,
+      "freezer_days": 0,
+      "tips": "避光密封常温保存即可。"
+    },
+    "prep_guide": "去腥关键在于「给它挥发的时间」：爆炒肉丝时必须趁热沿锅边淋入料酒（不要直接盖盖焖），让酒精带着鱼肉腥味胺类物质在高温下随蒸汽一起蒸发散掉。",
+    "cooking_science": "乙醇沸点仅78°C，能与鱼肉中带腥味的挥发性三甲胺等分子共沸带走腥气；若温度不够或死死闷盖，酒精与腥味一起留在了汤里反而怪味重。",
+    "common_pitfalls": "拌凉菜直接倒生料酒（腥味与生酒精味挥发不掉）；临关火前一秒才倒料酒又立刻盖盖端上桌。",
+    "recommended_methods": [
+      "炒肉沿锅边淋",
+      "冷水焯肉去腥",
+      "腌制"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "白糖",
+    "aliases": [
+      "白砂糖",
+      "绵白糖",
+      "细砂糖"
+    ],
+    "pinyin_abbr": "bt",
+    "category": "seasoning",
+    "is_common_pantry": true,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 5.0,
+    "characteristics": "高纯度蔗糖晶体。在中式菜肴中不只是做甜口，微量（2~3克）白糖能中和过咸与生辣感、使酱汁更有复合层次并提鲜（行话「要想鲜，加点糖」）。",
+    "selection_tips": "日常炒菜与调汁用易溶解的细砂糖或绵白糖均可。",
+    "storage_guide": {
+      "room_days": 730,
+      "fridge_days": 0,
+      "freezer_days": 0,
+      "tips": "密封干燥罐保存防潮防蚂蚁；如受潮结块，放一片苹果皮或干净干馒头屑入罐盖紧过夜即可散开。"
+    },
+    "prep_guide": "糖醋汁提前与其他液态调料搅拌融化；炒青菜、炒鸡蛋或红烧菜可在调味时捏入半茶匙白糖提鲜（不会吃出甜味但质感更柔和）。",
+    "cooking_science": "糖与咸味、酸味间存在明显的味觉平衡作用，且蔗糖加热约160°C以上发生焦糖化反应生成复杂焦香与红润色泽。",
+    "common_pitfalls": "直接把大量干糖撒进极热干锅中不管不顾导致瞬间碳化烧成黑苦块。",
+    "recommended_methods": [
+      "提鲜和味",
+      "糖醋汁",
+      "炒糖色"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "冰糖",
+    "aliases": [
+      "黄冰糖",
+      "单晶冰糖"
+    ],
+    "pinyin_abbr": "bt_ice",
+    "category": "seasoning",
+    "is_common_pantry": true,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 8.0,
+    "characteristics": "蔗糖重结晶大颗粒晶体，纯度高融化慢，甜味清润不腻；传统多晶老冰糖还保留极微量糖蜜甘香，用来炒糖色比白糖上色更红亮、炖甜汤也更清亮。",
+    "selection_tips": "炖红烧肉炒糖色与银耳甜羹推荐微黄自然结晶的老冰糖/多晶冰糖（敲碎更易溶），日常使用碎小单晶冰糖更方便。",
+    "storage_guide": {
+      "room_days": 730,
+      "fridge_days": 0,
+      "freezer_days": 0,
+      "tips": "干燥密封盒避潮常温存放即可。"
+    },
+    "prep_guide": "炒糖色：冷油或少许清水下碎冰糖，全程最小火不断顺时针推搅，历经「融化→大气泡→琥珀色密集小泡」立即倒入热水（防溅）或直接下焯好控干的肉块翻炒上色。",
+    "cooking_science": "冰糖结晶水与慢慢受热可控性强，生成的焦糖分子裹在五花肉和排骨表面光亮如琥珀，赋予红烧菜色与纯正微焦底蕴。",
+    "common_pitfalls": "大火急炒糖色错失5秒窗口直接烧成冒黑烟的焦炭苦块；糖色正高温时往里倒冷水引起剧烈喷溅烫伤。",
+    "recommended_methods": [
+      "炒糖色",
+      "红烧增亮",
+      "炖雪梨银耳"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "陈醋",
+    "aliases": [
+      "山西老陈醋",
+      "镇江香醋",
+      "黑醋"
+    ],
+    "pinyin_abbr": "cc",
+    "category": "seasoning",
+    "is_common_pantry": true,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 9.0,
+    "characteristics": "谷物发酵陈酿而成的浓色食醋（总酸约4.5%~6%），富含醇厚的有机酸与脂香，既去腥解腻又让醋溜菜肴浓香扑鼻，且能促进钙质和软化小骨。",
+    "selection_tips": "选配料表以高粱、麸皮、糯米等谷物固态酿造（无冰醋酸勾兑字样）、体态澄清有陈香的陈醋或香醋。",
+    "storage_guide": {
+      "room_days": 365,
+      "fridge_days": 0,
+      "freezer_days": 0,
+      "tips": "阴凉避光盖紧存放，长时间未动底部出现少量正常发酵沉淀物不代表变质。"
+    },
+    "prep_guide": "中餐讲究「锅边醋」：爆炒包菜、鱼香肉丝、醋溜土豆丝时，趁锅最烫沿着锅壁四周淋入，挥发掉刺鼻尖锐醋酸的同时把浓浓醋香留在菜里，且不可早早久煮导致酸味尽失。",
+    "cooking_science": "醋酸具有一定挥发性（沸点约118°C），在锅壁接触高温迅速形成芳香酯与热汽挥散刺鼻感；如果一开锅炖20分钟早就全跑光了，若想留酸必须出锅前再补点醋。",
+    "common_pitfalls": "做糖醋排骨早早就把所有陈醋全部倒进去炖半小时，最后吃起来发黑且完全没酸味只剩甜腻。",
+    "recommended_methods": [
+      "沿锅边炝香",
+      "凉拌",
+      "糖醋收汁",
+      "蘸饺子"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "米醋",
+    "aliases": [
+      "白米醋",
+      "白醋",
+      "甜醋"
+    ],
+    "pinyin_abbr": "mc",
+    "category": "seasoning",
+    "is_common_pantry": true,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 7.0,
+    "characteristics": "以大米、糯米发酵酿成的清浅色食醋，酸味柔和清新略带回甜且不会给菜品染深颜色，最适合酸辣土豆丝、凉拌藕片、糖醋脆皮及防氧化护色。",
+    "selection_tips": "挑粮食酿造白米醋或清淡米醋，避开高浓度化工冰醋酸配制的无香白醋。",
+    "storage_guide": {
+      "room_days": 365,
+      "fridge_days": 0,
+      "freezer_days": 0,
+      "tips": "阴凉避光密封保存。"
+    },
+    "prep_guide": "炒清脆亮白菜肴（如酸辣土豆丝、凉拌莴笋、脆藕片）需要酸味又不愿菜色发黑时用米醋替代陈醋；切好易褐变的莲藕、土豆泡清水时滴入半勺米醋保洁白。",
+    "cooking_science": "酸性环境可抑制果蔬多酚氧化酶活性防止变黑，并能稳定果胶钙桥使土豆丝、萝卜丝在快炒或腌制时保持紧致爽脆。",
+    "common_pitfalls": "想炒一盘清爽金黄的酸辣土豆丝却倒了整大勺深黑老陈醋，结果土豆丝黑不溜秋。",
+    "recommended_methods": [
+      "酸辣清炒",
+      "泡菜腌渍",
+      "凉拌护色",
+      "防氧化浸泡"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "淀粉",
+    "aliases": [
+      "玉米淀粉",
+      "土豆淀粉",
+      "红薯淀粉",
+      "生粉"
+    ],
+    "pinyin_abbr": "df",
+    "category": "seasoning",
+    "is_common_pantry": true,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 5.0,
+    "characteristics": "纯植物多糖颗粒。玉米淀粉（生粉）性质平和百搭，适合腌肉上浆与勾薄芡；土豆淀粉颗粒大、糊化极快且清亮；红薯淀粉挂糊酥炸极其脆硬。",
+    "selection_tips": "家庭日常常备一袋「玉米淀粉」（腌肉、勾芡最通用）即可，粉质干燥洁白无霉味结块。",
+    "storage_guide": {
+      "room_days": 365,
+      "fridge_days": 0,
+      "freezer_days": 0,
+      "tips": "极易吸潮结块生虫，密封放入干燥密封罐保存。"
+    },
+    "prep_guide": "水淀粉勾芡黄金比例通常为 1份淀粉配2~3份凉水，下锅前必须再次搅匀（淀粉很快会沉底）；勾芡时炉火改中小火，画圈慢淋水淀粉并推匀，见汁变亮粘稠立即起锅。",
+    "cooking_science": "淀粉粒在约60~75°C吸饱水分膨胀破裂释放出直链淀粉交织成网，使汤汁瞬间增稠并形成亮膜挂在食材表面（即「包浆挂汁」）；但若持续猛煮或用热汤冲干淀粉，则会糊成死疙瘩甚至重回稀释。",
+    "common_pitfalls": "直接把干淀粉撒进热汤锅里瞬间烫熟结成一团团面疙瘩；勾芡时不提前搅拌碗底，上半碗全倒成了白开水，下半碗全结块。",
+    "recommended_methods": [
+      "水淀粉勾芡",
+      "腌肉上浆",
+      "酥炸挂糊"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "香油",
+    "aliases": [
+      "芝麻油",
+      "小磨香油",
+      "麻油"
+    ],
+    "pinyin_abbr": "xy",
+    "category": "seasoning",
+    "is_common_pantry": true,
+    "is_quick_pill": false,
+    "allergen_tag": "sesame",
+    "avg_price_per_500g": 28.0,
+    "characteristics": "炒熟芝麻压榨或水代法提取的纯植物油，含有极高浓度的焙炒吡嗪类坚果香气成分与芝麻酚抗氧化物，但香气极易受高温破坏挥发。",
+    "selection_tips": "选配料表仅有「100%芝麻」、色泽琥珀透亮、香气纯正浓郁的纯小磨香油，警惕掺入廉价植物油的调和香油。",
+    "storage_guide": {
+      "room_days": 365,
+      "fridge_days": 0,
+      "freezer_days": 0,
+      "tips": "盖紧置于阴凉避光处，勿需冷藏（低温可能析出微量絮状物不影响品质）。"
+    },
+    "prep_guide": "坚持「低温/出锅后点香」原则：拌凉菜、拌饺子馅、出锅前汤面点几滴，绝对不要当普通食用油倒进锅里烧热炒菜。",
+    "cooking_science": "焙炒芝麻产生的挥发性芳香小分子沸点低且极不耐反复高温，一旦入热锅高温爆炒，香气散尽甚至产生怪异苦味。",
+    "common_pitfalls": "把昂贵的纯香油拿来当炒菜底油高温爆葱蒜，结果既冒黑烟又浪费香气。",
+    "recommended_methods": [
+      "凉拌增香",
+      "汤羹出锅点香",
+      "调肉馅",
+      "拌面"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "郫县豆瓣酱",
+    "aliases": [
+      "豆瓣酱",
+      "红油豆瓣"
+    ],
+    "pinyin_abbr": "pxdbj",
+    "category": "seasoning",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": "soy",
+    "avg_price_per_500g": 14.0,
+    "characteristics": "川菜之魂，以蚕豆、二荆条红辣椒与面粉经长时间日晒夜露发酵而成，兼顾浓厚咸鲜氨基酸、醇厚酱香与诱人红油色泽。",
+    "selection_tips": "选正规「郫县豆瓣」地理标志产品，呈酱红深润油脂感，打开有醇厚酱香与辣香，配料表越纯粹越好。",
+    "storage_guide": {
+      "room_days": 180,
+      "fridge_days": 365,
+      "freezer_days": 0,
+      "tips": "开封后紧盖放置于冰箱冷藏可防表面失水发黑或长白膜；取用务必使用无水无油干净勺子。"
+    },
+    "prep_guide": "使用前将粗蚕豆瓣略微剁细（成品外观更细腻不硌牙），冷油或温油中小火耐心炒1~2分钟，炒出红亮色泽与酱香再下主料；切记豆瓣酱本身极咸，用它后少放或不放盐。",
+    "cooking_science": "辣椒素与脂溶性辣椒红素必须在油脂温热环境中才能充分溶解出来并裹亮豆腐或肉片；但豆瓣酱含糖及蛋白质残渣，大火猛爆30秒即焦黑发苦。",
+    "common_pitfalls": "不炒红油直接把豆瓣酱丢进水里煮，结果辣味生硬、浮着一层生豆皮且油水不融；或者大火直接炒黑。",
+    "recommended_methods": [
+      "麻婆豆腐",
+      "回锅肉",
+      "水煮肉片",
+      "鱼香菜系"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "干辣椒",
+    "aliases": [
+      "干红辣椒",
+      "二荆条",
+      "小米辣干"
+    ],
+    "pinyin_abbr": "glj",
+    "category": "seasoning",
+    "is_common_pantry": true,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 20.0,
+    "characteristics": "脱水干红椒，辣味物质辣椒素极耐热且脂溶性极强。二荆条和灯笼椒香味浓而温和，朝天椒/子弹头猛烈辛辣。",
+    "selection_tips": "选色泽自然深红、表皮干燥有韧性、果蒂紧实不黑烂、不刺鼻呛人的干辣椒。",
+    "storage_guide": {
+      "room_days": 180,
+      "fridge_days": 365,
+      "freezer_days": 0,
+      "tips": "【防霉关键】防潮密封置于干燥通风处或冷冻保存，潮湿环境极易在辣椒籽内部滋生霉菌毒素。"
+    },
+    "prep_guide": "剪段后可晃掉部分辣籽控辣；爆锅前将干辣椒表面快速过水蘸湿或用厨房纸擦去浮尘后擦干，必须「温油小火」慢慢煸出棕红色香辣味再放主料（见微褐即离火防焦）。",
+    "cooking_science": "干辣椒含水量极低（约10%），一旦扔进高热冒烟油锅中2秒钟就会碳化发黑并释放剧烈呛咳焦烟；稍微润湿表皮减缓升温再用温油慢煸，脂溶性香气充分释入油中。",
+    "common_pitfalls": "黑锅滚油直接撒一大把干辣椒段呛得全家咳嗽不止，辣椒瞬间全变成黑炭苦块。",
+    "recommended_methods": [
+      "炝锅",
+      "干煸",
+      "辣子鸡",
+      "自制辣椒油"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "花椒",
+    "aliases": [
+      "红花椒",
+      "青花椒",
+      "麻椒"
+    ],
+    "pinyin_abbr": "hj",
+    "category": "seasoning",
+    "is_common_pantry": true,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 45.0,
+    "characteristics": "芸香科香料果实外壳，内含独特「花椒麻素」（刺激口腔触觉神经产生每秒50Hz震颤麻感）以及浓郁柑橘木质清香，红花椒偏温香、青花椒偏清新猛麻。",
+    "selection_tips": "选开口饱满（尽量少带黑色籽粒，黑籽苦涩）、色泽红艳或青绿、香气冲鼻浓郁的干花椒。",
+    "storage_guide": {
+      "room_days": 180,
+      "fridge_days": 365,
+      "freezer_days": 0,
+      "tips": "密封罐避光保存防挥发油散失，亦可冷冻长期锁香。"
+    },
+    "prep_guide": "做炝锅花椒油须用冷油或微温油小火炸至花椒微变暗棕色并散发强烈麻香后用漏勺捞出丢弃（避免吃菜时咬到），留香油炒菜；煮肉时则装入纱布料包放汤里。",
+    "cooking_science": "花椒香气挥发油和麻素对高温极度敏感，油温超过160°C很快焦糊发苦，温油（110~130°C）浸炸能最大程度提取柑橘与花椒香气。",
+    "common_pitfalls": "抓一把干花椒滚油炸糊还留着和肉菜拌在一起，客人每夹一口菜就咬到一颗苦麻渣。",
+    "recommended_methods": [
+      "温油炸花椒油",
+      "炖肉去腥",
+      "椒盐",
+      "麻辣调味"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "八角",
+    "aliases": [
+      "大料",
+      "八角茴香"
+    ],
+    "pinyin_abbr": "bj",
+    "category": "seasoning",
+    "is_common_pantry": true,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 30.0,
+    "characteristics": "中式炖卤肉类绝对核心，含高浓度茴香脑等芳香化合物，自带甘草甜润与浓厚肉香协同感，极其适合猪肉、牛肉、卤蛋与豆干（但一般不建议放进清淡鱼汤和羊肉清汤）。",
+    "selection_tips": "选八瓣均匀饱满（避免购买多瓣或窄尖不规整的有毒莽草混入）、色泽棕红有油润光泽、香气浓烈甘甜的正宗八角。",
+    "storage_guide": {
+      "room_days": 365,
+      "fridge_days": 0,
+      "freezer_days": 0,
+      "tips": "干燥密封玻璃罐避光常温存放。"
+    },
+    "prep_guide": "家庭一盘红烧肉或一锅炖排骨通常只需放 **1~2颗** 即可，温水冲洗表面灰尘后同肉块或温油微炒出香后加水慢炖。",
+    "cooking_science": "茴香脑呈脂溶性且扩散力极强，少量就能平衡猪肉厚重脂肪的腻感；一旦过量则会压制所有食材自身本味，整锅只有药味。",
+    "common_pitfalls": "一锅炖肉丢进七八颗八角导致发黑发苦中药味太重；清炖羊肉汤误放八角使汤色变暗且失去羊肉原鲜。",
+    "recommended_methods": [
+      "红烧肉",
+      "卤味",
+      "炖排骨牛肉",
+      "盐水煮毛豆"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "黑胡椒",
+    "aliases": [
+      "黑胡椒粒",
+      "现磨黑胡椒粉"
+    ],
+    "pinyin_abbr": "hhj",
+    "category": "seasoning",
+    "is_common_pantry": true,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 45.0,
+    "characteristics": "胡椒未熟绿果干燥发酵成黑褐色全粒，表面同时保有果皮和籽，既含辛辣刺激的「胡椒碱」又富含大量果木芳香精油，比白胡椒更浓郁醇厚，极配牛肉、菌菇与鸡蛋。",
+    "selection_tips": "买整颗干燥黑胡椒粒配手摇研磨瓶现磨现用（预磨黑胡椒粉香气在数周内散失大半）。",
+    "storage_guide": {
+      "room_days": 365,
+      "fridge_days": 0,
+      "freezer_days": 0,
+      "tips": "整粒密封避光常温存放，避免在水蒸气冒出的锅上方直接拧研磨器导致结块受潮。"
+    },
+    "prep_guide": "黑胡椒的精细果木芳香分子对高温极脆弱，腌肉时可加少量入底味，更多建议在肉排、口蘑或炒饭 **临出锅前** 再现磨撒上。",
+    "cooking_science": "辣椒素稳定耐煮，而黑胡椒的风味精髓——多种单萜芳香物极易受热挥发；出锅撒用能留住最饱满鲜活的辛香。",
+    "common_pitfalls": "在炖牛肉一开火时就洒一大勺黑胡椒粉煮1小时，挥发香全无只剩死辣；对着冒热气的汤锅拧研磨瓶受潮堵塞。",
+    "recommended_methods": [
+      "煎牛排配",
+      "炒杏鲍菇牛肉粒",
+      "意面拌",
+      "煎蛋"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "白胡椒",
+    "aliases": [
+      "白胡椒粉",
+      "白胡椒粒"
+    ],
+    "pinyin_abbr": "bhj",
+    "category": "seasoning",
+    "is_common_pantry": true,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 50.0,
+    "characteristics": "成熟胡椒果脱去外皮仅余核心种子研磨而成，清辣劲爽不抢色泽，是最适合放进白色浓汤（紫菜蛋花汤、酸辣汤、白萝卜排骨汤、猪肚鸡）以及海鲜肉馅去腥提鲜的秘密武器。",
+    "selection_tips": "选纯白胡椒粉或白胡椒粒自磨（闻之辛辣通鼻，避免掺大量淀粉发闷的劣质散装粉）。",
+    "storage_guide": {
+      "room_days": 365,
+      "fridge_days": 0,
+      "freezer_days": 0,
+      "tips": "密封干燥避光存放。"
+    },
+    "prep_guide": "紫菜蛋花汤、鱼汤、酸辣汤临关火前洒1/4~1/2茶匙白胡椒粉搅匀，既增温润辛香、不染深汤色又能瞬间驱散轻微鱼虾腥味。",
+    "cooking_science": "去皮后的白胡椒少了表皮木质酚类芳香而集中了胡椒碱辛辣感，不会带来黑色杂质斑点，视觉与味觉上极其契合奶白清汤。",
+    "common_pitfalls": "把一锅洁白鲜美的鲫鱼豆腐汤撒满黑乎乎的黑胡椒碎；或开大火长时间煮白胡椒导致香气全散只剩呛味。",
+    "recommended_methods": [
+      "白汤去腥提鲜",
+      "拌肉馅",
+      "酸辣汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "番茄酱",
+    "aliases": [
+      "番茄沙司",
+      "茄汁"
+    ],
+    "pinyin_abbr": "fqj",
+    "category": "seasoning",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 10.0,
+    "characteristics": "熟番茄高度浓缩调制而成（中式常用的「番茄沙司」多已含糖、醋、盐复合酸甜底味，而纯番茄膏无糖无盐浓稠度极高），是糖醋里脊、茄汁大虾、番茄蛋炒的增红增浓捷径。",
+    "selection_tips": "做酸甜口（糖醋里脊/茄汁大虾）选配料简洁的番茄沙司；给番茄炖牛腩增浓增红可选无添加100%纯番茄膏（Tomato Paste）。",
+    "storage_guide": {
+      "room_days": 180,
+      "fridge_days": 60,
+      "freezer_days": 0,
+      "tips": "未开封阴凉保存，开封后必须旋紧瓶盖放冰箱冷藏（1~2个月内吃完），防止酸甜糖分表面生霉。"
+    },
+    "prep_guide": "番茄酱下锅不要干烧，用少许底油小火炒30秒至散发浓郁熟番茄酸甜香、冒起油泡后再加水/糖/醋调匀收汁，亮红色泽和风味比直接倒进水里强得多。",
+    "cooking_science": "番茄酱内富含番茄红素（脂溶性）与浓缩果胶，经温油略微炒香能溶出色素让汁液呈现诱人油润亮红；但极易糊锅，全程须小火翻搅。",
+    "common_pitfalls": "倒一碗直接生吃拌或者冷锅糊在肉上不炒香；或者没放进冰箱冷藏导致瓶口发黑发霉。",
+    "recommended_methods": [
+      "糖醋炸物挂汁",
+      "茄汁大虾",
+      "番茄炖牛腩增浓"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "芝麻酱",
+    "aliases": [
+      "纯芝麻酱",
+      "麻酱",
+      "花生芝麻酱"
+    ],
+    "pinyin_abbr": "zmj",
+    "category": "seasoning",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": "sesame",
+    "avg_price_per_500g": 22.0,
+    "characteristics": "炒熟白芝麻细磨而成的极浓稠脂蛋白悬浮酱，不含水分，直接加水拌立刻变硬成坨（油水包裹翻转相），必须少量多次澥开才能变滑顺细腻。",
+    "selection_tips": "选配料只有「100%白芝麻」（或标注花生芝麻二八酱）的瓶装酱，表面浮一层清亮香油属正常物理沉降现象。",
+    "storage_guide": {
+      "room_days": 180,
+      "fridge_days": 365,
+      "freezer_days": 0,
+      "tips": "每次用干洁勺子挖取（切忌带入生水引起霉变），密封避光常温或冷藏保存。"
+    },
+    "prep_guide": "澥麻酱秘诀：先舀麻酱入碗，倒一点香油拌匀润滑，再「每次加约一瓷勺温水」顺同一个方向搅拌，每当酱变干成泥坨再加下一勺温水继续搅，3~4次后自然会豁然化开成顺滑酸奶状，此时再加生抽陈醋蒜水。",
+    "cooking_science": "纯麻酱中极细微的蛋白质与碳水粒子完全被油脂包裹，突然倒入大量水会引发局部粒子急剧吸水膨胀结团无法化开；少量多次加水搅拌才能建立稳定的水包油乳化体系。",
+    "common_pitfalls": "一上来倒进半碗生抽和凉水试图搅匀麻酱，结果变成漂浮着一块块死疙瘩的浑浊油水。",
+    "recommended_methods": [
+      "拌面拌粉",
+      "火锅蘸料",
+      "凉拌蔬菜"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "柠檬",
+    "aliases": [
+      "黄柠檬",
+      "香水柠檬"
+    ],
+    "pinyin_abbr": "nm",
+    "category": "fruit",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 10.0,
+    "characteristics": "含极高柠檬酸与清冽柑橘萜烯类芳香表皮油。做菜时榨汁代替部分食醋去腥提酸，黄色外果皮碎末更是烘焙、烤鸡、蒸鱼去腥提神的天然香精。",
+    "selection_tips": "选色泽明黄饱满、按压果皮紧致富有弹性（水分多、皮油丰富）、两端果蒂新鲜无发黑萎缩的柠檬。",
+    "storage_guide": {
+      "room_days": 7,
+      "fridge_days": 30,
+      "freezer_days": 90,
+      "tips": "整颗用纸包好放冰箱冷藏可存一个月；切开剩余柠檬片或压汁装冰格冻成柠檬冰块，做汤或泡水极省事。"
+    },
+    "prep_guide": "取汁前在桌面用手掌压着柠檬滚动几圈压破内部汁囊，榨汁量瞬间多出近一倍；需要刮取表皮碎屑（柠檬皮屑）时只刮最外层黄色部分，切忌刮到下方苦涩的白色海绵层。",
+    "cooking_science": "柠檬酸能直接中和海鲜鱼肉中的碱性三甲胺腥味，外皮挥发油柑橘烯溶于油或低温清香极强；切记不要将带白瓤整片柠檬扔进沸汤长炖，白瓤苦苷会煮出一锅苦水。",
+    "common_pitfalls": "连着厚白皮把柠檬片扔锅里和鸡爪或鱼汤一起咕嘟炖20分钟，煮完满锅又苦又涩。",
+    "recommended_methods": [
+      "去腥挤汁",
+      "酸辣凉拌凤爪",
+      "烤鱼烤鸡",
+      "防氧化浸菜"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "苹果",
+    "aliases": [
+      "红富士",
+      "青苹果"
+    ],
+    "pinyin_abbr": "pg_fruit",
+    "category": "fruit",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 6.0,
+    "characteristics": "富含天然果胶、苹果酸与多酚，甜脆清爽。中式厨房除生食外，常用来做苹果山药粥、苹果银耳炖汤，甚至擦成苹果泥放进烤肉/咖喱腌料里天然柔嫩肉质增果甜。",
+    "selection_tips": "挑果形端正、果皮紧绷有自然条纹果点、敲之清脆、拿在手里有坠手感的脆甜苹果。",
+    "storage_guide": {
+      "room_days": 7,
+      "fridge_days": 30,
+      "freezer_days": 0,
+      "tips": "【隔离提示】苹果会持续释放大量植物催熟激素「乙烯」，冷藏时请单独密封装袋，千万不要与黄瓜、绿叶菜、香蕉挨在一起放，否则其他蔬果极快变黄腐烂。"
+    },
+    "prep_guide": "切块若不立即食用或煮食，浸入淡盐水或柠檬水中1分钟防多酚氧化酶作用变黄；做炖汤或宝宝辅食泥建议去皮去核。",
+    "cooking_science": "苹果熟煮后内部大量果胶融出能为汤羹或酱汁提供柔和顺滑质感；苹果泥里的温和果酸与糖分很适合给猪肉和鸡肉嫩肉。",
+    "common_pitfalls": "把苹果和绿叶青菜、黄瓜直接敞口堆放在同一个冰箱抽屉，结果叶子两天全黄。",
+    "recommended_methods": [
+      "生食",
+      "炖汤",
+      "拔丝",
+      "做肉类嫩化腌泥"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "雪梨",
+    "aliases": [
+      "皇冠梨",
+      "鸭梨",
+      "秋月梨"
+    ],
+    "pinyin_abbr": "xl",
+    "category": "fruit",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 5.5,
+    "characteristics": "水分极为充沛清甜（含水量约85%以上）、自带特殊清凉果香，果肉含有少量细腻石细胞。传统秋冬季最常与银耳、红枣、冰糖清炖成滋润甜汤。",
+    "selection_tips": "选果皮细腻洁净、果脐深凹圆润（往往果核较小肉厚）、拿在手里分量极沉、无撞伤黑软点的雪梨。",
+    "storage_guide": {
+      "room_days": 5,
+      "fridge_days": 21,
+      "freezer_days": 0,
+      "tips": "单颗用网套或纸包好放冰箱冷藏保鲜，切忌重压碰撞极易从撞伤处褐变腐烂。"
+    },
+    "prep_guide": "炖雪梨汤时建议带洗净的梨皮一起小火慢炖（或去皮但把梨皮同下锅，快好再捞出皮），梨皮富含清香和多酚抗氧化物质；务必挖净带酸涩的果核与籽。",
+    "cooking_science": "梨熟煮时细胞壁轻微软化释出清甜汁水，果肉仍维持爽口不发糊；长时间高温爆炖会破坏细腻梨香，微沸小火炖15~20分钟风味最佳。",
+    "common_pitfalls": "不挖梨核整块乱煮导致汤微酸带涩；把碰伤黑烂一块的梨勉强切掉烂处留半颗（霉菌毒素可能早已沿汁液扩散）。",
+    "recommended_methods": [
+      "生食",
+      "炖冰糖银耳汤",
+      "烤梨"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "香蕉",
+    "aliases": [
+      "大蕉",
+      "小米蕉"
+    ],
+    "pinyin_abbr": "xj",
+    "category": "fruit",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 4.5,
+    "characteristics": "热带高淀粉水果，在采摘后靠自身释放乙烯将青涩淀粉不断转化为蔗糖、果糖和葡萄糖，同时散发浓郁乙酸异戊酯香蕉香，捣成泥是燕麦煎饼和无糖甜点的极佳天然粘合剂与甜味剂。",
+    "selection_tips": "现吃选皮黄饱满带少量「芝麻点」的香蕉（最甜最香）；需要放几天吃选果皮呈浅黄绿、果棱略显硬实的。",
+    "storage_guide": {
+      "room_days": 5,
+      "fridge_days": 0,
+      "freezer_days": 60,
+      "tips": "香蕉极怕冷害，放入4°C冰箱后细胞膜受损多酚氧化迅速令整根表皮发黑变烂（可用保鲜膜包住果柄减缓室温催熟）；熟透吃不完可直接剥皮切段密封冷冻做奶昔或煎饼。"
+    },
+    "prep_guide": "熟透带黑斑但果肉洁白甜软的香蕉千万别扔，用叉子压成泥直接拌入燕麦片、鸡蛋和牛奶即可零糖摊出香甜早餐饼。",
+    "cooking_science": "熟香蕉内淀粉已充分糖化且富含果胶黏度，加热发生轻微焦糖化香气极浓，天然替代一部分砂糖与油脂。",
+    "common_pitfalls": "买来一把生青香蕉马上塞进冰箱冷藏，表皮迅速冻黑变丑而且淀粉永远无法转化变甜，又硬又涩。",
+    "recommended_methods": [
+      "生食",
+      "燕麦蛋饼",
+      "脆炸香蕉",
+      "奶昔"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "name": "红枣",
+    "aliases": [
+      "大枣",
+      "灰枣",
+      "若羌红枣"
+    ],
+    "pinyin_abbr": "hz",
+    "category": "fruit",
+    "is_common_pantry": false,
+    "is_quick_pill": false,
+    "allergen_tag": null,
+    "avg_price_per_500g": 18.0,
+    "characteristics": "脱水干枣果糖和环磷酸腺苷等风味糖分极其浓缩，枣皮韧、肉质松甜。中式厨房不仅用来炖银耳、熬小米粥，剪半去核搭配鸡汤、蒸排骨还能赋予汤菜天然温柔回甘。",
+    "selection_tips": "选皮薄肉厚、皱纹细密自然、手捏饱满紧实、果蒂干爽无虫眼霉斑、散发醇正枣香的红枣（过分饱满异常光滑大枣往往含水分重或熏染）。",
+    "storage_guide": {
+      "room_days": 60,
+      "fridge_days": 180,
+      "freezer_days": 365,
+      "tips": "糖分极高容易在湿热夏季生虫发酸发黏，开袋后务必密封放入冰箱冷藏或冷冻保存。"
+    },
+    "prep_guide": "炖汤熬粥前用温水泡洗干净表面的褶皱积灰，务必用剪刀剪开去掉中间枣核（既让果肉甜味更快融入汤中，也防止老人和孩子喝汤误吞尖锐枣核）。",
+    "cooking_science": "完整干枣表皮蜡质较厚会阻碍内部糖分与香气在短时间内渗出；剪破果皮并去核后直接暴露内果肉，沸煮15分钟即可充分出甜提香。",
+    "common_pitfalls": "整颗不洗褶皱直接丢锅；煮鸡汤放进十几颗红枣导致鸡汤甜得像糖水失去肉鲜味（一锅鸡汤放3~5颗去核即可）。",
+    "recommended_methods": [
+      "熬粥",
+      "炖鸡汤",
+      "银耳甜羹",
+      "蒸枣糕"
+    ],
+    "review_status": "approved"
+  }
+]

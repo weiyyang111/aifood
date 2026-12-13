@@ -1,0 +1,642 @@
+[
+  {
+    "original_ingredient": "料酒",
+    "substitute_ingredient": "姜",
+    "substitute_name_fallback": null,
+    "applicable_context": "炒肉焯水去腥",
+    "ratio_hint": "用拍碎姜片+几滴醋代替料酒",
+    "flavor_impact": "姜辣素中和肉腥，缺少淡淡酒酯香但去腥有效"
+  },
+  {
+    "original_ingredient": "料酒",
+    "substitute_ingredient": null,
+    "substitute_name_fallback": "啤酒或白酒(高度白酒减至1/4)",
+    "applicable_context": "炖肉红烧炒肉",
+    "ratio_hint": "啤酒按1:1.5替代；高度白酒仅用几滴",
+    "flavor_impact": "啤酒麦香能让肉更酥嫩，白酒酒精高挥发去腥强"
+  },
+  {
+    "original_ingredient": "生抽",
+    "substitute_ingredient": "蚝油",
+    "substitute_name_fallback": null,
+    "applicable_context": "快炒素菜或肉片提鲜",
+    "ratio_hint": "1勺生抽 ≈ 1勺蚝油+半茶匙盐",
+    "flavor_impact": "色泽略浅偏浓稠挂亮，鲜味同样浓郁"
+  },
+  {
+    "original_ingredient": "生抽",
+    "substitute_ingredient": "老抽",
+    "substitute_name_fallback": null,
+    "applicable_context": "红烧菜临时替用",
+    "ratio_hint": "1勺生抽 ≈ 1/3勺老抽+1/3茶匙盐",
+    "flavor_impact": "颜色变深黑，切勿多放且必须补少许盐和白糖提鲜"
+  },
+  {
+    "original_ingredient": "老抽",
+    "substitute_ingredient": "冰糖",
+    "substitute_name_fallback": null,
+    "applicable_context": "红烧肉排骨上色",
+    "ratio_hint": "少油小火炒冰糖成琥珀糖色代替老抽",
+    "flavor_impact": "色泽更红亮通透有焦糖香，但需控制火候防炒糊"
+  },
+  {
+    "original_ingredient": "老抽",
+    "substitute_ingredient": "生抽",
+    "substitute_name_fallback": null,
+    "applicable_context": "一般红烧炖菜",
+    "ratio_hint": "略微增加半勺生抽配少许糖炒收汁",
+    "flavor_impact": "成菜颜色略浅红褐，不影响鲜咸口感"
+  },
+  {
+    "original_ingredient": "蚝油",
+    "substitute_ingredient": "生抽",
+    "substitute_name_fallback": null,
+    "applicable_context": "素菜炒制或白灼汁",
+    "ratio_hint": "1勺蚝油 ≈ 1勺生抽+1/3茶匙白糖+少许水淀粉",
+    "flavor_impact": "缺少海洋牡蛎微鲜甜稠度，用糖和薄淀粉可完美模拟挂亮感"
+  },
+  {
+    "original_ingredient": "陈醋",
+    "substitute_ingredient": "米醋",
+    "substitute_name_fallback": null,
+    "applicable_context": "糖醋汁或凉拌菜",
+    "ratio_hint": "1:1 替换，糖量微减10%",
+    "flavor_impact": "色泽变浅亮、酸味更柔和清雅，少了浓厚陈醋发酵酯香"
+  },
+  {
+    "original_ingredient": "陈醋",
+    "substitute_ingredient": "柠檬",
+    "substitute_name_fallback": null,
+    "applicable_context": "凉拌手撕菜或海鲜去腥",
+    "ratio_hint": "1勺陈醋 ≈ 半颗柠檬挤汁",
+    "flavor_impact": "清冽柑橘果酸替代发酵谷物酸，更清爽解腻"
+  },
+  {
+    "original_ingredient": "米醋",
+    "substitute_ingredient": "柠檬",
+    "substitute_name_fallback": null,
+    "applicable_context": "莲藕土豆泡水防黑与凉拌",
+    "ratio_hint": "1勺米醋 ≈ 1勺鲜柠檬汁",
+    "flavor_impact": "同样强效抑制氧化褐变，还带来清新果香"
+  },
+  {
+    "original_ingredient": "米醋",
+    "substitute_ingredient": "陈醋",
+    "substitute_name_fallback": null,
+    "applicable_context": "酸辣土豆丝等酸辣炒菜",
+    "ratio_hint": "1:0.8 略减量",
+    "flavor_impact": "色泽会略微变暗褐，酸香更浓烈"
+  },
+  {
+    "original_ingredient": "白糖",
+    "substitute_ingredient": "冰糖",
+    "substitute_name_fallback": null,
+    "applicable_context": "炖煮糖醋及红烧提鲜",
+    "ratio_hint": "敲碎按1:1替代，热汤融化即可",
+    "flavor_impact": "甜度更清润不腻且色泽清亮"
+  },
+  {
+    "original_ingredient": "冰糖",
+    "substitute_ingredient": "白糖",
+    "substitute_name_fallback": null,
+    "applicable_context": "炒糖色或炖肉甜羹",
+    "ratio_hint": "1:1 替换，炒糖色注意火更要小",
+    "flavor_impact": "融化速度更快，焦糖化窗口略短需防焦苦"
+  },
+  {
+    "original_ingredient": "淀粉",
+    "substitute_ingredient": "面粉",
+    "substitute_name_fallback": null,
+    "applicable_context": "煎鱼防粘扑粉或油炸挂糊",
+    "ratio_hint": "1:1 替代用于干扑或调糊",
+    "flavor_impact": "炸衣口感略偏软绵实不如纯淀粉脆；切忌用面粉勾汤芡会发浑"
+  },
+  {
+    "original_ingredient": "淀粉",
+    "substitute_ingredient": "土豆",
+    "substitute_name_fallback": null,
+    "applicable_context": "炖菜自然增稠汤汁",
+    "ratio_hint": "放几块切薄土豆片同炖收汁",
+    "flavor_impact": "土豆淀粉糊化自然熬出丝滑浓汤，免再勾芡"
+  },
+  {
+    "original_ingredient": "番茄酱",
+    "substitute_ingredient": "西红柿",
+    "substitute_name_fallback": null,
+    "applicable_context": "茄汁炖牛腩或酸甜菜",
+    "ratio_hint": "2勺番茄酱 ≈ 1整颗去皮切碎熟西红柿小火炒烂出沙+1茶匙糖+半茶匙米醋",
+    "flavor_impact": "色泽红度略浅但果香更清新自然无添加"
+  },
+  {
+    "original_ingredient": "香油",
+    "substitute_ingredient": "芝麻酱",
+    "substitute_name_fallback": null,
+    "applicable_context": "凉拌菜与拌面增香",
+    "ratio_hint": "1勺香油 ≈ 半勺芝麻酱用温水澥稀",
+    "flavor_impact": "由清亮油香变为醇厚芝麻糊质感"
+  },
+  {
+    "original_ingredient": "香油",
+    "substitute_ingredient": "食用油",
+    "substitute_name_fallback": null,
+    "applicable_context": "汤面点香或调素馅",
+    "ratio_hint": "用葱段小火炸香植物油（葱油）1:1替代",
+    "flavor_impact": "缺少焙炒芝麻吡嗪坚果香，换成浓郁葱油鲜香同样美味"
+  },
+  {
+    "original_ingredient": "芝麻酱",
+    "substitute_ingredient": "花生",
+    "substitute_name_fallback": "花生酱",
+    "applicable_context": "拌面火锅蘸料",
+    "ratio_hint": "1:1 用温水加香油澥开",
+    "flavor_impact": "偏甜香厚润（北方二八酱本身即芝麻花生混合酱）"
+  },
+  {
+    "original_ingredient": "郫县豆瓣酱",
+    "substitute_ingredient": "干辣椒",
+    "substitute_name_fallback": null,
+    "applicable_context": "家常川湘菜炒红油提辣",
+    "ratio_hint": "1勺豆瓣酱 ≈ 3个干辣椒切碎+1勺生抽+半勺黄豆酱或蚝油",
+    "flavor_impact": "红油色略淡但香辣鲜味接近，记得补充豆酱咸鲜"
+  },
+  {
+    "original_ingredient": "干辣椒",
+    "substitute_ingredient": "青椒",
+    "substitute_name_fallback": null,
+    "applicable_context": "快炒家常微辣提香",
+    "ratio_hint": "选用微辣青线椒或螺丝椒切圈替代",
+    "flavor_impact": "少了干焙辣椒干香，多了清新植物生辣与水分"
+  },
+  {
+    "original_ingredient": "黑胡椒",
+    "substitute_ingredient": "白胡椒",
+    "substitute_name_fallback": null,
+    "applicable_context": "肉片去腥增辛",
+    "ratio_hint": "1茶匙黑胡椒 ≈ 2/3茶匙白胡椒",
+    "flavor_impact": "白胡椒更辛辣通鼻且无黑颗粒，但少了果木果皮芬芳"
+  },
+  {
+    "original_ingredient": "白胡椒",
+    "substitute_ingredient": "姜",
+    "substitute_name_fallback": null,
+    "applicable_context": "海鲜肉汤驱寒去腥",
+    "ratio_hint": "用拍碎姜丝或鲜姜汁替代",
+    "flavor_impact": "温热辣感相近，但带有明显姜气"
+  },
+  {
+    "original_ingredient": "八角",
+    "substitute_ingredient": null,
+    "substitute_name_fallback": "十三香或五香粉",
+    "applicable_context": "红烧肉与炖菜",
+    "ratio_hint": "1颗八角 ≈ 1/3茶匙五香粉",
+    "flavor_impact": "香料味融合更快更均匀，汤色略浑"
+  },
+  {
+    "original_ingredient": "花椒",
+    "substitute_ingredient": "黑胡椒",
+    "substitute_name_fallback": null,
+    "applicable_context": "椒盐炸排骨或炖肉去腥",
+    "ratio_hint": "1:1 用现磨黑胡椒替代",
+    "flavor_impact": "失去震颤麻感但保留辛香解腻"
+  },
+  {
+    "original_ingredient": "黄油",
+    "substitute_ingredient": "食用油",
+    "substitute_name_fallback": null,
+    "applicable_context": "煎牛排鸡胸或炒洋葱蘑菇",
+    "ratio_hint": "1:1 用清淡玉米油或葵花籽油替代",
+    "flavor_impact": "失去浓郁奶香但耐高温不易焦黑产生油烟"
+  },
+  {
+    "original_ingredient": "黄油",
+    "substitute_ingredient": "牛奶",
+    "substitute_name_fallback": null,
+    "applicable_context": "土豆泥增香润",
+    "ratio_hint": "15克黄油 ≈ 30ml纯牛奶加10ml清淡植物油",
+    "flavor_impact": "脂肪含量减半依然保持湿润乳香"
+  },
+  {
+    "original_ingredient": "牛奶",
+    "substitute_ingredient": null,
+    "substitute_name_fallback": "纯无糖豆浆",
+    "applicable_context": "滑炒蛋或煮燕麦粥",
+    "ratio_hint": "1:1 替换",
+    "flavor_impact": "带有清雅豆香，对乳糖不耐受人群极其友好"
+  },
+  {
+    "original_ingredient": "嫩豆腐",
+    "substitute_ingredient": "老豆腐",
+    "substitute_name_fallback": null,
+    "applicable_context": "煮汤或烧豆腐",
+    "ratio_hint": "1:1 切薄块并略延长炖煮2分钟入味",
+    "flavor_impact": "更耐煮不碎但缺少布丁般顺滑水嫩质感"
+  },
+  {
+    "original_ingredient": "嫩豆腐",
+    "substitute_ingredient": "鸡蛋",
+    "substitute_name_fallback": null,
+    "applicable_context": "快手汤品蛋白质替代",
+    "ratio_hint": "1盒豆腐可用2颗鸡蛋打成蛋花或蒸蛋替代",
+    "flavor_impact": "鲜嫩感接近且无需另配菜"
+  },
+  {
+    "original_ingredient": "老豆腐",
+    "substitute_ingredient": "豆腐干",
+    "substitute_name_fallback": null,
+    "applicable_context": "家常快炒配菜",
+    "ratio_hint": "1块老豆腐 ≈ 4块香干切片",
+    "flavor_impact": "免去煎豆腐步骤，直接切炒即成型且更具嚼劲"
+  },
+  {
+    "original_ingredient": "老豆腐",
+    "substitute_ingredient": "油豆腐",
+    "substitute_name_fallback": null,
+    "applicable_context": "红烧炖大白菜",
+    "ratio_hint": "半块老豆腐 ≈ 10颗油豆腐剪半",
+    "flavor_impact": "免油煎步骤，天然吸汁爆浆更浓郁"
+  },
+  {
+    "original_ingredient": "豆腐干",
+    "substitute_ingredient": "千张",
+    "substitute_name_fallback": null,
+    "applicable_context": "配芹菜青椒快炒",
+    "ratio_hint": "3块豆干 ≈ 2张千张切宽条焯水",
+    "flavor_impact": "质感更薄软滑溜容易挂汁"
+  },
+  {
+    "original_ingredient": "千张",
+    "substitute_ingredient": "腐竹",
+    "substitute_name_fallback": null,
+    "applicable_context": "炖肉或素凉拌",
+    "ratio_hint": "2张千张 ≈ 80克干腐竹泡发切段",
+    "flavor_impact": "吸汁能力更强口感更有厚实嚼头"
+  },
+  {
+    "original_ingredient": "腐竹",
+    "substitute_ingredient": "油豆腐",
+    "substitute_name_fallback": null,
+    "applicable_context": "红烧焖肉吸汁",
+    "ratio_hint": "泡发腐竹 ≈ 油豆腐对半剪开同炖",
+    "flavor_impact": "省去泡发40分钟等待，同样吸饱浓汁"
+  },
+  {
+    "original_ingredient": "油豆腐",
+    "substitute_ingredient": "老豆腐",
+    "substitute_name_fallback": null,
+    "applicable_context": "炖白菜粉条",
+    "ratio_hint": "将老豆腐切块两面煎黄或冷冻一夜变冻豆腐",
+    "flavor_impact": "冻豆腐同样产生蜂窝吸汁结构，甚至比油豆腐更少油"
+  },
+  {
+    "original_ingredient": "毛豆",
+    "substitute_ingredient": "玉米",
+    "substitute_name_fallback": null,
+    "applicable_context": "小炒肉丁或蛋炒饭配粒",
+    "ratio_hint": "1:1 用甜玉米粒或青豌豆替代",
+    "flavor_impact": "口感更水嫩爆汁甜爽"
+  },
+  {
+    "original_ingredient": "香菇",
+    "substitute_ingredient": "平菇",
+    "substitute_name_fallback": null,
+    "applicable_context": "快手炒菜与做汤",
+    "ratio_hint": "1:1 焯挤水分后替代",
+    "flavor_impact": "香气略清淡，口感偏柔滑脆嫩"
+  },
+  {
+    "original_ingredient": "香菇",
+    "substitute_ingredient": "杏鲍菇",
+    "substitute_name_fallback": null,
+    "applicable_context": "炒肉片焖菜",
+    "ratio_hint": "1:1 切片煸炒",
+    "flavor_impact": "少了特殊香菇香精气味，但弹嫩如肉感更强"
+  },
+  {
+    "original_ingredient": "杏鲍菇",
+    "substitute_ingredient": "香菇",
+    "substitute_name_fallback": null,
+    "applicable_context": "炒牛肉粒或素炒",
+    "ratio_hint": "选肥厚鲜香菇或花菇切大块替代",
+    "flavor_impact": "鲜度明显增强但弹性口感略弱"
+  },
+  {
+    "original_ingredient": "平菇",
+    "substitute_ingredient": "金针菇",
+    "substitute_name_fallback": null,
+    "applicable_context": "快手滚汤或涮锅",
+    "ratio_hint": "1:1 切短焯熟",
+    "flavor_impact": "脆韧度提高，汤鲜度接近"
+  },
+  {
+    "original_ingredient": "金针菇",
+    "substitute_ingredient": "粉丝",
+    "substitute_name_fallback": null,
+    "applicable_context": "蒜蓉蒸菜或酸汤肥牛垫底",
+    "ratio_hint": "1把金针菇 ≈ 1把温水泡软粉丝",
+    "flavor_impact": "同样呈现长丝吸汤结构且饱腹主食化"
+  },
+  {
+    "original_ingredient": "木耳",
+    "substitute_ingredient": "紫菜",
+    "substitute_name_fallback": "海带丝",
+    "applicable_context": "凉拌菜或汤配菜",
+    "ratio_hint": "凉拌木耳可用煮熟脆海带丝替代",
+    "flavor_impact": "同享滑脆藻/菌胶质口感，带微咸海洋风味"
+  },
+  {
+    "original_ingredient": "银耳",
+    "substitute_ingredient": "雪梨",
+    "substitute_name_fallback": "桃胶或皂角米",
+    "applicable_context": "滋润出胶甜羹",
+    "ratio_hint": "若无银耳，可用多量熟苹果泥或燕麦片增加羹汤顺滑稠度",
+    "flavor_impact": "苹果果胶与燕麦可提供温润浓稠度"
+  },
+  {
+    "original_ingredient": "青椒",
+    "substitute_ingredient": "芹菜",
+    "substitute_name_fallback": null,
+    "applicable_context": "炒肉丝或小炒牛肉配菜",
+    "ratio_hint": "1:1 切段或丝快炒",
+    "flavor_impact": "不吃辣家庭极佳替代，提供更足清脆芳香味"
+  },
+  {
+    "original_ingredient": "青椒",
+    "substitute_ingredient": "洋葱",
+    "substitute_name_fallback": null,
+    "applicable_context": "炒肉片或炒牛肉",
+    "ratio_hint": "1:1 切块或丝替代",
+    "flavor_impact": "转成焦香微甜风味，老少更易接受"
+  },
+  {
+    "original_ingredient": "黄瓜",
+    "substitute_ingredient": "西葫芦",
+    "substitute_name_fallback": null,
+    "applicable_context": "快炒肉片或虾仁",
+    "ratio_hint": "1:1 去软瓤切片快炒",
+    "flavor_impact": "瓜片更清甜软嫩，少了几分生青瓜脆气"
+  },
+  {
+    "original_ingredient": "黄瓜",
+    "substitute_ingredient": "莴笋",
+    "substitute_name_fallback": null,
+    "applicable_context": "宫保鸡丁或麻酱拌菜配脆丁",
+    "ratio_hint": "1:1 切丁或切丝替代",
+    "flavor_impact": "莴笋甚至比黄瓜更耐炒不出水且极脆"
+  },
+  {
+    "original_ingredient": "大白菜",
+    "substitute_ingredient": "包菜",
+    "substitute_name_fallback": null,
+    "applicable_context": "醋溜或粉丝素炒",
+    "ratio_hint": "1:1 切丝手撕替代",
+    "flavor_impact": "含水更少、炒完更焦脆甘甜，炖汤不如大白菜软甜"
+  },
+  {
+    "original_ingredient": "包菜",
+    "substitute_ingredient": "大白菜",
+    "substitute_name_fallback": null,
+    "applicable_context": "炒粉丝或炒腊肠",
+    "ratio_hint": "取大白菜脆帮多部分斜切丝替代",
+    "flavor_impact": "炒制出水量略多，需大火快翻"
+  },
+  {
+    "original_ingredient": "生菜",
+    "substitute_ingredient": "油麦菜",
+    "substitute_name_fallback": null,
+    "applicable_context": "白灼淋蒜蓉蚝油汁",
+    "ratio_hint": "1:1 洗净折段焯15秒",
+    "flavor_impact": "更有嚼劲脆爽，带淡淡清香微甘"
+  },
+  {
+    "original_ingredient": "油麦菜",
+    "substitute_ingredient": "生菜",
+    "substitute_name_fallback": null,
+    "applicable_context": "蒜蓉清炒快手菜",
+    "ratio_hint": "1:1 大火快炒20秒出锅",
+    "flavor_impact": "叶片更嫩软多水，出锅须更快"
+  },
+  {
+    "original_ingredient": "菠菜",
+    "substitute_ingredient": "油麦菜",
+    "substitute_name_fallback": null,
+    "applicable_context": "绿叶蛋花汤或蒜蓉清炒",
+    "ratio_hint": "1:1 直接下锅免长时间焯水",
+    "flavor_impact": "无草酸涩感，清脆甘甜"
+  },
+  {
+    "original_ingredient": "西兰花",
+    "substitute_ingredient": "豆角",
+    "substitute_name_fallback": "白花菜",
+    "applicable_context": "清炒或肉片配菜",
+    "ratio_hint": "可用白花菜1:1替代（白花菜直接干煸更香），或用焯熟豆角替代",
+    "flavor_impact": "白花菜偏甜脆吸汁更佳"
+  },
+  {
+    "original_ingredient": "胡萝卜",
+    "substitute_ingredient": "南瓜",
+    "substitute_name_fallback": null,
+    "applicable_context": "炖排骨牛腩增甜配色",
+    "ratio_hint": "小块老南瓜或贝贝南瓜替代",
+    "flavor_impact": "炖后更粉糯，易融进汤里增稠"
+  },
+  {
+    "original_ingredient": "白萝卜",
+    "substitute_ingredient": "冬瓜",
+    "substitute_name_fallback": null,
+    "applicable_context": "排骨汤或羊肉解腻配菜",
+    "ratio_hint": "1:1 切大块炖汤",
+    "flavor_impact": "完全无萝卜辛辣味，口感更滑水润清凉"
+  },
+  {
+    "original_ingredient": "冬瓜",
+    "substitute_ingredient": "白萝卜",
+    "substitute_name_fallback": null,
+    "applicable_context": "清炖排骨汤",
+    "ratio_hint": "削厚皮切块提前焯5分钟去辣替代",
+    "flavor_impact": "炖汤更清甜顺气"
+  },
+  {
+    "original_ingredient": "莲藕",
+    "substitute_ingredient": "山药",
+    "substitute_name_fallback": null,
+    "applicable_context": "排骨汤或清炒木耳",
+    "ratio_hint": "炖汤用铁棍山药；清炒用菜山药1:1替代",
+    "flavor_impact": "质感同样脆爽（菜山药）或粉面（铁棍山药），不会氧化变黑"
+  },
+  {
+    "original_ingredient": "山药",
+    "substitute_ingredient": "土豆",
+    "substitute_name_fallback": null,
+    "applicable_context": "炖排骨鸡汤",
+    "ratio_hint": "1:1 切大块后下锅炖15分钟",
+    "flavor_impact": "无黏液滑感，粉糯浓汤效果相似"
+  },
+  {
+    "original_ingredient": "韭菜",
+    "substitute_ingredient": "葱",
+    "substitute_name_fallback": null,
+    "applicable_context": "炒鸡蛋提香或调馅",
+    "ratio_hint": "1把韭菜 ≈ 3~4根大香葱切碎",
+    "flavor_impact": "转成温和葱香炒蛋与葱肉馅，同样极佳"
+  },
+  {
+    "original_ingredient": "土豆",
+    "substitute_ingredient": "红薯",
+    "substitute_name_fallback": null,
+    "applicable_context": "粉蒸肉垫底或炖肉块",
+    "ratio_hint": "1:1 切大块替代",
+    "flavor_impact": "风味偏甜糯，与咸香粉蒸五花或炖鸡块极配"
+  },
+  {
+    "original_ingredient": "红薯",
+    "substitute_ingredient": "南瓜",
+    "substitute_name_fallback": null,
+    "applicable_context": "小米甜粥配料",
+    "ratio_hint": "1:1 切丁熬粥",
+    "flavor_impact": "更易煮化融合入粥汤形成金黄甜粥"
+  },
+  {
+    "original_ingredient": "大米",
+    "substitute_ingredient": "面条",
+    "substitute_name_fallback": null,
+    "applicable_context": "西红柿鸡蛋等盖浇主食",
+    "ratio_hint": "炒菜直接改拌煮熟面条",
+    "flavor_impact": "一分钟切换成打卤拌面"
+  },
+  {
+    "original_ingredient": "小米",
+    "substitute_ingredient": "燕麦",
+    "substitute_name_fallback": null,
+    "applicable_context": "快手养胃早餐热粥",
+    "ratio_hint": "40克小米 ≈ 30克纯燕麦片煮5分钟",
+    "flavor_impact": "省去40分钟慢熬，同样粘稠护胃"
+  },
+  {
+    "original_ingredient": "粉丝",
+    "substitute_ingredient": "面条",
+    "substitute_name_fallback": null,
+    "applicable_context": "肉末酱汁或番茄浓汤吸汁主食",
+    "ratio_hint": "蚂蚁上树、酸汤肉片改配煮面条",
+    "flavor_impact": "饱满筋道麦香主食化"
+  },
+  {
+    "original_ingredient": "年糕",
+    "substitute_ingredient": "面条",
+    "substitute_name_fallback": "宽粉条",
+    "applicable_context": "炒青菜肉丝主食",
+    "ratio_hint": "用煮至八分熟过凉的宽面或宽粉条替代",
+    "flavor_impact": "变成炒面或炒宽粉，风味一致"
+  },
+  {
+    "original_ingredient": "饺子皮",
+    "substitute_ingredient": "面粉",
+    "substitute_name_fallback": null,
+    "applicable_context": "包饺子或锅贴",
+    "ratio_hint": "400克饺子皮 ≈ 260克中筋面粉+130ml冷水和面醒发",
+    "flavor_impact": "现擀皮更有韧性不易煮破且越嚼越甜"
+  },
+  {
+    "original_ingredient": "猪里脊",
+    "substitute_ingredient": "鸡胸肉",
+    "substitute_name_fallback": null,
+    "applicable_context": "鱼香肉丝、青椒肉丝等滑炒菜",
+    "ratio_hint": "1:1 切丝同样用蛋清淀粉封油上浆",
+    "flavor_impact": "脂肪更低热量减半，口感同样滑嫩几乎难辨"
+  },
+  {
+    "original_ingredient": "鸡胸肉",
+    "substitute_ingredient": "猪里脊",
+    "substitute_name_fallback": null,
+    "applicable_context": "宫保鸡丁或小炒",
+    "ratio_hint": "1:1 切丁上浆替代",
+    "flavor_impact": "肉香更浓郁丰腴，不易发柴"
+  },
+  {
+    "original_ingredient": "牛腩",
+    "substitute_ingredient": "五花肉",
+    "substitute_name_fallback": null,
+    "applicable_context": "土豆或萝卜红烧炖菜",
+    "ratio_hint": "1:1 切块焯水煸油慢炖45分钟",
+    "flavor_impact": "换成红烧猪腩肉香，炖煮时间可缩短一半"
+  },
+  {
+    "original_ingredient": "牛肉",
+    "substitute_ingredient": "猪里脊",
+    "substitute_name_fallback": null,
+    "applicable_context": "黑椒杏鲍菇或青椒快炒",
+    "ratio_hint": "1:1 切片上浆快炒",
+    "flavor_impact": "成本降低一半，口感更柔滑老少易嚼"
+  },
+  {
+    "original_ingredient": "鸡腿肉",
+    "substitute_ingredient": "三黄鸡",
+    "substitute_name_fallback": null,
+    "applicable_context": "香菇滑鸡或黄焖鸡",
+    "ratio_hint": "2只鸡腿 ≈ 半只三黄鸡斩块",
+    "flavor_impact": "带骨部分更丰富汤味更香但骨刺略多"
+  },
+  {
+    "original_ingredient": "五花肉",
+    "substitute_ingredient": "腊肠",
+    "substitute_name_fallback": null,
+    "applicable_context": "炒青菜、大白菜或包菜借油提香",
+    "ratio_hint": "几片五花肉 ≈ 1根腊肠切薄片小火煸油",
+    "flavor_impact": "赋予菜肴独特酒香腊味，且要减去菜中大半食盐"
+  },
+  {
+    "original_ingredient": "鲜虾",
+    "substitute_ingredient": "鱿鱼",
+    "substitute_name_fallback": null,
+    "applicable_context": "清炒瓜蔬或凉拌蒜香海鲜",
+    "ratio_hint": "1:1 焯15秒卷曲快炒",
+    "flavor_impact": "口感更爽脆弹牙"
+  },
+  {
+    "original_ingredient": "鲈鱼",
+    "substitute_ingredient": "黄花鱼",
+    "substitute_name_fallback": null,
+    "applicable_context": "清蒸快手海鲜",
+    "ratio_hint": "1:1 清蒸7分钟浇热油葱豉油",
+    "flavor_impact": "鱼肉更嫩滑蒜瓣细腻，刺同样少"
+  },
+  {
+    "original_ingredient": "草鱼",
+    "substitute_ingredient": "鲈鱼",
+    "substitute_name_fallback": null,
+    "applicable_context": "水煮鱼片或鱼片汤",
+    "ratio_hint": "改用去刺鲈鱼片替代免吐细刺",
+    "flavor_impact": "零肌间小刺吃起来极安全省心，土腥味全无"
+  },
+  {
+    "original_ingredient": "蛤蜊",
+    "substitute_ingredient": "鲜虾",
+    "substitute_name_fallback": null,
+    "applicable_context": "冬瓜鲜汤或蒸鸡蛋羹",
+    "ratio_hint": "300克蛤蜊 ≈ 150克鲜虾剥壳炒虾头熬汤",
+    "flavor_impact": "省去吐沙步骤，海鲜甜鲜依然极高"
+  },
+  {
+    "original_ingredient": "苹果",
+    "substitute_ingredient": "雪梨",
+    "substitute_name_fallback": null,
+    "applicable_context": "银耳红枣甜汤",
+    "ratio_hint": "1:1 去核切块同炖",
+    "flavor_impact": "口感更清凉多汁爽口"
+  },
+  {
+    "original_ingredient": "雪梨",
+    "substitute_ingredient": "苹果",
+    "substitute_name_fallback": null,
+    "applicable_context": "润燥甜汤或水果燕麦粥",
+    "ratio_hint": "1:1 切块煮食",
+    "flavor_impact": "微酸带甜果胶感更浓稠"
+  },
+  {
+    "original_ingredient": "香蕉",
+    "substitute_ingredient": "红薯",
+    "substitute_name_fallback": null,
+    "applicable_context": "无糖燕麦鸡蛋早餐饼",
+    "ratio_hint": "1根香蕉泥 ≈ 120克蒸熟压泥蜜薯",
+    "flavor_impact": "少了热带果香变为香甜烤红薯底味，粘合度同样好"
+  }
+]

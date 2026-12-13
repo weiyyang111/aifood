@@ -1,0 +1,233 @@
+[
+  {
+    "formula_code": "sweet_sour_sauce",
+    "title": "经典12345糖醋汁",
+    "category": "sauce",
+    "base_weight_g": 400,
+    "items_json": [
+      {"name": "料酒", "ratio_per_base": 15, "unit": "ml", "spoon_hint": "约1瓷勺"},
+      {"name": "生抽", "ratio_per_base": 30, "unit": "ml", "spoon_hint": "约2瓷勺"},
+      {"name": "白糖", "ratio_per_base": 45, "unit": "g", "spoon_hint": "约3瓷勺"},
+      {"name": "陈醋", "ratio_per_base": 60, "unit": "ml", "spoon_hint": "约4瓷勺"},
+      {"name": "清水", "ratio_per_base": 75, "unit": "ml", "spoon_hint": "约5瓷勺"}
+    ],
+    "usage_tips": "适合糖醋排骨、糖醋里脊、糖醋荷包蛋。提前在碗中调匀，炸或煎好主料后下锅中大火收汁至冒泡挂亮即可。",
+    "review_status": "approved"
+  },
+  {
+    "formula_code": "yuxiang_sauce",
+    "title": "川味鱼香万能汁",
+    "category": "sauce",
+    "base_weight_g": 350,
+    "items_json": [
+      {"name": "生抽", "ratio_per_base": 30, "unit": "ml", "spoon_hint": "约2瓷勺"},
+      {"name": "陈醋", "ratio_per_base": 30, "unit": "ml", "spoon_hint": "约2瓷勺"},
+      {"name": "白糖", "ratio_per_base": 25, "unit": "g", "spoon_hint": "约2平勺"},
+      {"name": "料酒", "ratio_per_base": 15, "unit": "ml", "spoon_hint": "约1瓷勺"},
+      {"name": "淀粉", "ratio_per_base": 8, "unit": "g", "spoon_hint": "约1满茶匙"},
+      {"name": "清水", "ratio_per_base": 60, "unit": "ml", "spoon_hint": "约4瓷勺"}
+    ],
+    "usage_tips": "适合鱼香肉丝、鱼香茄子、鱼香鸡蛋。需先用底油把蒜末、姜末、郫县豆瓣酱炒出红油，再倒入搅匀的碗汁大火收亮。",
+    "review_status": "approved"
+  },
+  {
+    "formula_code": "cold_salad_sauce",
+    "title": "家常万能凉拌汁",
+    "category": "sauce",
+    "base_weight_g": 300,
+    "items_json": [
+      {"name": "生抽", "ratio_per_base": 30, "unit": "ml", "spoon_hint": "约2瓷勺"},
+      {"name": "陈醋", "ratio_per_base": 25, "unit": "ml", "spoon_hint": "约2瓷勺"},
+      {"name": "蚝油", "ratio_per_base": 10, "unit": "g", "spoon_hint": "约半瓷勺"},
+      {"name": "白糖", "ratio_per_base": 8, "unit": "g", "spoon_hint": "约1.5茶匙"},
+      {"name": "香油", "ratio_per_base": 8, "unit": "ml", "spoon_hint": "约1.5茶匙"},
+      {"name": "盐", "ratio_per_base": 2, "unit": "g", "spoon_hint": "约半茶匙"}
+    ],
+    "usage_tips": "适合拍黄瓜、凉拌木耳、手撕鸡丝、凉拌豆腐丝。搭配蒜末与干辣椒碎热油一泼更香，上桌前再拌避免蔬菜出水。",
+    "review_status": "approved"
+  },
+  {
+    "formula_code": "teriyaki_sauce",
+    "title": "日式照烧减盐酱汁",
+    "category": "sauce",
+    "base_weight_g": 300,
+    "items_json": [
+      {"name": "生抽", "ratio_per_base": 30, "unit": "ml", "spoon_hint": "约2瓷勺"},
+      {"name": "老抽", "ratio_per_base": 5, "unit": "ml", "spoon_hint": "约1茶匙"},
+      {"name": "料酒", "ratio_per_base": 20, "unit": "ml", "spoon_hint": "约1.5瓷勺"},
+      {"name": "白糖", "ratio_per_base": 18, "unit": "g", "spoon_hint": "约1.5瓷勺"},
+      {"name": "清水", "ratio_per_base": 45, "unit": "ml", "spoon_hint": "约3瓷勺"}
+    ],
+    "usage_tips": "适合照烧鸡腿饭、香煎三文鱼或照烧豆腐。下锅后保持中小火收汁，糖分冒泡即可离火利用余温挂汁，避免大火烧焦发苦。",
+    "review_status": "approved"
+  },
+  {
+    "formula_code": "garlic_steamed_sauce",
+    "title": "金银蒜蓉蒸菜酱",
+    "category": "sauce",
+    "base_weight_g": 400,
+    "items_json": [
+      {"name": "蒜", "ratio_per_base": 60, "unit": "g", "spoon_hint": "约1整头剁末"},
+      {"name": "食用油", "ratio_per_base": 35, "unit": "ml", "spoon_hint": "约2.5瓷勺"},
+      {"name": "生抽", "ratio_per_base": 20, "unit": "ml", "spoon_hint": "约1.5瓷勺"},
+      {"name": "蚝油", "ratio_per_base": 15, "unit": "g", "spoon_hint": "约1瓷勺"},
+      {"name": "白糖", "ratio_per_base": 5, "unit": "g", "spoon_hint": "约1茶匙"}
+    ],
+    "usage_tips": "蒜末先冷水冲洗去掉表面黏液防发苦，取一半小火炸至微黄（金蒜），关火后混入生蒜末（银蒜）与生抽蚝油白糖拌匀。适合蒜蓉粉丝蒸虾、蒜蓉蒸娃娃菜/茄子。",
+    "review_status": "approved"
+  },
+  {
+    "formula_code": "sesame_noodle_sauce",
+    "title": "香浓麻酱拌面汁",
+    "category": "sauce",
+    "base_weight_g": 200,
+    "items_json": [
+      {"name": "芝麻酱", "ratio_per_base": 35, "unit": "g", "spoon_hint": "约2满瓷勺"},
+      {"name": "生抽", "ratio_per_base": 20, "unit": "ml", "spoon_hint": "约1.5瓷勺"},
+      {"name": "陈醋", "ratio_per_base": 12, "unit": "ml", "spoon_hint": "约1瓷勺"},
+      {"name": "白糖", "ratio_per_base": 6, "unit": "g", "spoon_hint": "约1茶匙"},
+      {"name": "香油", "ratio_per_base": 8, "unit": "ml", "spoon_hint": "约1.5茶匙"},
+      {"name": "温水", "ratio_per_base": 35, "unit": "ml", "spoon_hint": "分3次澥开"}
+    ],
+    "usage_tips": "先用香油与温水少量多次顺同一方向搅拌澥开芝麻酱至酸奶状，再加生抽、陈醋、白糖与蒜水，切勿一次倒水避免水油分离。",
+    "review_status": "approved"
+  },
+  {
+    "formula_code": "braised_universal_sauce",
+    "title": "家常红烧万能汁",
+    "category": "sauce",
+    "base_weight_g": 500,
+    "items_json": [
+      {"name": "生抽", "ratio_per_base": 30, "unit": "ml", "spoon_hint": "约2瓷勺"},
+      {"name": "老抽", "ratio_per_base": 10, "unit": "ml", "spoon_hint": "约2茶匙"},
+      {"name": "料酒", "ratio_per_base": 20, "unit": "ml", "spoon_hint": "约1.5瓷勺"},
+      {"name": "蚝油", "ratio_per_base": 15, "unit": "g", "spoon_hint": "约1瓷勺"},
+      {"name": "冰糖", "ratio_per_base": 12, "unit": "g", "spoon_hint": "约5~6粒"}
+    ],
+    "usage_tips": "适合红烧肉、红烧排骨、红烧茄子、红烧豆腐。肉类焯水煸炒上色后淋入，加足量热水没过食材小火慢炖。",
+    "review_status": "approved"
+  },
+  {
+    "formula_code": "gongbao_sauce",
+    "title": "糊辣荔枝味宫保汁",
+    "category": "sauce",
+    "base_weight_g": 350,
+    "items_json": [
+      {"name": "陈醋", "ratio_per_base": 25, "unit": "ml", "spoon_hint": "约2瓷勺"},
+      {"name": "白糖", "ratio_per_base": 22, "unit": "g", "spoon_hint": "约2平勺"},
+      {"name": "生抽", "ratio_per_base": 20, "unit": "ml", "spoon_hint": "约1.5瓷勺"},
+      {"name": "老抽", "ratio_per_base": 4, "unit": "ml", "spoon_hint": "约半茶匙"},
+      {"name": "淀粉", "ratio_per_base": 8, "unit": "g", "spoon_hint": "约1满茶匙"},
+      {"name": "清水", "ratio_per_base": 30, "unit": "ml", "spoon_hint": "约2瓷勺"}
+    ],
+    "usage_tips": "先用热油小火把干辣椒段和花椒爆至棕红香麻，滑熟鸡丁或肉丁后倒入搅匀的宫保汁，大火5秒快速包浆出锅。",
+    "review_status": "approved"
+  },
+  {
+    "formula_code": "marinade_pork_tenderloin",
+    "title": "滑炒猪里脊嫩肉腌料",
+    "category": "marinade",
+    "base_weight_g": 250,
+    "items_json": [
+      {"name": "盐", "ratio_per_base": 2.5, "unit": "g", "spoon_hint": "约半茶匙"},
+      {"name": "生抽", "ratio_per_base": 10, "unit": "ml", "spoon_hint": "约2茶匙"},
+      {"name": "料酒", "ratio_per_base": 10, "unit": "ml", "spoon_hint": "约2茶匙"},
+      {"name": "葱姜水", "ratio_per_base": 25, "unit": "ml", "spoon_hint": "分2次抓打吸收"},
+      {"name": "淀粉", "ratio_per_base": 10, "unit": "g", "spoon_hint": "约1满茶匙"},
+      {"name": "食用油", "ratio_per_base": 10, "unit": "ml", "spoon_hint": "最后封油防粘锅"}
+    ],
+    "usage_tips": "肉丝切好后先放盐、生抽、料酒与葱姜水抓揉至发黏吸干水分，再抓淀粉，最后淋食用油封层，腌10分钟后滑炒不易出水不粘锅。",
+    "review_status": "approved"
+  },
+  {
+    "formula_code": "marinade_beef_slices",
+    "title": "嫩滑牛肉片上浆配方",
+    "category": "marinade",
+    "base_weight_g": 250,
+    "items_json": [
+      {"name": "盐", "ratio_per_base": 2, "unit": "g", "spoon_hint": "约1/3茶匙"},
+      {"name": "生抽", "ratio_per_base": 12, "unit": "ml", "spoon_hint": "约1瓷勺"},
+      {"name": "蚝油", "ratio_per_base": 10, "unit": "g", "spoon_hint": "约半瓷勺"},
+      {"name": "清水", "ratio_per_base": 30, "unit": "ml", "spoon_hint": "分3次抓打进肉里"},
+      {"name": "淀粉", "ratio_per_base": 12, "unit": "g", "spoon_hint": "约1.5茶匙"},
+      {"name": "食用油", "ratio_per_base": 12, "unit": "ml", "spoon_hint": "封油锁水"}
+    ],
+    "usage_tips": "牛肉必须逆着纹路切薄片，先分次打入清水使肌纤维饱水膨胀，再抓淀粉和食用油封层，腌15分钟后快炒或水煮均嫩滑不柴。",
+    "review_status": "approved"
+  },
+  {
+    "formula_code": "marinade_chicken_breast",
+    "title": "滑炒鸡胸肉丁不柴腌料",
+    "category": "marinade",
+    "base_weight_g": 250,
+    "items_json": [
+      {"name": "盐", "ratio_per_base": 2.5, "unit": "g", "spoon_hint": "约半茶匙"},
+      {"name": "料酒", "ratio_per_base": 10, "unit": "ml", "spoon_hint": "约2茶匙"},
+      {"name": "白胡椒", "ratio_per_base": 1, "unit": "g", "spoon_hint": "约1/4茶匙"},
+      {"name": "鸡蛋清", "ratio_per_base": 20, "unit": "g", "spoon_hint": "约半个蛋清"},
+      {"name": "淀粉", "ratio_per_base": 10, "unit": "g", "spoon_hint": "约1满茶匙"},
+      {"name": "食用油", "ratio_per_base": 10, "unit": "ml", "spoon_hint": "拌匀防粘连"}
+    ],
+    "usage_tips": "蛋清与淀粉形成柔性蛋白保护膜锁住鸡胸肉水分，适合宫保鸡丁、滑炒鸡片；下锅温油滑至变白即盛出。",
+    "review_status": "approved"
+  },
+  {
+    "formula_code": "marinade_chicken_thigh",
+    "title": "香煎鸡腿排腌制配方",
+    "category": "marinade",
+    "base_weight_g": 300,
+    "items_json": [
+      {"name": "生抽", "ratio_per_base": 18, "unit": "ml", "spoon_hint": "约1.5瓷勺"},
+      {"name": "蚝油", "ratio_per_base": 12, "unit": "g", "spoon_hint": "约1瓷勺"},
+      {"name": "料酒", "ratio_per_base": 15, "unit": "ml", "spoon_hint": "约1瓷勺"},
+      {"name": "黑胡椒", "ratio_per_base": 2, "unit": "g", "spoon_hint": "约半茶匙"},
+      {"name": "蒜", "ratio_per_base": 10, "unit": "g", "spoon_hint": "拍扁去腥"}
+    ],
+    "usage_tips": "去骨鸡腿用刀背轻拍几下肉厚处并划几刀，腌制20分钟。煎前擦干表面多余腌汁，带皮面朝下冷锅中小火煎出鸡油再翻面。",
+    "review_status": "approved"
+  },
+  {
+    "formula_code": "marinade_steamed_ribs",
+    "title": "蒜香豉汁蒸排骨腌料",
+    "category": "marinade",
+    "base_weight_g": 400,
+    "items_json": [
+      {"name": "盐", "ratio_per_base": 3, "unit": "g", "spoon_hint": "约半茶匙"},
+      {"name": "生抽", "ratio_per_base": 18, "unit": "ml", "spoon_hint": "约1.5瓷勺"},
+      {"name": "蚝油", "ratio_per_base": 15, "unit": "g", "spoon_hint": "约1瓷勺"},
+      {"name": "料酒", "ratio_per_base": 12, "unit": "ml", "spoon_hint": "约1瓷勺"},
+      {"name": "白糖", "ratio_per_base": 4, "unit": "g", "spoon_hint": "约1茶匙提鲜"},
+      {"name": "淀粉", "ratio_per_base": 12, "unit": "g", "spoon_hint": "约1.5茶匙薄浆挂肉"}
+    ],
+    "usage_tips": "排骨用清水抓洗净血水后彻底沥干再腌30分钟，水开后上锅大火足汽蒸18~22分钟，避免加老抽过多导致蒸完发黑。",
+    "review_status": "approved"
+  },
+  {
+    "formula_code": "steamed_egg_pudding",
+    "title": "嫩滑无蜂窝布丁蒸蛋比例",
+    "category": "steamed_egg",
+    "base_weight_g": 150,
+    "items_json": [
+      {"name": "温水(40℃)", "ratio_per_base": 225, "unit": "ml", "spoon_hint": "蛋液重量 × 1.5 倍"},
+      {"name": "盐", "ratio_per_base": 1.5, "unit": "g", "spoon_hint": "约1/4茶匙"},
+      {"name": "生抽", "ratio_per_base": 8, "unit": "ml", "spoon_hint": "出锅后淋表面"},
+      {"name": "香油", "ratio_per_base": 3, "unit": "ml", "spoon_hint": "出锅后点几滴"}
+    ],
+    "usage_tips": "3颗中等去壳鸡蛋约150g。打匀后加1.5倍40℃温水搅匀、过筛撇去浮沫，盖保鲜膜扎小孔或扣盘子，水开后转中小火蒸10~12分钟焖3分钟，口感如镜面布丁。",
+    "review_status": "approved"
+  },
+  {
+    "formula_code": "steamed_egg_classic",
+    "title": "家常紧实厚实蒸蛋比例",
+    "category": "steamed_egg",
+    "base_weight_g": 150,
+    "items_json": [
+      {"name": "温水(40℃)", "ratio_per_base": 180, "unit": "ml", "spoon_hint": "蛋液重量 × 1.2 倍"},
+      {"name": "盐", "ratio_per_base": 1.5, "unit": "g", "spoon_hint": "约1/4茶匙"},
+      {"name": "生抽", "ratio_per_base": 8, "unit": "ml", "spoon_hint": "出锅后淋表面"},
+      {"name": "猪油或香油", "ratio_per_base": 4, "unit": "ml", "spoon_hint": "出锅后点香"}
+    ],
+    "usage_tips": "蛋液与温水按 1:1.2 调配，适合表面铺肉末、蛤蜊或虾仁（铺料不易沉底），中小火加盖蒸10分钟即成。",
+    "review_status": "approved"
+  }
+]

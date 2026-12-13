@@ -1,0 +1,94 @@
+# ==========================================
+# 1. Python & Virtual Environments
+# ==========================================
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# 2. Node / WeChat MiniProgram / Frontend
+# ==========================================
+node_modules/
+miniprogram_npm/
+dist/
+build/
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# 3. Secrets & Local Environment Configs
+# ==========================================
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+*.p12
+# Keep example templates tracked
+!.env.example
+
+# ==========================================
+# 4. IDE / Editor / OS / Temp Caches
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.log
+_tmp_userprofile/
+tmp/
+temp/
+
+# ==========================================
+# 5. Databases & Infra Persistent Volumes
+# ==========================================
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+infra/data/
+infra/postgres/data/
+infra/redis/data/
+
+# ==========================================
+# 6. Large Files, Raw Books & Copyrighted Excerpts
+# ==========================================
+*.pdf
+*.epub
+*.mobi
+*.npy
+*.npz
+*.parquet
+*.bin
+*.pt
+*.onnx
+
+# Knowledge Base raw/large/copyrighted intermediates
+knowledge-base/01_raw/
+knowledge-base/02_cleaned/
+knowledge-base/03_chunks/
+knowledge-base/04_structured/
+knowledge-base/05_database/*.db
+knowledge-base/05_database/*.db-*
+knowledge-base/06_vector/
+knowledge-base/07_review/*.xlsx
+knowledge-base/07_review/*.png
+knowledge-base/07_review/sample_scans/
+knowledge-base/08_exports/
+knowledge-base/checkpoint*.json
+
+# Processed book chunks, embeddings & raw excerpts
+knowledge_processed/knowledge_chunks_clean.jsonl
+knowledge_processed/knowledge_embeddings_clean.npy
+knowledge_processed/sample_ingredient_evidence.json
+knowledge_processed/dify_export/

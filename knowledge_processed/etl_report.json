@@ -1,0 +1,248 @@
+{
+  "input_dir": "E:\\teachers\\home-food-science\\docs\\knowledge_base_epub_v2",
+  "output_dir": "f:\\aifood\\knowledge_processed",
+  "total_raw_chunks": 1448,
+  "total_kept_chunks": 1300,
+  "embedding_matrix_shape": [
+    1300,
+    1024
+  ],
+  "dropped_total": 148,
+  "dropped_breakdown": {
+    "front_matter_or_isbn": 9,
+    "cultural_history": 29,
+    "too_short_cjk": 110
+  },
+  "dropped_samples": [
+    {
+      "id": "dough_sauces_desserts_drinks-ch001-s0001",
+      "reason": "front_matter_or_isbn",
+      "preview": "食物與廚藝園食•醬料•甜點•飮料]\n\n食物的起源、構成，以及各類食材變身為誘人美食的科學\n\n詳述食物的起源、收成、儲藏、烹調、氣味、口感，乃至消化吸收。\n\n催生"
+    },
+    {
+      "id": "dough_sauces_desserts_drinks-ch001-s0003",
+      "reason": "front_matter_or_isbn",
+      "preview": "I § ： On Food and Cooking： The Sience and Lore of the Kitchen ISBN 978-986-85979"
+    },
+    {
+      "id": "dough_sauces_desserts_drinks-ch002-s0084",
+      "reason": "front_matter_or_isbn",
+      "preview": "麵粉篩個兩回，白粉彷若飛雪，摻水或加高湯，麵團來回捏揉，黏稠柔韌帶光澤。……備水 生火沸煮，待得水氣蒸騰，紮好下襬，挽起衣袖，開始揉、搓、撫、拉。最後，從掌中拋"
+    },
+    {
+      "id": "dough_sauces_desserts_drinks-ch003-s0035",
+      "reason": "front_matter_or_isbn",
+      "preview": "儘管我們認為蜂蜜的精髓在於甜味，然而它的英文honey卻得自蜂蜜的顏色，這個字源自印 歐語，本意是「黃」。印歐人當然也享用蜂蜜，還給它起了名字。它的字根md/t"
+    },
+    {
+      "id": "dough_sauces_desserts_drinks-ch004-s0003",
+      "reason": "front_matter_or_isbn",
+      "preview": "——英文版譯者：米格•西維（Migud Civil)\n\n葡萄酒、啤酒和蒸餾酒| chapter 4\n\n酒精的特性\n\n酒精分子是生物細胞分解糖分子、產生化學能量之"
+    },
+    {
+      "id": "dough_sauces_desserts_drinks-ch004-s0096",
+      "reason": "front_matter_or_isbn",
+      "preview": "這本書的中文版是由不同譯者翻譯而成，經編輯潤飾後，再由我按照原 文來校訂中文。本書處理的範圍很廣、文字多而龐雜，翻譯起來的確工程 浩大，查證功夫更是繁瑣；而現在"
+    },
+    {
+      "id": "dough_sauces_desserts_drinks-ch004-s0097",
+      "reason": "too_short_cjk",
+      "preview": "Davidson, A. The Oxford Companion to Food. Oxford： Oxford Univ. Press, 1999.\n\nKa"
+    },
+    {
+      "id": "dough_sauces_desserts_drinks-ch004-s0098",
+      "reason": "too_short_cjk",
+      "preview": "Battaglia, S.; ed. Grande dizionario della lingua italiana. 21 vols. Turin： Unio"
+    },
+    {
+      "id": "dough_sauces_desserts_drinks-ch004-s0099",
+      "reason": "too_short_cjk",
+      "preview": "This, H. Les Secrets de la casserole. Paris： Belin, 1993.\n\n地方风味烹调\n\nAchaya, KT. A"
+    },
+    {
+      "id": "dough_sauces_desserts_drinks-ch004-s0100",
+      "reason": "too_short_cjk",
+      "preview": "Escoffier, A. Guide Culinaire, 1903 and later editions. Translated by H.L. Crack"
+    },
+    {
+      "id": "dough_sauces_desserts_drinks-ch004-s0101",
+      "reason": "too_short_cjk",
+      "preview": "Simoons, FJ. Food in China. Boca Raton： CRQ1991.\n\nToomreJ.； trans. and ed. Class"
+    },
+    {
+      "id": "dough_sauces_desserts_drinks-ch004-s0102",
+      "reason": "too_short_cjk",
+      "preview": "Huang, H.T., and J. Needham. Science and Civilisation in China. Vol. 6, part V： "
+    },
+    {
+      "id": "dough_sauces_desserts_drinks-ch004-s0104",
+      "reason": "too_short_cjk",
+      "preview": "J. Andre, ed. Paris： C. Klincksieck, 1965. Edited and translated by B. Flower an"
+    },
+    {
+      "id": "dough_sauces_desserts_drinks-ch004-s0105",
+      "reason": "too_short_cjk",
+      "preview": "Platina. De honesta voluptate et valetudine. Ed. and trans. by M.E. Milham as On"
+    },
+    {
+      "id": "dough_sauces_desserts_drinks-ch004-s0106",
+      "reason": "too_short_cjk",
+      "preview": "Caballero, B. et al., eds. Encyclopedia of Food Sciences and Nutrition. 10 vols."
+    }
+  ],
+  "kept_by_book": {
+    "dough_sauces_desserts_drinks": 412,
+    "milk_eggs_meat_fish": 434,
+    "vegetables_fruits_spices_grains": 454
+  },
+  "kept_by_content_type": {
+    "practical_technique": 352,
+    "scientific_principle": 915,
+    "chemical_data": 20,
+    "pairing_logic": 13
+  },
+  "kept_by_source_type": {
+    "science_article": 1204,
+    "food_safety": 83,
+    "pairing": 13
+  },
+  "approved_chunks": 1217,
+  "food_safety_draft_chunks": 83,
+  "top_30_ingredient_coverage": [
+    [
+      "鸡蛋",
+      562
+    ],
+    [
+      "淀粉",
+      280
+    ],
+    [
+      "黄油",
+      273
+    ],
+    [
+      "面粉",
+      218
+    ],
+    [
+      "牛奶",
+      200
+    ],
+    [
+      "食用油",
+      169
+    ],
+    [
+      "玉米",
+      133
+    ],
+    [
+      "料酒",
+      131
+    ],
+    [
+      "柠檬",
+      130
+    ],
+    [
+      "白萝卜",
+      119
+    ],
+    [
+      "鲈鱼",
+      116
+    ],
+    [
+      "胡萝卜",
+      104
+    ],
+    [
+      "牛肉",
+      81
+    ],
+    [
+      "苹果",
+      80
+    ],
+    [
+      "黑胡椒",
+      75
+    ],
+    [
+      "白糖",
+      71
+    ],
+    [
+      "土豆",
+      69
+    ],
+    [
+      "大米",
+      67
+    ],
+    [
+      "盐",
+      67
+    ],
+    [
+      "西红柿",
+      61
+    ],
+    [
+      "青椒",
+      61
+    ],
+    [
+      "包菜",
+      59
+    ],
+    [
+      "洋葱",
+      53
+    ],
+    [
+      "黄瓜",
+      44
+    ],
+    [
+      "猪里脊",
+      43
+    ],
+    [
+      "生菜",
+      41
+    ],
+    [
+      "香菇",
+      39
+    ],
+    [
+      "香蕉",
+      36
+    ],
+    [
+      "鸡胸肉",
+      35
+    ],
+    [
+      "陈醋",
+      29
+    ]
+  ],
+  "dify_export_files": [
+    {
+      "file": "f:\\aifood\\knowledge_processed\\dify_export\\dough_sauces_desserts_drinks_dify_clean.md",
+      "approved_chunks": 403
+    },
+    {
+      "file": "f:\\aifood\\knowledge_processed\\dify_export\\milk_eggs_meat_fish_dify_clean.md",
+      "approved_chunks": 388
+    },
+    {
+      "file": "f:\\aifood\\knowledge_processed\\dify_export\\vegetables_fruits_spices_grains_dify_clean.md",
+      "approved_chunks": 426
+    }
+  ],
+  "food_safety_review_file": "f:\\aifood\\knowledge_processed\\dify_export\\food_safety_pending_review.md"
+}

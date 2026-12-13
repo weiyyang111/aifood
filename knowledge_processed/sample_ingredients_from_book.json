@@ -1,0 +1,154 @@
+[
+  {
+    "name": "土豆",
+    "aliases": ["马铃薯", "洋芋"],
+    "pinyin_abbr": "td",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": true,
+    "allergen_tag": null,
+    "avg_price_per_500g": 2.50,
+    "characteristics": "地下块茎类蔬菜，干物质中淀粉占比高。按淀粉与水分比例可分为粉质型（干松蓬松，适合炖煮、烤制、做土豆泥）与蜡质型（含水量较高、煮后不易散，适合切丝清炒或凉拌）。煮熟的土豆比生土豆更香，部分源于挥发性香气物质以及维生素C带来的轻微抗氧化保护。",
+    "selection_tips": "挑选表皮光滑、芽眼浅、拿在手里硬实无发软皱缩的土豆；避开表皮发绿、已经出芽或带有明显黑斑伤痕的块茎。",
+    "storage_guide": {
+      "room_days": 14,
+      "fridge_days": 0,
+      "freezer_days": 0,
+      "tips": "应放在7~10°C的阴凉避光通风处保存。切忌直接放入普通冰箱冷藏室（低温会导致部分淀粉转化为还原糖，下锅煎炒或炸制时更容易提前焦黑并带出异味）；同时避免光照以免变绿产毒。"
+    },
+    "prep_guide": "切丝或切薄片后用冷水浸泡冲洗掉表面破损细胞释放出的游离淀粉，清炒时爽脆不粘锅；做土豆泥时宜轻柔压捣而非高速搅拌机猛打，以免打碎过多细胞壁释放黏稠糊化淀粉，最后拌入温牛奶与油脂更顺滑。",
+    "cooking_science": "加热过程中细胞内的淀粉粒吸水膨大并发生糊化，使粉质品种的细胞彼此分离呈绵密口感；干煎或烘烤时表层发生美拉德褐变反应，产生麦芽香和烘烤香气。另注意土豆熟食冷藏超过2天或长时间保温，维生素C耗尽后胞膜脂质氧化，容易产生类似硬纸板的陈旧味，建议现做现吃。",
+    "common_pitfalls": "1. 表皮泛绿或发芽的土豆含有较高浓度的苦味有毒生物碱（茄碱/龙葵素与卡茄碱），光照与储存不当会使其成倍升高，即使普通烹煮也无法完全破坏，不可勉强食用；2. 生土豆放进冰箱冷藏后炒菜容易发甜变黑。",
+    "recommended_methods": ["炒", "炖", "蒸", "烤", "捣泥"],
+    "review_status": "approved",
+    "safety_notes": "【食安提示】土豆发芽或表皮大面积变绿说明茄碱等有毒糖苷生物碱显著升高；若发苦或绿变严重应整颗丢弃，切勿仅挖掉芽眼凑合吃。",
+    "evidence_sources": [
+      {"external_id": "vegetables_fruits_spices_grains-ch002-s0002", "book": "食物与厨艺·蔬果香料谷物", "chapter": "chapter 2"},
+      {"external_id": "vegetables_fruits_spices_grains-ch002-s0003", "book": "食物与厨艺·蔬果香料谷物", "chapter": "chapter 2"},
+      {"external_id": "vegetables_fruits_spices_grains-ch002-s0004", "book": "食物与厨艺·蔬果香料谷物", "chapter": "chapter 2"},
+      {"external_id": "vegetables_fruits_spices_grains-ch002-s0005", "book": "食物与厨艺·蔬果香料谷物", "chapter": "chapter 2"},
+      {"external_id": "dough_sauces_desserts_drinks-ch002-s0148", "book": "食物与厨艺·面食酱料甜点饮料", "chapter": "chapter 1"}
+    ]
+  },
+  {
+    "name": "西红柿",
+    "aliases": ["番茄", "洋柿子"],
+    "pinyin_abbr": "xhs",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": true,
+    "allergen_tag": null,
+    "avg_price_per_500g": 4.00,
+    "characteristics": "风味分布高度分层：外果壁集中了大部分糖分、谷氨酸等鲜味氨基酸和芳香物质；包裹籽粒的半液态果胶与浆汁中有机酸（柠檬酸、苹果酸）含量约为外果壁的两倍；表皮也富含香气分子。天然富含谷氨酸与脂溶性番茄红素。",
+    "selection_tips": "选择果蒂青翠完整、果身饱满微软且有沉甸感、带自然清香的沙瓤或粉果品种；避免硬如青石且颜色发白发青的未熟果。",
+    "storage_guide": {
+      "room_days": 5,
+      "fridge_days": 0,
+      "freezer_days": 30,
+      "tips": "完全成熟前的西红柿低于13°C极易受冻伤，果肉会变得粉烂无味；已熟透的西红柿冷藏也会让产香酵素失活、风味变淡。建议常温阴凉存放；若已冷藏过，食用前可提前在室温回温1~2天以部分恢复香气。"
+    },
+    "prep_guide": "做炒菜或浓汤时无需盲目丢弃含籽的果胶浆汁（否则酸味与鲜度会失衡）；若嫌带皮口感粗糙，可用沸水烫15秒去皮后保留全部果胶浆汁下锅。",
+    "cooking_science": "西红柿中的柠檬酸与苹果酸不易挥发，炖煮浓缩时酸味会留在锅中；切碎或压泥后若想熬出浓稠番茄汁，建议直接中大火快速煮沸使果胶酶失活，从而保留完整长链果胶来增稠（若长时间温热浸泡反而会让酵素把果胶切碎变稀）。番茄红素为脂溶性，与油脂同炒更利于风味融合与吸收。",
+    "common_pitfalls": "1. 把未完全熟透的西红柿长期放进冰箱冷藏，导致失去番茄香气且果肉发粉；2. 炒番茄时把中间带籽浆汁全部挖掉，导致成菜只有甜味缺乏酸香层次；3. 购买含钙质加固的罐头番茄丁来熬细腻浓酱，会因钙离子加固细胞壁而久煮不化。",
+    "recommended_methods": ["炒", "炖", "煮汤", "凉拌", "熬酱"],
+    "review_status": "approved",
+    "safety_notes": "表皮破损渗水或出现霉斑的西红柿易滋生霉菌，建议整颗丢弃。",
+    "evidence_sources": [
+      {"external_id": "vegetables_fruits_spices_grains-ch002-s0047", "book": "食物与厨艺·蔬果香料谷物", "chapter": "chapter 2"},
+      {"external_id": "vegetables_fruits_spices_grains-ch002-s0049", "book": "食物与厨艺·蔬果香料谷物", "chapter": "chapter 2"},
+      {"external_id": "dough_sauces_desserts_drinks-ch002-s0159", "book": "食物与厨艺·面食酱料甜点饮料", "chapter": "chapter 1"},
+      {"external_id": "dough_sauces_desserts_drinks-ch002-s0160", "book": "食物与厨艺·面食酱料甜点饮料", "chapter": "chapter 1"}
+    ]
+  },
+  {
+    "name": "洋葱",
+    "aliases": ["圆葱", "葱头"],
+    "pinyin_abbr": "yc",
+    "category": "vegetable",
+    "is_common_pantry": false,
+    "is_quick_pill": true,
+    "allergen_tag": null,
+    "avg_price_per_500g": 3.00,
+    "characteristics": "由膨大叶基组成的地下鳞茎，含水量约90%，不像土豆储存淀粉，而是将能量以果糖链形式储存。生切时释放刺鼻含硫化合物防御物质，但经过充分加热后会转化成类似肉香与果甜的醇厚底味。",
+    "selection_tips": "挑选干燥外皮紧实完整、没有发芽或底部渗水变软、整体饱满沉手的洋葱；红皮洋葱辛辣爽脆适合生拌或快炒，黄皮/白皮洋葱偏甜适合慢炒焦糖化与炖煮。",
+    "storage_guide": {
+      "room_days": 21,
+      "fridge_days": 5,
+      "freezer_days": 0,
+      "tips": "完整带皮的干洋葱宜放在干燥通风阴凉处保存，无需冷藏以免吸潮发霉或萌芽；切开后的半颗洋葱需用保鲜膜严密包裹后放入冰箱冷藏，并尽早用完。"
+    },
+    "prep_guide": "切洋葱前放入冰水或冰箱预冷30分钟，可显著减缓细胞破损后的酵素反应速度，大幅减少挥发性催泪硫化物喷发；若切丝用于凉拌生食，切好后用冷水冲洗表面可带走多余刺鼻硫化物。",
+    "cooking_science": "洋葱原本辛辣的含硫分子仅在细胞破损、酵素与前体物质混合时才会瞬间生成，受热后酵素失活、辣味迅速减弱；同时鳞茎内丰富的果糖链在中低温慢炒下分解出显著甜味并参与美拉德褐变反应，成为家常炖肉与炒菜的天然提鲜甜基。",
+    "common_pitfalls": "1. 生切时直接把室温洋葱切碎再久放暴露空气，刺鼻辣味会越来越冲；2. 用极高火猛爆未沥水的洋葱容易外焦里苦，不如中小火耐心煸炒出甜香。",
+    "recommended_methods": ["炒", "煎", "烤", "炖", "凉拌"],
+    "review_status": "approved",
+    "safety_notes": "出现霉斑或腐烂渗液的洋葱应弃用，切忌仅剥掉表层霉斑食用。",
+    "evidence_sources": [
+      {"external_id": "vegetables_fruits_spices_grains-ch002-s0018", "book": "食物与厨艺·蔬果香料谷物", "chapter": "chapter 2"},
+      {"external_id": "vegetables_fruits_spices_grains-ch002-s0019", "book": "食物与厨艺·蔬果香料谷物", "chapter": "chapter 2"},
+      {"external_id": "vegetables_fruits_spices_grains-ch002-s0020", "book": "食物与厨艺·蔬果香料谷物", "chapter": "chapter 2"},
+      {"external_id": "vegetables_fruits_spices_grains-ch001-s0052", "book": "食物与厨艺·蔬果香料谷物", "chapter": "食物与厨艺[蔬•果•香料•谷物]"}
+    ]
+  },
+  {
+    "name": "鸡蛋",
+    "aliases": ["鸡子", "笨鸡蛋", "草鸡蛋"],
+    "pinyin_abbr": "jd",
+    "category": "egg_dairy",
+    "is_common_pantry": false,
+    "is_quick_pill": true,
+    "allergen_tag": "egg",
+    "avg_price_per_500g": 6.50,
+    "characteristics": "由浓稠/稀薄蛋白与卵磷脂含量丰富的蛋黄组成。随存放时间延长，蛋白逐渐偏碱性并变稀，气室因水分蒸发扩大；水煮、煎、炒、蒸全凭蛋白质热变性凝固，而蛋黄卵磷脂则是极佳的天然乳化剂。",
+    "selection_tips": "观察生产日期，挑选壳面完整、表面微带粉质感而非光亮打蜡、拿在手里坠手、摇晃无明显晃动水声的新鲜鸡蛋；若需做水煮剥壳蛋，反而适合选用冷藏存放数天的鸡蛋（更好剥壳）。",
+    "storage_guide": {
+      "room_days": 7,
+      "fridge_days": 30,
+      "freezer_days": 60,
+      "tips": "买回家后放在冰箱冷藏室深处稳固隔层（避免放在频繁震动开关门的门架上加速蛋白变稀），钝端朝上或平放均可；切勿水洗蛋壳后再冷藏以免破坏天然保护膜。敲开打散后的蛋液须密封冷藏并在1~2天内用完。"
+    },
+    "prep_guide": "蒸蛋羹前顺同一方向充分搅打后用细滤网过筛一次，并加1.2~1.5倍温水搅匀静置消泡；煎蛋、水波蛋优选新鲜浓蛋白多的高鲜度鸡蛋，避免摊成扁平散边。",
+    "cooking_science": "蛋白约62°C起开始凝固、蛋黄约68°C凝固；温度一旦逼近或超过沸点且加热过久，蛋白质网络会剧烈收缩挤出水分（蒸蛋出现蜂窝、炒蛋变柴），并产生更多硫化氢与铁离子反应使蛋黄表面发绿发灰。非常新鲜的鸡蛋蛋白偏酸、内壳膜粘附力强，水煮不易剥壳，稍放置几天蛋白碱性升高后反而极易剥壳。",
+    "common_pitfalls": "1. 带壳整颗放入冷冻室导致蛋液膨胀撑破蛋壳；2. 用100°C刚烧开的滚水冲蛋液直接大火猛蒸，导致表面起泡、内部布满蜂窝孔洞；3. 鸡蛋在冰箱存放前先用水冲洗干净，洗掉了阻挡细菌的壳表保护膜。",
+    "recommended_methods": ["炒", "蒸", "煮", "煎", "炖汤"],
+    "review_status": "approved",
+    "safety_notes": "【过敏与食安提示】蛋白中的卵白蛋白是常见高发过敏原（尤其低龄儿童需留意）；生蛋液易携带微生物，家庭烹饪建议彻底加热凝固，打完生蛋液的碗筷与双手应及时清洗。",
+    "evidence_sources": [
+      {"external_id": "milk_eggs_meat_fish-ch004-s0113", "book": "食物与厨艺·奶蛋肉鱼", "chapter": "乳与乳制品"},
+      {"external_id": "milk_eggs_meat_fish-ch004-s0114", "book": "食物与厨艺·奶蛋肉鱼", "chapter": "乳与乳制品"},
+      {"external_id": "milk_eggs_meat_fish-ch004-s0115", "book": "食物与厨艺·奶蛋肉鱼", "chapter": "乳与乳制品"},
+      {"external_id": "milk_eggs_meat_fish-ch004-s0117", "book": "食物与厨艺·奶蛋肉鱼", "chapter": "乳与乳制品"},
+      {"external_id": "milk_eggs_meat_fish-ch004-s0125", "book": "食物与厨艺·奶蛋肉鱼", "chapter": "乳与乳制品"}
+    ]
+  },
+  {
+    "name": "牛肉",
+    "aliases": ["黄牛肉", "鲜牛肉", "肥牛"],
+    "pinyin_abbr": "nr",
+    "category": "meat",
+    "is_common_pantry": false,
+    "is_quick_pill": true,
+    "allergen_tag": null,
+    "avg_price_per_500g": 42.00,
+    "characteristics": "肌红蛋白含量高故呈深红褐泽，不同部位肌肉运动量差异极大：背部少活动的里脊、西冷细嫩适快炒煎烤；经常承重活动的颈、肩、牛腩及腱子部位结缔组织胶原蛋白丰富，必须靠湿热慢炖转化为明胶才能软烂多汁。",
+    "selection_tips": "按烹饪方式选部位：快炒选牛里脊/上脑（纹理细腻、脂肪适中），炖煮选牛腩/牛腱（筋膜与脂肪分布均匀）；新鲜牛肉色泽红润有光泽、按压有弹性、无刺鼻酸败味且不过度渗水。",
+    "storage_guide": {
+      "room_days": 0,
+      "fridge_days": 3,
+      "freezer_days": 90,
+      "tips": "生鲜牛肉买回后如2~3天内食用可置于0~4°C冷藏下层（避免血水滴落污染熟食）；长期保存须按单次用量分装抽空或紧裹保鲜膜放入-18°C冷冻，提前一夜转入冷藏室缓慢解冻以减少汁液流失。"
+    },
+    "prep_guide": "快炒牛肉必须逆着肌肉纤维纹理切片或切丝以缩短肌纤维长度；切好后可用少量盐、生抽、清水分次抓打上浆，再用淀粉和少许食用油封住水分。",
+    "cooking_science": "肌肉细胞内蛋白质加热至约70°C时已大量收缩并挤出占肉重约35%~40%的汁液，若继续大火猛炒会让里脊迅速变柴咬不动；相反，牛腩与牛腱中绳索状交叉链接的胶原蛋白只有在湿热环境中持续加热，才会解旋溶化成滑润粘稠的明胶，既软化肉质又让汤汁浓郁。",
+    "common_pitfalls": "1. 把适合炖煮的牛腱、牛腩拿去大火爆炒，咬起来硬如橡皮；2. 把牛里脊长期炖煮，导致肌纤维彻底干柴缩水；3. 顺着肉丝纹理直切，炒完塞牙嚼不断。",
+    "recommended_methods": ["炒", "炖", "煎", "烤", "涮"],
+    "review_status": "approved",
+    "safety_notes": "【食安提示】生牛肉处理砧板与刀具须与熟食、凉拌菜严格分开；绞碎牛肉馅表面积大更易混入细菌，家庭烹饪牛肉馅饼或肉末务必完全熟透。",
+    "evidence_sources": [
+      {"external_id": "milk_eggs_meat_fish-ch004-s0189", "book": "食物与厨艺·奶蛋肉鱼", "chapter": "乳与乳制品"},
+      {"external_id": "milk_eggs_meat_fish-ch004-s0195", "book": "食物与厨艺·奶蛋肉鱼", "chapter": "乳与乳制品"},
+      {"external_id": "milk_eggs_meat_fish-ch004-s0201", "book": "食物与厨艺·奶蛋肉鱼", "chapter": "乳与乳制品"},
+      {"external_id": "dough_sauces_desserts_drinks-ch002-s0123", "book": "食物与厨艺·面食酱料甜点饮料", "chapter": "chapter 1"}
+    ]
+  }
+]

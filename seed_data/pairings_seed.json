@@ -1,0 +1,3771 @@
+[
+  {
+    "ingredient_a": "菠菜",
+    "ingredient_b": "嫩豆腐",
+    "pairing_score": 68,
+    "synergy_type": "caution",
+    "reason_summary": "【烹饪注意】菠菜含较多水溶性草酸，直接与富含钙的豆腐同煮会发涩且生成不溶草酸钙沉淀",
+    "science_basis": "沸水单独焯烫菠菜20~30秒即可溶除绝大部分草酸后再安心煮汤",
+    "suitable_methods": [
+      "先焯再煮汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "土豆",
+    "ingredient_b": "食用油",
+    "pairing_score": 72,
+    "synergy_type": "caution",
+    "reason_summary": "【烹饪注意】切丝后不洗去表面淀粉直接热油炒易粘锅糊底；冰箱低温冷藏过的生土豆煎炸也极易提前发黑发甜",
+    "science_basis": "游离淀粉快速糊化粘锅，低温储存促使部分淀粉转化还原糖加速美拉德焦黑",
+    "suitable_methods": [
+      "泡洗擦干后炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "黄油",
+    "ingredient_b": "干辣椒",
+    "pairing_score": 60,
+    "synergy_type": "caution",
+    "reason_summary": "【烹饪注意】黄油烟点极低（约150°C），不宜与干辣椒直接进高热炒锅猛爆呛锅，否则双双迅速焦黑冒黑烟",
+    "science_basis": "黄油含15%水分及乳蛋白极易高温碳化；若需用黄油，宜以高烟点植物油打底或关小火再放",
+    "suitable_methods": [
+      "植物油打底低温用"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "香油",
+    "ingredient_b": "蒜",
+    "pairing_score": 65,
+    "synergy_type": "caution",
+    "reason_summary": "【烹饪注意】纯香油配蒜末只宜凉拌或出锅后淋香，切忌当炒菜底油高温爆蒜，香气挥发殆尽还会发苦",
+    "science_basis": "焙炒芝麻吡嗪芳香分子不耐反复高温热解，蒜含糖高也易在油锅焦苦",
+    "suitable_methods": [
+      "凉拌",
+      "出锅点香"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "柠檬",
+    "ingredient_b": "三黄鸡",
+    "pairing_score": 70,
+    "synergy_type": "caution",
+    "reason_summary": "【烹饪注意】用柠檬做凉拌手撕鸡或柠檬鸡时，带厚白瓤整片久煮或浸泡过夜会释出严重苦味",
+    "science_basis": "柠檬白色海绵层与籽富含柠檬苦素类糖苷，久泡加热会严重变苦，建议只取黄皮屑或果汁",
+    "suitable_methods": [
+      "凉拌短泡",
+      "出锅挤汁"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "牛奶",
+    "ingredient_b": "柠檬",
+    "pairing_score": 55,
+    "synergy_type": "caution",
+    "reason_summary": "【烹饪注意】高温直接把大量柠檬汁等强酸倒进热牛奶里会立即起絮结块变成豆花状",
+    "science_basis": "牛奶酪蛋白在pH降至4.6左右时失去负电荷发生酸凝结（做奶酪的原理），做汤酱忌强酸高温直冲",
+    "suitable_methods": [
+      "低温分开用"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "莲藕",
+    "ingredient_b": "老抽",
+    "pairing_score": 62,
+    "synergy_type": "caution",
+    "reason_summary": "【烹饪注意】清脆凉拌或清炒藕片避用老抽和铁锅，极易整盘变暗黑发紫影响卖相",
+    "science_basis": "莲藕多酚单宁遇深色酱油或铁离子生成深色络合物，改用米醋护色最雪白",
+    "suitable_methods": [
+      "改用白米醋"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "八角",
+    "ingredient_b": "羊肉",
+    "pairing_score": 58,
+    "synergy_type": "caution",
+    "reason_summary": "【烹饪注意】民间经验「猪不椒、羊不料」，清炖羊肉汤切忌放八角大料，易把汤炖黑并产生违和中药苦味",
+    "science_basis": "八角浓烈茴香脑会压制并扭曲羊肉本身的鲜味与奶香脂感，改用花椒葱姜白胡椒更地道",
+    "suitable_methods": [
+      "改用花椒葱姜"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "蒜",
+    "ingredient_b": "食用油",
+    "pairing_score": 76,
+    "synergy_type": "caution",
+    "reason_summary": "【烹饪注意】大蒜水分低糖分高，油温冒烟后下蒜末3秒即焦黑发苦，宜温油慢煸或分两次下",
+    "science_basis": "低于60%含水量且高果糖浓度导致热锅中极快焦化发苦",
+    "suitable_methods": [
+      "温油慢煸"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "生抽",
+    "ingredient_b": "食用油",
+    "pairing_score": 75,
+    "synergy_type": "caution",
+    "reason_summary": "【烹饪注意】生抽绝不可代替底油在热锅里干煎久熬，宜沿高温锅边一圈迅速淋入激出酱香即翻菜",
+    "science_basis": "生抽高糖分和氨基酸久煎炭化变苦且破坏鲜味肽",
+    "suitable_methods": [
+      "锅边炝香"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "茄子",
+    "ingredient_b": "食用油",
+    "pairing_score": 70,
+    "synergy_type": "caution",
+    "reason_summary": "【烹饪注意】生茄子内部满是充气海绵隙，冷油或直接下锅会吸走整锅油；先蒸软、盐杀水或扑淀粉可省油70%",
+    "science_basis": "排出海绵组织中的空气即可阻断毛细虹吸吸油效应",
+    "suitable_methods": [
+      "盐杀水/蒸/扑粉"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "豆角",
+    "ingredient_b": "食用油",
+    "pairing_score": 66,
+    "synergy_type": "caution",
+    "reason_summary": "【食安注意】豆角切忌高油猛火仅炒1~2分钟就出锅，外糊内生易残留皂苷毒素引起中毒",
+    "science_basis": "皂苷与凝集素需100°C湿热持续加热3~5分钟以上方能彻底失活，建议先焯透或焖透",
+    "suitable_methods": [
+      "先焯煮或加盖焖熟"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "牛奶",
+    "ingredient_b": "草鱼",
+    "pairing_score": 82,
+    "synergy_type": "caution",
+    "reason_summary": "【烹饪提示】熬奶白鱼汤靠煎鱼+滚开水乳化，不必靠倒纯牛奶造假奶白，否则影响原汁鱼鲜",
+    "science_basis": "鱼胶原蛋白与滚沸鱼脂自身即可完美乳化呈奶白色",
+    "suitable_methods": [
+      "鱼脂自行乳化"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "苹果",
+    "ingredient_b": "黄瓜",
+    "pairing_score": 60,
+    "synergy_type": "caution",
+    "reason_summary": "【储藏注意】苹果是高释放乙烯激素的水果，切忌和黄瓜、生菜、油麦菜敞口堆在一起冷藏，两天就会催黄腐烂",
+    "science_basis": "植物激素乙烯加速绿叶菜叶绿素降解与黄瓜发黄衰老",
+    "suitable_methods": [
+      "分袋隔离冷藏"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "香蕉",
+    "ingredient_b": "苹果",
+    "pairing_score": 70,
+    "synergy_type": "caution",
+    "reason_summary": "【储藏技巧】生青硬香蕉想要快点变甜，可与熟苹果同放纸袋室温放1天；已熟透则须立即隔离",
+    "science_basis": "苹果乙烯可加速香蕉淀粉向蔗糖葡萄糖转化，熟透后继续同放则迅速过熟发黑",
+    "suitable_methods": [
+      "按需催熟或隔离"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "西红柿",
+    "ingredient_b": "鸡蛋",
+    "pairing_score": 98,
+    "synergy_type": "flavor",
+    "reason_summary": "酸甜番茄汁与蓬松蛋块鲜味互补，国民第一黄金搭档",
+    "science_basis": "番茄中丰富谷氨酸和有机酸与蛋黄脂肪结合，油脂同时促进番茄红素溶出吸收",
+    "suitable_methods": [
+      "炒",
+      "做汤",
+      "打卤面"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "土豆",
+    "ingredient_b": "牛腩",
+    "pairing_score": 98,
+    "synergy_type": "texture",
+    "reason_summary": "牛腩软烂胶糯遇上绵软土豆块，汤浓拌饭神仙组合",
+    "science_basis": "胶原明胶与部分糊化淀粉协同勾出丝绒浓汤",
+    "suitable_methods": [
+      "红烧",
+      "清炖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "白萝卜",
+    "ingredient_b": "羊肉",
+    "pairing_score": 98,
+    "synergy_type": "flavor",
+    "reason_summary": "「冬吃萝卜夏吃姜」千古绝配，去膻顺气汤鲜无比",
+    "science_basis": "萝卜芥子油与挥发水汽中和带走羊肉支链脂肪酸膻味",
+    "suitable_methods": [
+      "清炖",
+      "焖锅"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "葱",
+    "ingredient_b": "姜",
+    "pairing_score": 98,
+    "synergy_type": "flavor",
+    "reason_summary": "中式厨房去腥增香铁三角前两位，葱姜水腌肉万能",
+    "science_basis": "葱硫化物与姜辣素共同中和水产肉类碱性腥胺",
+    "suitable_methods": [
+      "腌制",
+      "焯水",
+      "爆香"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡腿肉",
+    "ingredient_b": "香菇",
+    "pairing_score": 98,
+    "synergy_type": "flavor",
+    "reason_summary": "香菇鸡肉炖焖鲜味倍增，远超单纯炖肉或炖菇",
+    "science_basis": "香菇鸟苷酸与鸡肉肌苷酸/谷氨酸发生呈味协同倍增效应",
+    "suitable_methods": [
+      "黄焖",
+      "滑鸡煲",
+      "炖汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "干辣椒",
+    "ingredient_b": "花椒",
+    "pairing_score": 98,
+    "synergy_type": "flavor",
+    "reason_summary": "川渝麻辣灵魂双煞，痛觉辣加震颤麻触发成瘾快感",
+    "science_basis": "辣椒素热痛感协同花椒素50Hz触觉震麻感",
+    "suitable_methods": [
+      "炝锅",
+      "水煮",
+      "辣子炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "西红柿",
+    "ingredient_b": "牛腩",
+    "pairing_score": 97,
+    "synergy_type": "flavor",
+    "reason_summary": "番茄酸香浓汤完美化解牛腩胶原油脂的腻感",
+    "science_basis": "弱酸性环境与慢炖溶出的明胶配合丰富氨基酸让肉汤丝滑浓醇",
+    "suitable_methods": [
+      "炖",
+      "焖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "土豆",
+    "ingredient_b": "牛肉",
+    "pairing_score": 97,
+    "synergy_type": "flavor",
+    "reason_summary": "粉糯土豆吸满牛肉浓汁，世界通用经典炖菜组合",
+    "science_basis": "土豆淀粉颗粒吸水糊化并吸收牛肉肌苷酸与明胶汁",
+    "suitable_methods": [
+      "炖",
+      "红烧"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "青椒",
+    "ingredient_b": "五花肉",
+    "pairing_score": 97,
+    "synergy_type": "flavor",
+    "reason_summary": "五花肉煸出猪油滋润虎皮青椒，香辣解腻锅气足",
+    "science_basis": "猪脂包裹辣椒果皮激发焦香油脂甜味",
+    "suitable_methods": [
+      "小炒",
+      "回锅"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "白萝卜",
+    "ingredient_b": "牛腩",
+    "pairing_score": 97,
+    "synergy_type": "flavor",
+    "reason_summary": "粤式清炖牛腩黄金拍档，萝卜吸透牛骨髓鲜甜",
+    "science_basis": "多孔疏松萝卜细胞在高汤里吸收胶原蛋白鲜味",
+    "suitable_methods": [
+      "清炖",
+      "红焖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "葱",
+    "ingredient_b": "羊肉",
+    "pairing_score": 97,
+    "synergy_type": "flavor",
+    "reason_summary": "葱爆羊肉千古搭档，大葱甜香压制并升华羊膻",
+    "science_basis": "大葱芳香油与果糖在爆炒中中和支链脂肪酸气味",
+    "suitable_methods": [
+      "爆炒",
+      "炖汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "姜",
+    "ingredient_b": "料酒",
+    "pairing_score": 97,
+    "synergy_type": "flavor",
+    "reason_summary": "去腥双雄：乙醇挥发带走腥味，姜辣素中和余腥",
+    "science_basis": "乙醇78°C共沸带走三甲胺，姜挥发油抑制腥臭感受",
+    "suitable_methods": [
+      "冷水焯肉",
+      "蒸鱼",
+      "腌制"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "三黄鸡",
+    "ingredient_b": "香菇",
+    "pairing_score": 97,
+    "synergy_type": "flavor",
+    "reason_summary": "小鸡炖蘑菇与香菇鸡汤经典本源，金汤鲜掉眉毛",
+    "science_basis": "核甘酸与氨基酸鲜味叠加使鲜度主观感受放大数倍",
+    "suitable_methods": [
+      "煲汤",
+      "焖炖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "牛肉",
+    "ingredient_b": "黑胡椒",
+    "pairing_score": 97,
+    "synergy_type": "flavor",
+    "reason_summary": "煎炒牛肉必配现磨黑胡椒，果木辛香大幅放大牛肉风味",
+    "science_basis": "黑胡椒单萜芳香与牛脂肪热裂解产生高级西式肉香",
+    "suitable_methods": [
+      "煎牛排",
+      "快炒粒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "雪梨",
+    "ingredient_b": "银耳",
+    "pairing_score": 97,
+    "synergy_type": "texture",
+    "reason_summary": "冰糖雪梨银耳羹，清甜果水溶入黏滑银耳植物胶质",
+    "science_basis": "银耳多糖出胶托起爽口梨块，秋冬季润燥首选",
+    "suitable_methods": [
+      "炖甜汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "腊肠",
+    "ingredient_b": "大米",
+    "pairing_score": 97,
+    "synergy_type": "flavor",
+    "reason_summary": "广式腊肠煲仔饭核心，米饭粒粒吸透腊油酒香",
+    "science_basis": "加热溶出腊肉香脂渗入淀粉饭粒间隙",
+    "suitable_methods": [
+      "煲仔饭",
+      "炒饭"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "陈醋",
+    "ingredient_b": "白糖",
+    "pairing_score": 97,
+    "synergy_type": "flavor",
+    "reason_summary": "中式糖醋味型基石，酸甜互补唤醒全部味蕾",
+    "science_basis": "经典糖醋比例调和出浓醇开胃复方酸甜酱",
+    "suitable_methods": [
+      "糖醋汁",
+      "鱼香汁",
+      "宫保汁"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "青椒",
+    "ingredient_b": "猪里脊",
+    "pairing_score": 96,
+    "synergy_type": "flavor",
+    "reason_summary": "滑嫩肉丝配脆爽青椒丝，国民下饭小炒标准答案",
+    "science_basis": "青椒挥发清香去肉腻且提供脆嫩质感对比",
+    "suitable_methods": [
+      "滑炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "洋葱",
+    "ingredient_b": "牛肉",
+    "pairing_score": 96,
+    "synergy_type": "flavor",
+    "reason_summary": "洋葱慢炒焦糖甜味与黑椒牛肉粒天作之合",
+    "science_basis": "果糖链热解产生的甜香与肉美拉德反应互补",
+    "suitable_methods": [
+      "快炒",
+      "煎烤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "茄子",
+    "ingredient_b": "蒜",
+    "pairing_score": 96,
+    "synergy_type": "flavor",
+    "reason_summary": "蒜蓉蒸茄子或手撕茄子核心搭配，蒜香浓烈唤醒淡茄味",
+    "science_basis": "大蒜硫化物弥补茄子本身极淡的芳香风味",
+    "suitable_methods": [
+      "蒸",
+      "凉拌",
+      "烧"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "生菜",
+    "ingredient_b": "蚝油",
+    "pairing_score": 96,
+    "synergy_type": "flavor",
+    "reason_summary": "茶楼级白灼蚝油生菜标配，脆绿爽口鲜香十足",
+    "science_basis": "牡蛎牛磺酸鲜汁包裹几乎无味的水灵脆生菜",
+    "suitable_methods": [
+      "白灼淋汁"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "莲藕",
+    "ingredient_b": "猪排骨",
+    "pairing_score": 96,
+    "synergy_type": "flavor",
+    "reason_summary": "粉藕炖排骨汤湖北经典，拉丝粉糯汤鲜清甜",
+    "science_basis": "七孔粉藕释放淀粉使排骨高汤更加醇厚温润",
+    "suitable_methods": [
+      "炖汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "韭菜",
+    "ingredient_b": "鸡蛋",
+    "pairing_score": 96,
+    "synergy_type": "flavor",
+    "reason_summary": "无论快炒还是包饺子，韭菜配鸡蛋都是无敌鲜美素馅",
+    "science_basis": "韭菜硫化合物激发蛋黄鲜香，蛋吸收微量韭汁",
+    "suitable_methods": [
+      "快炒",
+      "饺子馅",
+      "摊饼"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "南瓜",
+    "ingredient_b": "小米",
+    "pairing_score": 96,
+    "synergy_type": "nutrition",
+    "reason_summary": "金黄双配熬出浓郁米油甘甜养胃粥，无需放糖",
+    "science_basis": "β-淀粉酶酶解淀粉产麦芽糖与米油相融",
+    "suitable_methods": [
+      "熬粥"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "蒜",
+    "ingredient_b": "鲜虾",
+    "pairing_score": 96,
+    "synergy_type": "flavor",
+    "reason_summary": "金银蒜蓉蒸开背大虾，蒜油与虾膏甜汁绝妙合一",
+    "science_basis": "熟炸金蒜焦香配生银蒜蒜素冲击激出海鲜极限鲜度",
+    "suitable_methods": [
+      "蒸",
+      "烤",
+      "爆炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "五花肉",
+    "ingredient_b": "冰糖",
+    "pairing_score": 96,
+    "synergy_type": "color",
+    "reason_summary": "红烧肉炒糖色核心，冰糖焦糖化裹出琥珀红亮诱人光泽",
+    "science_basis": "蔗糖160°C+热裂解产生红棕焦糖色素与浓郁焦香",
+    "suitable_methods": [
+      "红烧"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鲜虾",
+    "ingredient_b": "粉丝",
+    "pairing_score": 96,
+    "synergy_type": "texture",
+    "reason_summary": "蒜蓉粉丝蒸大虾绝配，粉丝接住每滴虾汁瞬间鲜美无比",
+    "science_basis": "干粉丝复水后多孔淀粉骨架吸饱海虾蒸出汁水",
+    "suitable_methods": [
+      "蒜蓉蒸"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "猪肉末",
+    "ingredient_b": "饺子皮",
+    "pairing_score": 96,
+    "synergy_type": "flavor",
+    "reason_summary": "快速包水饺或脆底锅贴，搭配白菜或韭菜百搭",
+    "science_basis": "中筋面皮筋道包裹打水上劲肉馅锁汁",
+    "suitable_methods": [
+      "水煮",
+      "生煎锅贴"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "五花肉",
+    "ingredient_b": "郫县豆瓣酱",
+    "pairing_score": 96,
+    "synergy_type": "flavor",
+    "reason_summary": "回锅肉灵魂搭档，熟猪油炒出红亮蚕豆酱香",
+    "science_basis": "动物脂肪快速溶解豆瓣酱辣椒红素和发酵氨基酸",
+    "suitable_methods": [
+      "回锅肉",
+      "小炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "猪里脊",
+    "ingredient_b": "淀粉",
+    "pairing_score": 96,
+    "synergy_type": "texture",
+    "reason_summary": "纯瘦里脊滑炒不柴的生命线，锁水全靠水淀粉上浆",
+    "science_basis": "淀粉遇热油糊化结膜阻隔内部汁水外溢",
+    "suitable_methods": [
+      "滑炒",
+      "水煮"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "三黄鸡",
+    "ingredient_b": "葱",
+    "pairing_score": 96,
+    "synergy_type": "flavor",
+    "reason_summary": "广式白切鸡必备姜葱蓉蘸碟，鲜香直击味蕾",
+    "science_basis": "热油泼激葱芳香醚配原汁低温浸熟鸡肉",
+    "suitable_methods": [
+      "白切蘸料"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鲈鱼",
+    "ingredient_b": "葱",
+    "pairing_score": 96,
+    "synergy_type": "flavor",
+    "reason_summary": "清蒸鲈鱼出锅浇热油激出葱丝浓香，画龙点睛",
+    "science_basis": "热油溶出香葱挥发芳香醚瞬间掩盖微量鱼腥",
+    "suitable_methods": [
+      "清蒸"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "嫩豆腐",
+    "ingredient_b": "郫县豆瓣酱",
+    "pairing_score": 96,
+    "synergy_type": "flavor",
+    "reason_summary": "麻婆豆腐灵魂组合，麻辣红油亮芡裹满嫩滑豆花",
+    "science_basis": "豆瓣酱发酵氨基酸协同嫩豆腐清淡大豆蛋白",
+    "suitable_methods": [
+      "麻婆烧"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "面粉",
+    "ingredient_b": "葱",
+    "pairing_score": 96,
+    "synergy_type": "flavor",
+    "reason_summary": "葱油饼灵魂搭配，烫面裹油酥葱花千层酥脆",
+    "science_basis": "热油葱芳香脂渗入多层麦香小麦淀粉",
+    "suitable_methods": [
+      "烙饼"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "面条",
+    "ingredient_b": "芝麻酱",
+    "pairing_score": 96,
+    "synergy_type": "flavor",
+    "reason_summary": "老北京麻酱拌面核心，香浓酱汁包裹筋道小麦面",
+    "science_basis": "温水乳化麻酱附着面条表面并加蒜醋解腻",
+    "suitable_methods": [
+      "凉拌面"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "生抽",
+    "ingredient_b": "白糖",
+    "pairing_score": 96,
+    "synergy_type": "flavor",
+    "reason_summary": "万能鲜味搭档：鲜咸生抽加少许白糖立刻圆润提鲜如蒸鱼豉油",
+    "science_basis": "少量蔗糖柔化生抽尖锐盐感并激发氨基酸鲜味",
+    "suitable_methods": [
+      "调酱汁",
+      "清蒸",
+      "红烧"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "芝麻酱",
+    "ingredient_b": "香油",
+    "pairing_score": 96,
+    "synergy_type": "texture",
+    "reason_summary": "澥芝麻酱第一步加点香油润滑，再分次加温水绝不结疙瘩",
+    "science_basis": "同源油脂先润湿分散致密芝麻颗粒再建立水包油乳化",
+    "suitable_methods": [
+      "澥拌酱"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "银耳",
+    "ingredient_b": "冰糖",
+    "pairing_score": 96,
+    "synergy_type": "flavor",
+    "reason_summary": "冰糖银耳羹经典清甜底，汤水清亮挂稠不腻",
+    "science_basis": "高纯蔗糖与水溶性银耳多糖溶出温润顺喉",
+    "suitable_methods": [
+      "炖甜羹"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "西红柿",
+    "ingredient_b": "白糖",
+    "pairing_score": 95,
+    "synergy_type": "flavor",
+    "reason_summary": "少许白糖中和尖锐酸度，瞬间放大番茄果实天然甜鲜",
+    "science_basis": "糖酸平衡压低过度刺激酸感并凸显挥发芳香酯",
+    "suitable_methods": [
+      "炒",
+      "拌",
+      "炖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "土豆",
+    "ingredient_b": "鸡腿肉",
+    "pairing_score": 95,
+    "synergy_type": "flavor",
+    "reason_summary": "黄焖鸡灵魂配角，土豆吸满鸡油菇鲜绵软拌饭",
+    "science_basis": "粉质淀粉吸收鸡肉鲜味氨基酸收汁浓郁",
+    "suitable_methods": [
+      "黄焖",
+      "炖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "大白菜",
+    "ingredient_b": "五花肉",
+    "pairing_score": 95,
+    "synergy_type": "flavor",
+    "reason_summary": "白菜天然甜鲜吸收五花肉猪油香，炖炒皆极佳",
+    "science_basis": "白菜谷氨酸结合熔出猪脂肥瘦中和",
+    "suitable_methods": [
+      "炖粉条",
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "胡萝卜",
+    "ingredient_b": "食用油",
+    "pairing_score": 95,
+    "synergy_type": "nutrition",
+    "reason_summary": "胡萝卜素属脂溶性，与适度油脂同炒吸收率提升数倍",
+    "science_basis": "高温软化细胞壁使脂溶性类胡萝卜素溶入油脂",
+    "suitable_methods": [
+      "炒",
+      "焖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "冬瓜",
+    "ingredient_b": "蛤蜊",
+    "pairing_score": 95,
+    "synergy_type": "flavor",
+    "reason_summary": "10分钟消暑奶白鲜汤，贝肉甜嫩冬瓜透亮",
+    "science_basis": "蛤蜊琥珀酸高鲜注入清淡冬瓜几乎免放调料",
+    "suitable_methods": [
+      "煮汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "茄子",
+    "ingredient_b": "猪肉末",
+    "pairing_score": 95,
+    "synergy_type": "flavor",
+    "reason_summary": "肉末煸出猪油滋润软糯茄条，传统下饭名菜",
+    "science_basis": "塌陷茄细胞吸收猪肉脂肪与豆瓣酱鲜香",
+    "suitable_methods": [
+      "鱼香烧",
+      "红烧"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "包菜",
+    "ingredient_b": "五花肉",
+    "pairing_score": 95,
+    "synergy_type": "flavor",
+    "reason_summary": "手撕包菜用几片五花肉煸出猪油炒，香味翻倍",
+    "science_basis": "猪油焦香大幅放大甘蓝含糖叶片的锅气",
+    "suitable_methods": [
+      "爆炒",
+      "干锅"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "南瓜",
+    "ingredient_b": "咸鸭蛋",
+    "pairing_score": 95,
+    "synergy_type": "flavor",
+    "reason_summary": "金沙蛋黄焗南瓜，咸香起沙外壳撞粉糯甜芯",
+    "science_basis": "盐析蛋黄油脂泡沫呈现类蟹黄咸鲜平衡南瓜高甜",
+    "suitable_methods": [
+      "油焗"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "姜",
+    "ingredient_b": "鲈鱼",
+    "pairing_score": 95,
+    "synergy_type": "flavor",
+    "reason_summary": "清蒸鲈鱼必用姜片架底去腥、嫩姜丝爆油提香",
+    "science_basis": "姜辣素与鱼肉鲜味结合消除淡水或海鱼土腥",
+    "suitable_methods": [
+      "清蒸",
+      "煎炖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "蒜",
+    "ingredient_b": "黄瓜",
+    "pairing_score": 95,
+    "synergy_type": "flavor",
+    "reason_summary": "拍黄瓜灵魂配料，捣出蒜泥才能瞬时释放辣香蒜素",
+    "science_basis": "蒜瓣捣碎使蒜氨酸酶充分催化生成刺激爽口蒜素",
+    "suitable_methods": [
+      "凉拌"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "五花肉",
+    "ingredient_b": "八角",
+    "pairing_score": 95,
+    "synergy_type": "flavor",
+    "reason_summary": "红烧肉只需1~2颗八角，茴香脑甜香完美去腻提香",
+    "science_basis": "脂溶性茴香脑融进五花肥油增添复杂甘香",
+    "suitable_methods": [
+      "红烧",
+      "卤煮"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "蛤蜊",
+    "ingredient_b": "鸡蛋",
+    "pairing_score": 95,
+    "synergy_type": "flavor",
+    "reason_summary": "蛤蜊原鲜汤替代清水蒸蛋，海鲜布丁鲜震舌尖",
+    "science_basis": "贝类牛磺酸与琥珀酸溶入蛋液凝固凝胶网",
+    "suitable_methods": [
+      "蒸蛋羹"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "草鱼",
+    "ingredient_b": "老豆腐",
+    "pairing_score": 95,
+    "synergy_type": "flavor",
+    "reason_summary": "千滚豆腐万滚鱼，老豆腐吸足鱼汤与豆香绝佳下饭",
+    "science_basis": "鱼骨溶出明胶将鱼油乳化进卤水豆腐气孔",
+    "suitable_methods": [
+      "红烧",
+      "炖奶白汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡蛋",
+    "ingredient_b": "牛奶",
+    "pairing_score": 95,
+    "synergy_type": "texture",
+    "reason_summary": "港式牛奶滑炒蛋和双皮奶基础，稀蛋白嫩如云朵奶油",
+    "science_basis": "牛奶稀释蛋白并由乳脂阻断过度紧密凝胶网络",
+    "suitable_methods": [
+      "滑炒",
+      "蒸炖甜品"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡蛋",
+    "ingredient_b": "大米",
+    "pairing_score": 95,
+    "synergy_type": "flavor",
+    "reason_summary": "蛋黄提前拌入隔夜饭粒，炒出黄金松散粒粒分明蛋炒饭",
+    "science_basis": "蛋黄卵磷脂与脂肪包裹米粒防止糊化淀粉粘连成坨",
+    "suitable_methods": [
+      "蛋炒饭"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "红枣",
+    "ingredient_b": "银耳",
+    "pairing_score": 95,
+    "synergy_type": "flavor",
+    "reason_summary": "去核红枣甜香融化在胶质满满的银耳汤里，减糖也好喝",
+    "science_basis": "剪破枣皮释放浓缩果糖替代精制糖",
+    "suitable_methods": [
+      "炖甜汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "猪肉末",
+    "ingredient_b": "粉丝",
+    "pairing_score": 95,
+    "synergy_type": "texture",
+    "reason_summary": "蚂蚁上树黄金搭档，吸透肉末豆瓣汁后粉丝根根挂肉",
+    "science_basis": "淀粉粉丝多孔结构迅速吸收肉油红汤",
+    "suitable_methods": [
+      "炒焖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "猪排骨",
+    "ingredient_b": "白糖",
+    "pairing_score": 95,
+    "synergy_type": "flavor",
+    "reason_summary": "糖醋排骨核心糖酸骨架，平衡陈醋刺激酸度",
+    "science_basis": "白糖与陈醋按接近1:1.3调和出醇厚甜酸焦亮汁",
+    "suitable_methods": [
+      "糖醋"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "猪排骨",
+    "ingredient_b": "陈醋",
+    "pairing_score": 95,
+    "synergy_type": "flavor",
+    "reason_summary": "糖醋排骨点睛酸香，还能促进骨钙微溶出并去腻",
+    "science_basis": "有机酸柔和软化肋排肉纤维并解油腻",
+    "suitable_methods": [
+      "糖醋",
+      "红烧"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "牛肉",
+    "ingredient_b": "金针菇",
+    "pairing_score": 95,
+    "synergy_type": "texture",
+    "reason_summary": "酸汤肥牛与肥牛卷标配，脆韧金针菇尽吸牛脂汤",
+    "science_basis": "金针菇吸收融化的肥牛油脂增加清爽咀嚼感",
+    "suitable_methods": [
+      "酸汤煮",
+      "香煎卷"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "牛肉",
+    "ingredient_b": "面条",
+    "pairing_score": 95,
+    "synergy_type": "flavor",
+    "reason_summary": "红烧或番茄牛肉汤面国民面食，热汤筋道管饱",
+    "science_basis": "浓郁肉汁氨基酸渗透麦面条极香",
+    "suitable_methods": [
+      "汤面"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "羊肉",
+    "ingredient_b": "花椒",
+    "pairing_score": 95,
+    "synergy_type": "flavor",
+    "reason_summary": "清炖羊肉放十几粒花椒去膻而不染色不抢原鲜",
+    "science_basis": "花椒挥发油掩盖并带走部分羊肉膻臭酮酸",
+    "suitable_methods": [
+      "清炖",
+      "焖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "紫菜",
+    "ingredient_b": "香油",
+    "pairing_score": 95,
+    "synergy_type": "flavor",
+    "reason_summary": "紫菜蛋汤与拌饭必点几滴香油，海藻鲜气瞬间升华",
+    "science_basis": "芝麻焙炒香油覆盖海藻微腥留住浓郁海鲜香",
+    "suitable_methods": [
+      "做汤",
+      "拌饭"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡蛋",
+    "ingredient_b": "面粉",
+    "pairing_score": 95,
+    "synergy_type": "texture",
+    "reason_summary": "制作蛋饼、挂糊酥炸菜必备，增加松软度与金黄光泽",
+    "science_basis": "蛋黄卵磷脂乳化并柔化面筋网络",
+    "suitable_methods": [
+      "摊饼",
+      "挂糊炸"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "牛奶",
+    "ingredient_b": "燕麦",
+    "pairing_score": 95,
+    "synergy_type": "nutrition",
+    "reason_summary": "3分钟快手热牛奶燕麦粥，营养均衡饱腹感超强",
+    "science_basis": "牛奶提供钙与蛋白，燕麦β-葡聚糖带来顺滑黏稠",
+    "suitable_methods": [
+      "煮粥",
+      "隔夜泡"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "香菇",
+    "ingredient_b": "蚝油",
+    "pairing_score": 95,
+    "synergy_type": "flavor",
+    "reason_summary": "蚝油香菇油菜素菜名品，浓郁鲜味赛过肉汁",
+    "science_basis": "蚝油牛磺酸鲜与香菇香精鲜双重累加",
+    "suitable_methods": [
+      "油焖",
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "花生",
+    "ingredient_b": "陈醋",
+    "pairing_score": 95,
+    "synergy_type": "flavor",
+    "reason_summary": "老醋花生酒桌名菜，酸甜陈醋解去炸花生油腻",
+    "science_basis": "高酸高糖醋汁平衡高脂肪坚果口感",
+    "suitable_methods": [
+      "凉拌"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "雪梨",
+    "ingredient_b": "冰糖",
+    "pairing_score": 95,
+    "synergy_type": "flavor",
+    "reason_summary": "传统冰糖炖雪梨，汤色清亮润喉清甜",
+    "science_basis": "纯晶冰糖清甜不抢梨皮与梨肉细腻果香",
+    "suitable_methods": [
+      "清炖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "青椒",
+    "ingredient_b": "蒜",
+    "pairing_score": 95,
+    "synergy_type": "flavor",
+    "reason_summary": "虎皮青椒核心，大蒜末融入醋糖生抽浇透虎皮辣椒",
+    "science_basis": "焦香辣椒皮结合强烈蒜素极其下饭",
+    "suitable_methods": [
+      "虎皮煎",
+      "爆炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "蛤蜊",
+    "ingredient_b": "蒜",
+    "pairing_score": 95,
+    "synergy_type": "flavor",
+    "reason_summary": "蒜蓉花甲粉核心味型，蒜香激发出贝类极鲜甜",
+    "science_basis": "大蒜硫化物热分解香与蛤蜊琥珀酸互补",
+    "suitable_methods": [
+      "焖煮",
+      "辣炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "西红柿",
+    "ingredient_b": "面条",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "酸甜浓卤配筋道面条，开胃爽口极佳主食搭档",
+    "science_basis": "番茄果胶自然增稠拌卤紧贴麦筋面条表面",
+    "suitable_methods": [
+      "打卤面",
+      "汤面"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "土豆",
+    "ingredient_b": "猪排骨",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "排骨鲜香渗透土豆，一锅有肉有主食碳水",
+    "science_basis": "土豆吸取骨油并增稠红烧排骨酱汁",
+    "suitable_methods": [
+      "红烧",
+      "清蒸",
+      "焖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "土豆",
+    "ingredient_b": "米醋",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "米醋不仅提酸开胃还能护色洁白、保持土豆丝爽脆",
+    "science_basis": "酸抑制果胶溶解与多酚氧化酶褐变",
+    "suitable_methods": [
+      "酸辣快炒",
+      "浸泡防黑"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "大白菜",
+    "ingredient_b": "粉丝",
+    "pairing_score": 94,
+    "synergy_type": "texture",
+    "reason_summary": "冬日猪肉白菜炖粉条经典搭档，粉条吸透白菜肉汤",
+    "science_basis": "淀粉粉丝吸收白菜释放的甘甜高汤汁",
+    "suitable_methods": [
+      "炖",
+      "凉拌"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "大白菜",
+    "ingredient_b": "猪肉末",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "猪肉白菜饺子馅黄金搭配，白菜甜汁充盈肉馅",
+    "science_basis": "攥干后的白菜细粒既留甜香又保持肉丸松嫩",
+    "suitable_methods": [
+      "包饺子",
+      "丸子汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "西兰花",
+    "ingredient_b": "牛肉",
+    "pairing_score": 94,
+    "synergy_type": "nutrition",
+    "reason_summary": "增肌减脂黄金餐，高维C抗氧化物配高蛋白瘦牛",
+    "science_basis": "焯绿花蕾紧裹蚝油牛肉汁，饱腹低卡",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "胡萝卜",
+    "ingredient_b": "猪排骨",
+    "pairing_score": 94,
+    "synergy_type": "nutrition",
+    "reason_summary": "煲排骨汤绝佳甜味源，红白配汤清甘甜",
+    "science_basis": "骨汤微脂促使胡萝卜β-胡萝卜素转化为可吸收态",
+    "suitable_methods": [
+      "炖汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "冬瓜",
+    "ingredient_b": "鲜虾",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "清爽夏日快手海鲜汤，虾鲜渗入透明瓜片",
+    "science_basis": "高吸味冬瓜承载海虾甘氨酸鲜甜且极低脂",
+    "suitable_methods": [
+      "做汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "豆角",
+    "ingredient_b": "五花肉",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "豆角焖肉或豆角焖面灵魂组合，猪油焖透豆角极香",
+    "science_basis": "湿热长焖既彻底灭活皂苷又使五花油脂润软豆荚",
+    "suitable_methods": [
+      "焖煮",
+      "焖面"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "油麦菜",
+    "ingredient_b": "蒜",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "蒜蓉清炒油麦菜3分钟出锅，蒜香压住微苦回甘",
+    "science_basis": "大蒜芳香物与脆嫩菜叶产生清新锅气",
+    "suitable_methods": [
+      "清炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "芹菜",
+    "ingredient_b": "豆腐干",
+    "pairing_score": 94,
+    "synergy_type": "texture",
+    "reason_summary": "脆香芹配韧香干，中式餐桌常驻高纤维下饭菜",
+    "science_basis": "芹菜苯酞芳香味提鲜卤干且补充脆爽水分",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "包菜",
+    "ingredient_b": "粉丝",
+    "pairing_score": 94,
+    "synergy_type": "texture",
+    "reason_summary": "素炒包菜粉丝绝配，粉丝吸尽甜脆菜汁爽滑筋道",
+    "science_basis": "包菜热炒释出的甜汁恰好喂饱干爽粉丝",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "韭菜",
+    "ingredient_b": "香油",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "做韭菜馅先拌香油封住切口，既锁水不出汤又增浓香",
+    "science_basis": "油脂疏水层阻隔食盐渗水",
+    "suitable_methods": [
+      "调馅"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "葱",
+    "ingredient_b": "面条",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "小火慢熬焦香葱油拌面，简朴却直击灵魂",
+    "science_basis": "葱叶吡嗪焦香分子溶入植物油均匀包裹每根面条",
+    "suitable_methods": [
+      "熬葱油拌面"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "蒜",
+    "ingredient_b": "猪排骨",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "茶楼蒜香蒸排骨，蒜末渗入骨肉缝隙极香嫩",
+    "science_basis": "大蒜硫化物热分解后转化为温和肉香底味",
+    "suitable_methods": [
+      "清蒸",
+      "香煎"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡胸肉",
+    "ingredient_b": "花生",
+    "pairing_score": 94,
+    "synergy_type": "texture",
+    "reason_summary": "宫保鸡丁经典双主角，滑嫩鸡丁撞酥脆炸花生",
+    "science_basis": "高蛋白白肉柔和软滑配合高脂坚果喀嚓酥脆",
+    "suitable_methods": [
+      "宫保炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "猪里脊",
+    "ingredient_b": "番茄酱",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "糖醋里脊亮红酸甜挂汁，外酥脆壳裹茄汁诱人",
+    "science_basis": "油脂熟炒番茄酱溶出番茄红素配合醋糖酸甜开胃",
+    "suitable_methods": [
+      "糖醋炸"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "牛肉",
+    "ingredient_b": "杏鲍菇",
+    "pairing_score": 94,
+    "synergy_type": "texture",
+    "reason_summary": "黑椒杏鲍菇牛肉粒经典组合，双弹嫩多汁几乎分不出彼此",
+    "science_basis": "杏鲍菇致密菌丝模仿肉感又吸附牛肉油脂汁水",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鲜虾",
+    "ingredient_b": "鸡蛋",
+    "pairing_score": 94,
+    "synergy_type": "texture",
+    "reason_summary": "滑蛋虾仁或虾仁蒸蛋，极度嫩滑双高蛋白组合",
+    "science_basis": "卵蛋白凝胶包容脆弹虾仁，清淡儿童挚爱",
+    "suitable_methods": [
+      "滑炒",
+      "清蒸"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "蛤蜊",
+    "ingredient_b": "粉丝",
+    "pairing_score": 94,
+    "synergy_type": "texture",
+    "reason_summary": "蒜蓉花甲粉灵魂搭档，粉丝吸透贝类高鲜蒜汤",
+    "science_basis": "粉丝承托开口贝肉及鲜辣汁水不流失",
+    "suitable_methods": [
+      "焖煮"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡蛋",
+    "ingredient_b": "紫菜",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "国民3分钟紫菜蛋花汤，鲜味天然且零负担",
+    "science_basis": "紫菜天然鲜味物质秒融进热蛋花汤中",
+    "suitable_methods": [
+      "做汤",
+      "汤面"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡蛋",
+    "ingredient_b": "面条",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "无论煎蛋加汤面还是西红柿鸡蛋打卤面皆极搭",
+    "science_basis": "煎荷包蛋冲滚水可迅速乳化出浓白高汤面底",
+    "suitable_methods": [
+      "汤面",
+      "打卤面"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "香蕉",
+    "ingredient_b": "燕麦",
+    "pairing_score": 94,
+    "synergy_type": "texture",
+    "reason_summary": "熟透香蕉泥与燕麦片零面粉零糖摊早餐饼，香甜软糯",
+    "science_basis": "熟香蕉果胶淀粉糊化和糖分取代砂糖面粉",
+    "suitable_methods": [
+      "摊饼",
+      "隔夜杯"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "红枣",
+    "ingredient_b": "小米",
+    "pairing_score": 94,
+    "synergy_type": "nutrition",
+    "reason_summary": "红枣小米养胃粥，温暖香甜早晨喝一碗极舒坦",
+    "science_basis": "谷物米油搭配枣肉甜香温润易消化",
+    "suitable_methods": [
+      "熬粥"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "猪肉末",
+    "ingredient_b": "嫩豆腐",
+    "pairing_score": 94,
+    "synergy_type": "texture",
+    "reason_summary": "鲜香肉末浇在镜面嫩豆腐上，滑嫩与咸香绝妙互补",
+    "science_basis": "肉末油脂和氨基酸薄芡紧挂在水嫩豆花表面",
+    "suitable_methods": [
+      "清蒸",
+      "麻婆烧"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "猪肉末",
+    "ingredient_b": "鸡蛋",
+    "pairing_score": 94,
+    "synergy_type": "texture",
+    "reason_summary": "肉末蒸蛋老少通吃，炒香肉末铺在滑蛋羹上鲜上加鲜",
+    "science_basis": "熟肉末油脂悬浮在蛋羹表面不沉底且提香",
+    "suitable_methods": [
+      "清蒸"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡腿肉",
+    "ingredient_b": "干辣椒",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "歌乐山辣子鸡丁核心组合，鸡丁脱水焦香吸辣油",
+    "science_basis": "去骨鸡腿耐煎炒不易柴，辣椒素溶于鸡油",
+    "suitable_methods": [
+      "干煸",
+      "辣子炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "牛肉",
+    "ingredient_b": "干辣椒",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "水煮牛肉与小炒黄牛肉香辣主角，瞬间唤醒食欲",
+    "science_basis": "辣椒素脂溶入牛油红汤激发内啡肽快感",
+    "suitable_methods": [
+      "爆炒",
+      "水煮"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "羊肉",
+    "ingredient_b": "白胡椒",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "出锅羊汤撒白胡椒粉瞬间驱寒通鼻，奶白汤极搭",
+    "science_basis": "白胡椒辛温胡椒碱协同羊汤温暖感且保持汤白",
+    "suitable_methods": [
+      "炖汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鲈鱼",
+    "ingredient_b": "生抽",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "白糖少许加生抽自制蒸鱼豉油，盘边淋汁鲜上加鲜",
+    "science_basis": "大豆氨基酸协同鱼肉肌苷酸释放极强复合鲜味",
+    "suitable_methods": [
+      "清蒸"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "草鱼",
+    "ingredient_b": "白胡椒",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "奶白鱼汤与鱼片腌制必放白胡椒，有效压制淡水土腥",
+    "science_basis": "白胡椒辛香清烈不染色完美契合白鱼汤",
+    "suitable_methods": [
+      "炖鱼汤",
+      "腌鱼片"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "腐竹",
+    "ingredient_b": "香菇",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "红烧素双拼，泡发腐竹吸满香菇鲜浓红烧汁",
+    "science_basis": "香菇鸟苷酸渗透进蜂窝状泡发腐竹",
+    "suitable_methods": [
+      "红烧",
+      "焖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "金针菇",
+    "ingredient_b": "粉丝",
+    "pairing_score": 94,
+    "synergy_type": "texture",
+    "reason_summary": "蒜蓉粉丝蒸金针菇烧烤摊头牌，鲜汁满满",
+    "science_basis": "双丝状食材共同接住金银蒜油鲜汁",
+    "suitable_methods": [
+      "清蒸"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "木耳",
+    "ingredient_b": "陈醋",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "凉拌木耳与酸辣汤必用陈醋，酸爽开胃极脆口",
+    "science_basis": "醋酸衬托弹滑胶质去除菌类微土气",
+    "suitable_methods": [
+      "凉拌",
+      "酸辣汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "大米",
+    "ingredient_b": "红薯",
+    "pairing_score": 94,
+    "synergy_type": "nutrition",
+    "reason_summary": "红薯大米甜粥粗细搭配，清甜绵软养胃",
+    "science_basis": "红薯膳食纤维和麦芽糖自然增稠增甜米汤",
+    "suitable_methods": [
+      "熬粥",
+      "焖饭"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "面条",
+    "ingredient_b": "猪肉末",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "家常肉酱拌面，浓香肉酱拌热面管饱过瘾",
+    "science_basis": "肉脂氨基酸与淀粉面条形成浓郁满足感",
+    "suitable_methods": [
+      "拌面"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "饺子皮",
+    "ingredient_b": "韭菜",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "韭菜鸡蛋水饺春鲜代表，皮薄透绿馅香浓",
+    "science_basis": "熟面皮与香油封口鲜韭蛋碎鲜味集中",
+    "suitable_methods": [
+      "水煮",
+      "烙盒子"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡腿肉",
+    "ingredient_b": "生抽",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "照烧和香煎鸡腿排上色入味核心底汁",
+    "science_basis": "酿造氨基酸与鸡皮油脂焦化发生强烈美拉德反应",
+    "suitable_methods": [
+      "照烧",
+      "焖烧"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "牛肉",
+    "ingredient_b": "蚝油",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "滑炒牛肉上浆和收汁必用蚝油，鲜度浓稠度和肉亮泽倍增",
+    "science_basis": "蚝油增稠胶体与海产牛磺酸放大牛肉焦香鲜感",
+    "suitable_methods": [
+      "滑炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "黄花鱼",
+    "ingredient_b": "姜",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "清蒸或家烧黄花鱼必配姜片姜丝去海腥提鲜",
+    "science_basis": "姜辣素与挥发油消除海鱼轻微三甲胺",
+    "suitable_methods": [
+      "清蒸",
+      "家烧"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "三黄鸡",
+    "ingredient_b": "料酒",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "白切鸡浸煮和焖鸡必加料酒去禽腥气",
+    "science_basis": "乙醇沸腾挥发带走鸡皮鸡骨腥味",
+    "suitable_methods": [
+      "白切",
+      "焖炖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "牛腩",
+    "ingredient_b": "番茄酱",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "番茄炖牛腩加2勺番茄酱，色泽更红浓酸甜度更稳",
+    "science_basis": "浓缩果胶和番茄红素补足非当季鲜番茄味淡问题",
+    "suitable_methods": [
+      "番茄炖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "毛豆",
+    "ingredient_b": "八角",
+    "pairing_score": 94,
+    "synergy_type": "flavor",
+    "reason_summary": "夏日五香盐水煮毛豆灵魂香料，浸泡放凉极入味",
+    "science_basis": "八角茴香脑随盐水渗透剪角豆荚包裹嫩豆",
+    "suitable_methods": [
+      "五香盐水煮"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "小米",
+    "ingredient_b": "红薯",
+    "pairing_score": 94,
+    "synergy_type": "nutrition",
+    "reason_summary": "二米红薯养胃粥，粗细粮结合清甜暖胃",
+    "science_basis": "小米油脂与红薯β-淀粉酶产物互补",
+    "suitable_methods": [
+      "熬粥"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "西红柿",
+    "ingredient_b": "牛肉",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "快炒酸甜开胃，番茄天然谷氨酸提升滑炒牛肉鲜味",
+    "science_basis": "酸度刺激唾液分泌放大嫩牛肉鲜香",
+    "suitable_methods": [
+      "快炒",
+      "煮汤面"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "土豆",
+    "ingredient_b": "青椒",
+    "pairing_score": 93,
+    "synergy_type": "texture",
+    "reason_summary": "脆爽土豆丝配清香青椒丝，家常快炒黄金搭子",
+    "science_basis": "同属茄科，维C和脆嫩细胞膨压配合爽口解腻",
+    "suitable_methods": [
+      "快炒",
+      "清炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "青椒",
+    "ingredient_b": "牛肉",
+    "pairing_score": 93,
+    "synergy_type": "color",
+    "reason_summary": "翠绿青椒衬托深红牛肉丝，快炒3分钟嫩滑下饭",
+    "science_basis": "维C与植物脆度平衡牛肉肌纤维浓郁感",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "洋葱",
+    "ingredient_b": "黑胡椒",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "黑椒果木辛香配上洋葱焦糖化甜味，经典西餐与铁板基底",
+    "science_basis": "胡椒碱与含硫肉香分子感官协同",
+    "suitable_methods": [
+      "煎炒",
+      "铁板",
+      "炖汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "黄瓜",
+    "ingredient_b": "花生",
+    "pairing_score": 93,
+    "synergy_type": "texture",
+    "reason_summary": "老醋花生与拍黄瓜加酥花生米，一水脆一干酥",
+    "science_basis": "高含水清凉感化解高油脂坚果厚重感",
+    "suitable_methods": [
+      "凉拌"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "大白菜",
+    "ingredient_b": "陈醋",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "醋溜白菜精髓所在，锅边陈醋激出脆爽开胃酸香",
+    "science_basis": "陈醋酯香放大菜帮天然谷氨酸甜味",
+    "suitable_methods": [
+      "醋溜快炒",
+      "糖醋凉拌"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "胡萝卜",
+    "ingredient_b": "玉米",
+    "pairing_score": 93,
+    "synergy_type": "color",
+    "reason_summary": "炖汤与清炒玉米粒常驻情侣，色泽艳丽甜味倍增",
+    "science_basis": "双甘甜蔬菜炖汤免糖免味精依然香甜",
+    "suitable_methods": [
+      "炖汤",
+      "炒粒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "冬瓜",
+    "ingredient_b": "猪排骨",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "冬瓜吸收排骨肉汁油脂而不显肥腻，炖汤焖烧皆宜",
+    "science_basis": "微孔瓜肉包裹骨汤氨基酸清爽顺口",
+    "suitable_methods": [
+      "炖汤",
+      "焖烧"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "西葫芦",
+    "ingredient_b": "鸡蛋",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "擦丝摊早餐软饼或快炒，鲜甜水润极易消化",
+    "science_basis": "瓜汁天然柔和蛋饼面糊质地松软",
+    "suitable_methods": [
+      "摊煎饼",
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "莲藕",
+    "ingredient_b": "猪肉末",
+    "pairing_score": 93,
+    "synergy_type": "texture",
+    "reason_summary": "脆藕碎拌进蒸肉饼或炸藕盒，爆汁之中带脆甜",
+    "science_basis": "脆藕细胞保持硬挺口感打破纯肉末沉闷",
+    "suitable_methods": [
+      "蒸肉饼",
+      "炸藕盒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "山药",
+    "ingredient_b": "木耳",
+    "pairing_score": 93,
+    "synergy_type": "color",
+    "reason_summary": "素炒经典黑白配，脆山药片搭滑脆黑木耳",
+    "science_basis": "低油快炒兼顾膳食纤维与润燥口感",
+    "suitable_methods": [
+      "清炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "蒜",
+    "ingredient_b": "生菜",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "蒜蓉油浇白灼生菜，赋予极清淡绿叶菜浓郁餐馆味",
+    "science_basis": "蒜油芳香填充低风味蔬菜口腔空洞",
+    "suitable_methods": [
+      "白灼淋汁",
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "五花肉",
+    "ingredient_b": "千张",
+    "pairing_score": 93,
+    "synergy_type": "texture",
+    "reason_summary": "百叶结烧肉本帮名菜，打结豆皮吸尽肥油肉汁",
+    "science_basis": "多层千张褶皱储存猪胶原红烧汁而不觉腻",
+    "suitable_methods": [
+      "红烧"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "牛肉",
+    "ingredient_b": "淀粉",
+    "pairing_score": 93,
+    "synergy_type": "texture",
+    "reason_summary": "打水后用淀粉封油上浆，家常快炒牛肉不老不柴的核心技术",
+    "science_basis": "糊化淀粉层在高温下形成屏障锁住肌纤维水分",
+    "suitable_methods": [
+      "滑炒",
+      "水煮"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "黄花鱼",
+    "ingredient_b": "老豆腐",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "家烧黄花鱼搭煎老豆腐，海鲜浓郁白汤挂汁极鲜",
+    "science_basis": "黄鱼细腻脂质与豆腐蛋白共煮汤白鲜浓",
+    "suitable_methods": [
+      "家烧"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "猪肉末",
+    "ingredient_b": "老豆腐",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "煎香老豆腐配酱香肉末，5元钱做出大鱼大肉满足感",
+    "science_basis": "煎黄豆腐蛋白吸汁力强，充分锁住猪油咸鲜",
+    "suitable_methods": [
+      "红烧"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "猪肉末",
+    "ingredient_b": "豆角",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "碎豆角干煸配酥香肉末，每勺拌饭都香脆有肉",
+    "science_basis": "猪油煸香脱水豆角碎消除生豆腥味",
+    "suitable_methods": [
+      "干煸",
+      "爆炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "猪肉末",
+    "ingredient_b": "油豆腐",
+    "pairing_score": 93,
+    "synergy_type": "texture",
+    "reason_summary": "油豆腐酿肉烧汁，咬开外壳爆出肉馅鲜汤汁",
+    "science_basis": "油豆腐外壳定型锁住内部上劲肉馅水分",
+    "suitable_methods": [
+      "红烧",
+      "蒸"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "五花肉",
+    "ingredient_b": "老抽",
+    "pairing_score": 93,
+    "synergy_type": "color",
+    "reason_summary": "几滴老抽提亮红烧肉与焖肉色泽，红润油亮",
+    "science_basis": "焦糖色素辅助包裹肥瘦层呈琥珀红",
+    "suitable_methods": [
+      "红烧",
+      "卤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "猪里脊",
+    "ingredient_b": "香菇",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "香菇滑炒肉片，菌鲜大幅拔高瘦肉香味",
+    "science_basis": "香菇鸟苷酸与猪肉鲜味氨基酸倍增协同",
+    "suitable_methods": [
+      "滑炒",
+      "炖汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "猪里脊",
+    "ingredient_b": "年糕",
+    "pairing_score": 93,
+    "synergy_type": "texture",
+    "reason_summary": "江南菜炒年糕标配，弹软米香包裹嫩肉丝",
+    "science_basis": "年糕粘糯支链淀粉吸收瘦肉鲜酱汁",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡胸肉",
+    "ingredient_b": "鸡蛋",
+    "pairing_score": 93,
+    "synergy_type": "texture",
+    "reason_summary": "鸡胸丁滑炒必用蛋清加淀粉上浆，口感嫩滑不柴",
+    "science_basis": "蛋清形成柔性蛋白网锁死鸡胸肌纤维汁液",
+    "suitable_methods": [
+      "滑炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡腿肉",
+    "ingredient_b": "花椒",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "椒麻手撕鸡与辣子鸡灵魂麻香，压制鸡腥激发食欲",
+    "science_basis": "花椒柠檬烯芳香味配合麻素放大风味",
+    "suitable_methods": [
+      "凉拌",
+      "辣子炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "牛腩",
+    "ingredient_b": "八角",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "红烧土豆牛腩放1颗八角即可赋予经典中式卤香",
+    "science_basis": "八角茴香脑长期微沸透入牛腩筋膜",
+    "suitable_methods": [
+      "红烧",
+      "卤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鲜虾",
+    "ingredient_b": "番茄酱",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "茄汁大虾经典口味，鲜红浓稠酸甜汁紧裹虾壳",
+    "science_basis": "虾膏虾青素融入茄汁油脂呈双红亮泽",
+    "suitable_methods": [
+      "煎焖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "黄花鱼",
+    "ingredient_b": "蒜",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "浙菜家烧黄花鱼放整粒拍蒜同烧，汤浓蒜绵鱼鲜",
+    "science_basis": "炖煮使整瓣大蒜去辛辣留甜糯，和鱼胶一起增稠汤汁",
+    "suitable_methods": [
+      "家烧"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "草鱼",
+    "ingredient_b": "鸡蛋",
+    "pairing_score": 93,
+    "synergy_type": "texture",
+    "reason_summary": "切薄草鱼片用蛋清淀粉上浆，水煮酸菜鱼片滑嫩不断",
+    "science_basis": "卵蛋白热凝固形成光滑蛋白膜护住易碎淡水鱼肌丝",
+    "suitable_methods": [
+      "水煮鱼片",
+      "酸菜鱼"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "蛤蜊",
+    "ingredient_b": "干辣椒",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "大排档辣炒花蛤经典滋味，鲜甜贝汁裹香辣红油",
+    "science_basis": "贝类极高鲜甜与辣味形成强烈反差刺激",
+    "suitable_methods": [
+      "辣炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "咸鸭蛋",
+    "ingredient_b": "老豆腐",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "金沙蛋黄焗脆老豆腐，蟹黄质感裹满素豆香",
+    "science_basis": "油沙蛋黄粘附煎黄豆壳咸鲜满口",
+    "suitable_methods": [
+      "油焗",
+      "炖羹"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "牛奶",
+    "ingredient_b": "香蕉",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "奶昔或燕麦煎饼黄金伴侣，天然甜香零添加糖",
+    "science_basis": "香蕉果香酯融合牛奶清甜丝滑",
+    "suitable_methods": [
+      "摊饼",
+      "奶昔"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "腐竹",
+    "ingredient_b": "木耳",
+    "pairing_score": 93,
+    "synergy_type": "texture",
+    "reason_summary": "素菜凉拌快炒常见王牌，豆香韧弹配脆木耳",
+    "science_basis": "焯烫后两者均为高弹性无腻感植物食材",
+    "suitable_methods": [
+      "凉拌",
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "油豆腐",
+    "ingredient_b": "香菇",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "香菇油豆腐粉丝汤，油豆腐剪半吸爆香菇鲜汤",
+    "science_basis": "油炸蜂窝气腔充当鲜汤海绵",
+    "suitable_methods": [
+      "做汤",
+      "红烧"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "金针菇",
+    "ingredient_b": "蛤蜊",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "锡纸花甲粉经典三剑客之一，吸收贝汤极鲜弹",
+    "science_basis": "耐煮几丁质菇丝饱含花蛤释放的鲜甜汁",
+    "suitable_methods": [
+      "焖煮"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "杏鲍菇",
+    "ingredient_b": "蚝油",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "干煸杏鲍菇淋少许蚝油黑胡椒，全素做出干煎肉感",
+    "science_basis": "脱去水汽的菌丝吸附浓郁蚝油咸鲜",
+    "suitable_methods": [
+      "干煸",
+      "煎"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "大米",
+    "ingredient_b": "小米",
+    "pairing_score": 93,
+    "synergy_type": "nutrition",
+    "reason_summary": "经典二米饭或二米粥，谷物氨基酸互补且米油香浓",
+    "science_basis": "小米油脂与大米支链淀粉共同优化粥饭滑度",
+    "suitable_methods": [
+      "蒸饭",
+      "熬粥"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "饺子皮",
+    "ingredient_b": "大白菜",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "白菜猪肉水饺国民馅料，清甜不腻汤汁多",
+    "science_basis": "面皮锁住大白菜杀水后保留的清甜与肉汁",
+    "suitable_methods": [
+      "水煮",
+      "煎锅贴"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡蛋",
+    "ingredient_b": "香油",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "镜面蒸蛋羹出锅点几滴香油，嫩滑蛋香瞬间倍增",
+    "science_basis": "冷香油高温焙炒芝麻芳香味覆在温热蛋羹表面",
+    "suitable_methods": [
+      "蒸蛋",
+      "蛋花汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "雪梨",
+    "ingredient_b": "红枣",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "炖甜汤减冰糖妙招，去核红枣和清甜梨水温柔滋润",
+    "science_basis": "枣甜厚重补充清梨清香清凉感",
+    "suitable_methods": [
+      "炖甜汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鲜虾",
+    "ingredient_b": "姜",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "白灼或油焖虾必备姜丝去寒解腥，鲜甜更纯粹",
+    "science_basis": "姜辣素与挥发油消除甲壳腥气",
+    "suitable_methods": [
+      "白灼",
+      "油焖",
+      "做汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "土豆",
+    "ingredient_b": "五花肉",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "红烧肉加土豆块一锅炖，土豆比肉还抢手下饭",
+    "science_basis": "吸饱红烧猪油浓汁的粉糯土豆块极具满足感",
+    "suitable_methods": [
+      "红烧",
+      "炖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "包菜",
+    "ingredient_b": "干辣椒",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "干辣椒蒜片爆香手撕包菜，焦脆甜辣下饭",
+    "science_basis": "辣油包覆甜脆菜叶极开胃",
+    "suitable_methods": [
+      "爆炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "南瓜",
+    "ingredient_b": "红枣",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "小米南瓜红枣粥双甜组合，老人孩子爱喝",
+    "science_basis": "南瓜果糖麦芽糖与红枣甜香共振",
+    "suitable_methods": [
+      "熬粥"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "带鱼",
+    "ingredient_b": "淀粉",
+    "pairing_score": 93,
+    "synergy_type": "texture",
+    "reason_summary": "煎带鱼前吸干水分扑极薄干淀粉，鱼皮完整酥香绝不粘锅",
+    "science_basis": "干淀粉瞬间吸去表皮微湿水汽并形成隔热脆弱保护膜",
+    "suitable_methods": [
+      "干煎",
+      "红烧"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "草鱼",
+    "ingredient_b": "郫县豆瓣酱",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "家庭水煮鱼片红汤底魂，压制淡水土腥味",
+    "science_basis": "发酵豆瓣酱浓鲜红油掩盖泥土味分子",
+    "suitable_methods": [
+      "水煮鱼片"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡腿肉",
+    "ingredient_b": "蚝油",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "香菇滑鸡与黄焖鸡腌制时加蚝油锁嫩提鲜",
+    "science_basis": "蚝油牛磺酸放大鸡肉鲜度",
+    "suitable_methods": [
+      "滑鸡",
+      "黄焖",
+      "香煎"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "牛腩",
+    "ingredient_b": "料酒",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "冷水焯牛腩加料酒姜片彻底排出血沫腥膻",
+    "science_basis": "冷水升温使血蛋白凝浮配合酒精挥发腥气",
+    "suitable_methods": [
+      "焯水",
+      "慢炖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "面条",
+    "ingredient_b": "陈醋",
+    "pairing_score": 93,
+    "synergy_type": "flavor",
+    "reason_summary": "吃捞面拌面淋一勺陈醋开胃解腻，香气立起",
+    "science_basis": "酸香唤醒碳水主食味觉层次",
+    "suitable_methods": [
+      "拌面",
+      "汤面"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "面粉",
+    "ingredient_b": "淀粉",
+    "pairing_score": 93,
+    "synergy_type": "texture",
+    "reason_summary": "调制酥炸挂糊时按面粉与淀粉1:1混合，外衣既酥脆久放又不易软塌",
+    "science_basis": "纯面粉易起面筋发硬，掺入无筋淀粉破坏面筋形成多孔酥脆壳",
+    "suitable_methods": [
+      "挂糊油炸",
+      "煎茄盒藕盒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "西红柿",
+    "ingredient_b": "嫩豆腐",
+    "pairing_score": 92,
+    "synergy_type": "texture",
+    "reason_summary": "酸红鲜汤配滑嫩豆腐，5分钟煮出绝佳家常汤",
+    "science_basis": "高含水细腻豆花吸附番茄红素和柠檬酸果胶汁",
+    "suitable_methods": [
+      "煮汤",
+      "炖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "土豆",
+    "ingredient_b": "茄子",
+    "pairing_score": 92,
+    "synergy_type": "flavor",
+    "reason_summary": "地三鲜核心组合，外焦土豆配吸汁软茄子",
+    "science_basis": "淀粉焦香结合绵软茄肉共吸附咸甜酱汁",
+    "suitable_methods": [
+      "地三鲜",
+      "炖烧"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "土豆",
+    "ingredient_b": "黄油",
+    "pairing_score": 92,
+    "synergy_type": "flavor",
+    "reason_summary": "粉质土豆泥或烤土豆加入黄油后散发高级坚果麦芽香",
+    "science_basis": "膨大细胞壁吸附乳脂并放大甲硫丙醛烘烤芳香",
+    "suitable_methods": [
+      "捣泥",
+      "烘烤",
+      "煎"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "洋葱",
+    "ingredient_b": "鱿鱼",
+    "pairing_score": 92,
+    "synergy_type": "flavor",
+    "reason_summary": "铁板海鲜必配洋葱丝，甜香去腥脆爽极佳",
+    "science_basis": "硫化物香气和黑胡椒协同掩盖海产腥气",
+    "suitable_methods": [
+      "爆炒",
+      "铁板",
+      "凉拌"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "黄瓜",
+    "ingredient_b": "鸡蛋",
+    "pairing_score": 92,
+    "synergy_type": "color",
+    "reason_summary": "黄绿清新搭配，5分钟零失败夏日快手菜",
+    "science_basis": "黄瓜清香九碳醛平衡蛋香油感",
+    "suitable_methods": [
+      "快炒",
+      "做汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "大白菜",
+    "ingredient_b": "老豆腐",
+    "pairing_score": 92,
+    "synergy_type": "nutrition",
+    "reason_summary": "北方冬日暖胃黄金素汤菜，平价营养互补",
+    "science_basis": "卤水老豆腐或冻豆腐孔隙吸饱白菜鲜汤",
+    "suitable_methods": [
+      "炖",
+      "煮汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "芹菜",
+    "ingredient_b": "牛肉",
+    "pairing_score": 92,
+    "synergy_type": "flavor",
+    "reason_summary": "小炒黄牛肉必备提香辅菜，去腥增鲜解肉腻",
+    "science_basis": "芹菜挥发芳香油中和牛脂肪厚重感",
+    "suitable_methods": [
+      "爆炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "莲藕",
+    "ingredient_b": "米醋",
+    "pairing_score": 92,
+    "synergy_type": "color",
+    "reason_summary": "米醋泡与拌炒保持莲藕雪白脆爽绝不褐变",
+    "science_basis": "微酸抑制多酚氧化酶活性防止单宁发黑",
+    "suitable_methods": [
+      "清炒",
+      "凉拌"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "山药",
+    "ingredient_b": "猪排骨",
+    "pairing_score": 92,
+    "synergy_type": "nutrition",
+    "reason_summary": "铁棍山药配排骨汤，绵软温和养胃全家适合",
+    "science_basis": "山药黏液多糖与温和骨汤同炖易消化吸收",
+    "suitable_methods": [
+      "炖汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "苦瓜",
+    "ingredient_b": "鸡蛋",
+    "pairing_score": 92,
+    "synergy_type": "flavor",
+    "reason_summary": "鸡蛋油脂与蛋白包裹苦瓜片，清火微苦回甘",
+    "science_basis": "脂肪和咸鲜感显著钝化舌面苦味受体反应",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "三黄鸡",
+    "ingredient_b": "冬瓜",
+    "pairing_score": 92,
+    "synergy_type": "flavor",
+    "reason_summary": "带皮冬瓜吸收鸡汤鲜味，夏日清热不腻佳品",
+    "science_basis": "高水分瓜体冲淡鸡皮脂肪使汤清澈甘甜",
+    "suitable_methods": [
+      "煲汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "猪里脊",
+    "ingredient_b": "木耳",
+    "pairing_score": 92,
+    "synergy_type": "texture",
+    "reason_summary": "鱼香肉丝与木须肉通用搭子，肉丝软滑木耳爽脆",
+    "science_basis": "淀粉上浆瘦肉搭配脆弹菌类色彩口感双丰收",
+    "suitable_methods": [
+      "滑炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "五花肉",
+    "ingredient_b": "鹌鹑蛋",
+    "pairing_score": 92,
+    "synergy_type": "texture",
+    "reason_summary": "蛋白弹嫩的鹌鹑蛋在红烧肉汁里滚透入味极佳",
+    "science_basis": "小蛋蛋白韧性耐长炖不碎且表面易挂焦糖汁",
+    "suitable_methods": [
+      "红烧"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鲜虾",
+    "ingredient_b": "嫩豆腐",
+    "pairing_score": 92,
+    "synergy_type": "texture",
+    "reason_summary": "开背虾仁蒸嫩豆腐或煮三鲜汤，清爽易消化",
+    "science_basis": "虾甘甜渗入水嫩内酯豆腐表层",
+    "suitable_methods": [
+      "清蒸",
+      "做汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "苹果",
+    "ingredient_b": "银耳",
+    "pairing_score": 92,
+    "synergy_type": "flavor",
+    "reason_summary": "苹果天然果胶和果酸给银耳羹增添清新果香",
+    "science_basis": "苹果果胶与银耳多糖共同提升汤汁顺滑浓稠感",
+    "suitable_methods": [
+      "炖甜汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "猪肉末",
+    "ingredient_b": "洋葱",
+    "pairing_score": 92,
+    "synergy_type": "flavor",
+    "reason_summary": "做肉酱拌面或锅贴馅加洋葱碎，肉香瞬间带出清甜爆汁感",
+    "science_basis": "洋葱水分与果糖受热释放使肉馅多汁不柴",
+    "suitable_methods": [
+      "炸酱",
+      "锅贴馅"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "猪里脊",
+    "ingredient_b": "鸡蛋",
+    "pairing_score": 92,
+    "synergy_type": "texture",
+    "reason_summary": "木须肉嫩蛋搭肉片，或用蛋清给里脊上浆滑炒嫩极",
+    "science_basis": "卵白蛋白在肉丝表面形成滑嫩保护层防脱水",
+    "suitable_methods": [
+      "滑炒",
+      "炸挂糊"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "猪里脊",
+    "ingredient_b": "毛豆",
+    "pairing_score": 92,
+    "synergy_type": "texture",
+    "reason_summary": "江南毛豆炒肉丁，翠绿豆仁配嫩肉丁拌饭极佳",
+    "science_basis": "甜嫩植物蛋白配合动物蛋白双鲜",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "猪里脊",
+    "ingredient_b": "芹菜",
+    "pairing_score": 92,
+    "synergy_type": "flavor",
+    "reason_summary": "芹菜香干炒肉丝家常标配，脆纤维配嫩肉丝",
+    "science_basis": "芹菜浓郁芳香味给纯瘦肉加分",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡胸肉",
+    "ingredient_b": "杏鲍菇",
+    "pairing_score": 92,
+    "synergy_type": "texture",
+    "reason_summary": "高水弹嫩杏鲍菇补足低脂鸡胸干涩感，健身极佳",
+    "science_basis": "蘑菇几丁质保水感搭配上浆鸡片",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "牛腩",
+    "ingredient_b": "胡萝卜",
+    "pairing_score": 92,
+    "synergy_type": "nutrition",
+    "reason_summary": "炖牛腩加胡萝卜增添甜度与鲜艳色泽，孩子喜欢吃",
+    "science_basis": "牛肉油脂辅助吸收β-胡萝卜素",
+    "suitable_methods": [
+      "红烧",
+      "番茄炖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鲜虾",
+    "ingredient_b": "面条",
+    "pairing_score": 92,
+    "synergy_type": "flavor",
+    "reason_summary": "虾仁蛋汤面或炒虾油面，鲜度拉满早餐",
+    "science_basis": "煎虾头炼油熬出浓郁海鲜汤底",
+    "suitable_methods": [
+      "汤面"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "带鱼",
+    "ingredient_b": "陈醋",
+    "pairing_score": 92,
+    "synergy_type": "flavor",
+    "reason_summary": "红烧带鱼加少许陈醋不仅去腥，还能柔和细小背刺",
+    "science_basis": "弱酸与高温挥发带走海鱼腥味并增添复合酯香",
+    "suitable_methods": [
+      "红烧",
+      "糖醋"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鱿鱼",
+    "ingredient_b": "料酒",
+    "pairing_score": 92,
+    "synergy_type": "flavor",
+    "reason_summary": "麦穗花刀鱿鱼滚水加料酒焯烫15秒，卷曲去腥还不缩水",
+    "science_basis": "乙醇共沸带走头足海鲜特有腥胺",
+    "suitable_methods": [
+      "焯水快炒",
+      "白灼"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "老豆腐",
+    "ingredient_b": "生抽",
+    "pairing_score": 92,
+    "synergy_type": "flavor",
+    "reason_summary": "煎黄老豆腐淋生抽蚝油收汁，简单又入味",
+    "science_basis": "焦香大豆外皮吸满高鲜酿造酱油",
+    "suitable_methods": [
+      "香煎红烧"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "香菇",
+    "ingredient_b": "生菜",
+    "pairing_score": 92,
+    "synergy_type": "color",
+    "reason_summary": "焦褐鲜菇浇盖翠绿生菜，餐桌宴客颜值素菜",
+    "science_basis": "浓稠菌汁包裹无味生菜叶子",
+    "suitable_methods": [
+      "油焖淋汁"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "年糕",
+    "ingredient_b": "大白菜",
+    "pairing_score": 92,
+    "synergy_type": "flavor",
+    "reason_summary": "江浙炒年糕经典配菜，白菜清甜汁液湿润年糕",
+    "science_basis": "水磨米糕吸收大白菜出汁后外滑内糯",
+    "suitable_methods": [
+      "炒年糕"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡腿肉",
+    "ingredient_b": "柠檬",
+    "pairing_score": 92,
+    "synergy_type": "flavor",
+    "reason_summary": "夏日酸辣柠檬无骨鸡腿，柑橘酸香开胃极解腻",
+    "science_basis": "柠檬酸嫩化微酸配合熟冷鸡肉脆感",
+    "suitable_methods": [
+      "凉拌"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "大白菜",
+    "ingredient_b": "油豆腐",
+    "pairing_score": 92,
+    "synergy_type": "texture",
+    "reason_summary": "油豆腐吸满清甜白菜汁，素炖暖胃极经济",
+    "science_basis": "蜂窝豆腐泡吸尽大白菜与生抽鲜汁",
+    "suitable_methods": [
+      "炖",
+      "煮汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "山药",
+    "ingredient_b": "红枣",
+    "pairing_score": 92,
+    "synergy_type": "nutrition",
+    "reason_summary": "山药红枣粥或蒸糕，温和甜润养胃",
+    "science_basis": "粉面铁棍山药配合浓缩枣甜天然健康",
+    "suitable_methods": [
+      "熬粥",
+      "蒸"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "腊肠",
+    "ingredient_b": "香菇",
+    "pairing_score": 92,
+    "synergy_type": "flavor",
+    "reason_summary": "电饭煲懒人焖饭绝配，腊油香融合浓醇菌鲜",
+    "science_basis": "谷氨酸和腊肉呈味氨基酸渗透米粒",
+    "suitable_methods": [
+      "煲仔饭",
+      "焖饭"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "面粉",
+    "ingredient_b": "牛奶",
+    "pairing_score": 92,
+    "synergy_type": "texture",
+    "reason_summary": "用纯牛奶和面烙饼或摊煎饼，奶香松软凉了不硬",
+    "science_basis": "乳脂与酪蛋白润滑小麦面筋网络",
+    "suitable_methods": [
+      "摊饼",
+      "烙饼"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡蛋",
+    "ingredient_b": "盐",
+    "pairing_score": 92,
+    "synergy_type": "texture",
+    "reason_summary": "炒鸡蛋前加一小撮盐搅散，鸡蛋不仅底味匀称还更蓬松不易出水",
+    "science_basis": "微量氯钠离子改变卵蛋白带电状态使凝胶松软保水",
+    "suitable_methods": [
+      "炒蛋",
+      "蒸蛋"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "西红柿",
+    "ingredient_b": "洋葱",
+    "pairing_score": 91,
+    "synergy_type": "flavor",
+    "reason_summary": "焦甜洋葱为番茄红汤增加厚重底味，汤底更加浓郁",
+    "science_basis": "洋葱果糖与硫化合物加热转化为肉香甜基配合番茄酸香",
+    "suitable_methods": [
+      "炖汤",
+      "熬酱"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "土豆",
+    "ingredient_b": "牛奶",
+    "pairing_score": 91,
+    "synergy_type": "texture",
+    "reason_summary": "牛奶滋润土豆泥与浓汤，口感顺滑如丝绒奶油",
+    "science_basis": "牛奶乳脂和酪蛋白润滑膨胀的土豆淀粉细胞",
+    "suitable_methods": [
+      "土豆泥",
+      "浓汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "青椒",
+    "ingredient_b": "千张",
+    "pairing_score": 91,
+    "synergy_type": "texture",
+    "reason_summary": "东北名菜尖椒干豆腐，嫩滑豆皮配脆辣青椒",
+    "science_basis": "焯软豆皮与薄芡吸收青椒汁香",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "洋葱",
+    "ingredient_b": "鸡蛋",
+    "pairing_score": 91,
+    "synergy_type": "flavor",
+    "reason_summary": "洋葱炒甜后下鸡蛋，素炒也能做出烤肉香",
+    "science_basis": "含硫挥发物受热转化为甘美肉感风味",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "黄瓜",
+    "ingredient_b": "鲜虾",
+    "pairing_score": 91,
+    "synergy_type": "color",
+    "reason_summary": "翠绿黄瓜丁衬出粉红鲜虾仁，低脂高蛋白",
+    "science_basis": "清爽低卡植物水感凸显海虾甘氨酸甜味",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "黄瓜",
+    "ingredient_b": "芝麻酱",
+    "pairing_score": 91,
+    "synergy_type": "flavor",
+    "reason_summary": "麻酱凉拌面或麻酱拉皮必配清脆黄瓜丝解腻",
+    "science_basis": "95%高含水稀释醇厚芝麻油脂黏滞感",
+    "suitable_methods": [
+      "拌面",
+      "凉拌"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "西兰花",
+    "ingredient_b": "鸡腿肉",
+    "pairing_score": 91,
+    "synergy_type": "color",
+    "reason_summary": "照烧鸡腿饭完美配菜，翠绿西兰花沾肉汁解腻",
+    "science_basis": "清脆花蕾纤维消除鸡皮酱汁厚重甜腻",
+    "suitable_methods": [
+      "白灼配餐"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "西葫芦",
+    "ingredient_b": "鲜虾",
+    "pairing_score": 91,
+    "synergy_type": "color",
+    "reason_summary": "粉红虾仁配翡翠瓜片，快炒低卡高蛋白",
+    "science_basis": "瓜肉清甜衬托虾仁甘鲜弹牙",
+    "suitable_methods": [
+      "滑炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "莴笋",
+    "ingredient_b": "猪里脊",
+    "pairing_score": 91,
+    "synergy_type": "color",
+    "reason_summary": "翡翠莴笋片配嫩白肉片，清爽低腻家常小炒",
+    "science_basis": "爽脆茎杆植物清香解去肉片滑油感",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "苦瓜",
+    "ingredient_b": "猪排骨",
+    "pairing_score": 91,
+    "synergy_type": "flavor",
+    "reason_summary": "广东经典夏日下火汤，骨胶原润化苦瓜苦涩",
+    "science_basis": "排骨油脂与鲜味将苦瓜转为清雅回甜",
+    "suitable_methods": [
+      "煲汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "三黄鸡",
+    "ingredient_b": "红枣",
+    "pairing_score": 91,
+    "synergy_type": "flavor",
+    "reason_summary": "鸡汤放3~4颗去核红枣微甜补气且汤色更温润",
+    "science_basis": "干枣浓缩果糖微调肉汤鲜甜平衡度",
+    "suitable_methods": [
+      "煲汤",
+      "蒸鸡"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "猪里脊",
+    "ingredient_b": "千张",
+    "pairing_score": 91,
+    "synergy_type": "flavor",
+    "reason_summary": "京酱肉丝卷千张皮，酱香肉丝配柔软豆皮与脆葱丝",
+    "science_basis": "高蛋白豆皮替代面饼，饱腹不塌糊",
+    "suitable_methods": [
+      "酱爆卷食"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鲜虾",
+    "ingredient_b": "紫菜",
+    "pairing_score": 91,
+    "synergy_type": "flavor",
+    "reason_summary": "海产双鲜组合煮蛋花汤或汤面，鲜度拉满无需味精",
+    "science_basis": "紫菜谷氨酸与虾肉甘氨酸/肌苷酸强烈协同",
+    "suitable_methods": [
+      "做汤",
+      "汤面"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "五花肉",
+    "ingredient_b": "红薯",
+    "pairing_score": 91,
+    "synergy_type": "flavor",
+    "reason_summary": "粉蒸肉垫红薯块，红薯吸尽蒸出的猪油变得甜糯无匹",
+    "science_basis": "热猪油溶入高麦芽糖红薯，解腻增香",
+    "suitable_methods": [
+      "粉蒸"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "五花肉",
+    "ingredient_b": "大米",
+    "pairing_score": 91,
+    "synergy_type": "texture",
+    "reason_summary": "大米炒黄磨粗米粉做粉蒸肉，吸油松软不腻口",
+    "science_basis": "焙炒大米粉糊化吸收渗出的五花油脂与酱香",
+    "suitable_methods": [
+      "粉蒸",
+      "焖饭"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡腿肉",
+    "ingredient_b": "木耳",
+    "pairing_score": 91,
+    "synergy_type": "texture",
+    "reason_summary": "滑鸡蒸木耳香菇，弹嫩鸡块配爽脆黑木耳",
+    "science_basis": "水蒸鸡汁渗入木耳表面不油腻",
+    "suitable_methods": [
+      "清蒸"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "带鱼",
+    "ingredient_b": "花椒",
+    "pairing_score": 91,
+    "synergy_type": "flavor",
+    "reason_summary": "干煎带鱼腌制时放几粒花椒，成品散发独特椒盐酥香",
+    "science_basis": "花椒芳香油去海腥提干煎风味",
+    "suitable_methods": [
+      "干煎"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鱿鱼",
+    "ingredient_b": "黑胡椒",
+    "pairing_score": 91,
+    "synergy_type": "flavor",
+    "reason_summary": "洋葱鱿鱼出锅撒黑胡椒，铁板烧烤香气扑鼻",
+    "science_basis": "胡椒芳香分子与焦香洋葱匹配海鲜鲜味",
+    "suitable_methods": [
+      "爆炒",
+      "铁板"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "毛豆",
+    "ingredient_b": "豆腐干",
+    "pairing_score": 91,
+    "synergy_type": "texture",
+    "reason_summary": "江南家常炒毛豆丁香干丁，清香咸甜拌饭利器",
+    "science_basis": "青豆脆嫩微甜搭配韧香干双豆蛋白",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "香菇",
+    "ingredient_b": "平菇",
+    "pairing_score": 91,
+    "synergy_type": "flavor",
+    "reason_summary": "双菇炒或煮素蛋汤，鲜味比单菇更有厚度",
+    "science_basis": "不同菌菇游离氨基酸与呈味核酸谱互补",
+    "suitable_methods": [
+      "炒",
+      "煮汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "大米",
+    "ingredient_b": "香菇",
+    "pairing_score": 91,
+    "synergy_type": "flavor",
+    "reason_summary": "电饭煲焖饭放香菇丁与腊肠，整锅米饭满是菇鲜",
+    "science_basis": "米粒蒸煮吸水过程中直接渗入香菇风味水溶物",
+    "suitable_methods": [
+      "煲仔焖饭"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "面粉",
+    "ingredient_b": "西葫芦",
+    "pairing_score": 91,
+    "synergy_type": "texture",
+    "reason_summary": "西葫芦糊塌子鸡蛋饼，蔬菜清汁代水和面超松软",
+    "science_basis": "含水瓜丝释放汁液调和面糊免加水且甜嫩",
+    "suitable_methods": [
+      "摊饼"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "白胡椒",
+    "ingredient_b": "紫菜",
+    "pairing_score": 91,
+    "synergy_type": "flavor",
+    "reason_summary": "清汤紫菜汤临关火点白胡椒粉，瞬间暖胃提鲜去微腥",
+    "science_basis": "白胡椒辛热芳香味掩盖海藻淡腥而不染黑汤色",
+    "suitable_methods": [
+      "做汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "老豆腐",
+    "ingredient_b": "粉丝",
+    "pairing_score": 91,
+    "synergy_type": "texture",
+    "reason_summary": "白菜豆腐炖粉条必配，豆软粉滑吸透浓汤",
+    "science_basis": "双素吸收肉汤脂鲜带来极强饱腹感",
+    "suitable_methods": [
+      "炖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡胸肉",
+    "ingredient_b": "黑胡椒",
+    "pairing_score": 91,
+    "synergy_type": "flavor",
+    "reason_summary": "减脂煎鸡胸肉核心提香，代替高热量重酱料",
+    "science_basis": "黑胡椒辛香唤醒单调鸡胸肉风味",
+    "suitable_methods": [
+      "香煎",
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "苦瓜",
+    "ingredient_b": "咸鸭蛋",
+    "pairing_score": 91,
+    "synergy_type": "flavor",
+    "reason_summary": "金沙苦瓜经典粤菜，咸蛋黄浓咸油香显著压低苦味",
+    "science_basis": "脂肪与高盐咸鲜味弱化苦味肽口腔感知",
+    "suitable_methods": [
+      "油焗"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "大白菜",
+    "ingredient_b": "鲜虾",
+    "pairing_score": 91,
+    "synergy_type": "flavor",
+    "reason_summary": "鲜虾白菜炖汤或快炒，鲜甜海味吊出极鲜素菜汤",
+    "science_basis": "虾头红油配白菜谷氨酸甜汤极美",
+    "suitable_methods": [
+      "煮汤",
+      "炖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡腿肉",
+    "ingredient_b": "黑胡椒",
+    "pairing_score": 91,
+    "synergy_type": "flavor",
+    "reason_summary": "无骨煎鸡腿排腌制加黑胡椒去腥散发西式烤香",
+    "science_basis": "单萜芳香随鸡油渗出散发诱人辛香",
+    "suitable_methods": [
+      "香煎",
+      "烤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "油豆腐",
+    "ingredient_b": "粉丝",
+    "pairing_score": 91,
+    "synergy_type": "texture",
+    "reason_summary": "鲜汤油豆腐粉丝汤，双吸汁结构温暖管饱",
+    "science_basis": "蜂窝豆泡和淀粉粉丝同步锁住高鲜菇汤",
+    "suitable_methods": [
+      "煮汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "年糕",
+    "ingredient_b": "生抽",
+    "pairing_score": 91,
+    "synergy_type": "flavor",
+    "reason_summary": "炒年糕咸鲜入味核心调料，配半勺白糖更鲜",
+    "science_basis": "年糕表层吸收酿造酱油鲜味快速挂味",
+    "suitable_methods": [
+      "炒年糕"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "苹果",
+    "ingredient_b": "燕麦",
+    "pairing_score": 91,
+    "synergy_type": "flavor",
+    "reason_summary": "苹果牛奶燕麦粥清新微酸微甜，早餐零负担",
+    "science_basis": "熟苹果释放果胶增加燕麦粥顺滑度",
+    "suitable_methods": [
+      "煮早餐粥"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "土豆",
+    "ingredient_b": "豆角",
+    "pairing_score": 90,
+    "synergy_type": "texture",
+    "reason_summary": "东北铁锅一锅焖绝配，土豆融汤裹紧软熟豆角",
+    "science_basis": "释放的土豆淀粉挂住肉汁包裹豆荚表面",
+    "suitable_methods": [
+      "焖",
+      "炖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "青椒",
+    "ingredient_b": "鸡蛋",
+    "pairing_score": 90,
+    "synergy_type": "flavor",
+    "reason_summary": "虎皮青椒碎配嫩滑鸡蛋，极简平价拌饭佳品",
+    "science_basis": "鸡蛋油脂柔和青椒轻微辛辣刺激",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "黄瓜",
+    "ingredient_b": "木耳",
+    "pairing_score": 90,
+    "synergy_type": "texture",
+    "reason_summary": "水脆黄瓜配弹滑木耳，凉拌木须肉核心双脆",
+    "science_basis": "细胞膨压高水分对比胶质几丁质脆弹",
+    "suitable_methods": [
+      "木须肉",
+      "凉拌"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "黄瓜",
+    "ingredient_b": "鸡胸肉",
+    "pairing_score": 90,
+    "synergy_type": "texture",
+    "reason_summary": "宫保鸡丁或手撕鸡凉拌必加脆黄瓜丁/丝",
+    "science_basis": "脆嫩清甜中和酱汁浓稠或麻酱厚感",
+    "suitable_methods": [
+      "宫保炒",
+      "凉拌手撕"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "菠菜",
+    "ingredient_b": "花生",
+    "pairing_score": 90,
+    "synergy_type": "texture",
+    "reason_summary": "果仁菠菜国民凉菜，焯后滑嫩搭脆香花生",
+    "science_basis": "焯水去草酸的嫩叶配合脂香脆果仁口感丰富",
+    "suitable_methods": [
+      "凉拌"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "胡萝卜",
+    "ingredient_b": "木耳",
+    "pairing_score": 90,
+    "synergy_type": "color",
+    "reason_summary": "鱼香肉丝和山药小炒常见红黑配，爽滑鲜艳",
+    "science_basis": "软甜胡萝卜丝平衡脆弹木耳",
+    "suitable_methods": [
+      "鱼香炒",
+      "清炒",
+      "做馅"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "芹菜",
+    "ingredient_b": "花生",
+    "pairing_score": 90,
+    "synergy_type": "texture",
+    "reason_summary": "老派下酒冷菜王，芹菜脆丁配酥脆或五香花生",
+    "science_basis": "爽口清香解去坚果油脂饱腻",
+    "suitable_methods": [
+      "凉拌"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "玉米",
+    "ingredient_b": "山药",
+    "pairing_score": 90,
+    "synergy_type": "nutrition",
+    "reason_summary": "清甜玉米配粉糯山药煮骨汤，护胃老少咸宜",
+    "science_basis": "高膳食纤维与黏液蛋白协同",
+    "suitable_methods": [
+      "炖汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡蛋",
+    "ingredient_b": "燕麦",
+    "pairing_score": 90,
+    "synergy_type": "nutrition",
+    "reason_summary": "早餐压香蕉泥或煮燕麦加蛋花，补齐优质蛋白质",
+    "science_basis": "卵蛋白热凝固粘合燕麦谷物成饼",
+    "suitable_methods": [
+      "摊饼",
+      "煮粥"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "猪排骨",
+    "ingredient_b": "淀粉",
+    "pairing_score": 90,
+    "synergy_type": "texture",
+    "reason_summary": "清蒸或椒盐排骨薄抓干淀粉，肉质滑嫩不柴不流汁",
+    "science_basis": "淀粉糊化膜锁住蒸煎过程中的内部肉汁",
+    "suitable_methods": [
+      "清蒸",
+      "香煎"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "猪里脊",
+    "ingredient_b": "山药",
+    "pairing_score": 90,
+    "synergy_type": "texture",
+    "reason_summary": "脆山药配嫩里脊片，清淡温和营养易消化",
+    "science_basis": "焯水山药片爽脆清甜衬托瘦肉滑嫩",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "猪里脊",
+    "ingredient_b": "韭菜",
+    "pairing_score": 90,
+    "synergy_type": "flavor",
+    "reason_summary": "韭菜猛火30秒炒嫩肉丝，鲜香扑鼻春味足",
+    "science_basis": "韭菜硫化物挥发气唤醒瘦肉平淡底味",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡胸肉",
+    "ingredient_b": "芝麻酱",
+    "pairing_score": 90,
+    "synergy_type": "flavor",
+    "reason_summary": "手撕鸡丝拌澥开的芝麻酱，低脂白肉变浓香美味",
+    "science_basis": "芝麻油脂大幅改善无脂水煮鸡胸润喉感",
+    "suitable_methods": [
+      "凉拌"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "带鱼",
+    "ingredient_b": "柠檬",
+    "pairing_score": 90,
+    "synergy_type": "flavor",
+    "reason_summary": "香煎带鱼出锅挤几滴鲜柠檬汁，瞬间解油腥提鲜",
+    "science_basis": "柠檬酸中和鱼类胺类物质并散发柑橘清香",
+    "suitable_methods": [
+      "干煎"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡蛋",
+    "ingredient_b": "白萝卜",
+    "pairing_score": 90,
+    "synergy_type": "flavor",
+    "reason_summary": "煎荷包蛋加滚水炖白萝卜丝，素汤也能熬出浓白鲜汤",
+    "science_basis": "煎蛋脂蛋白乳化沸汤呈牛奶般浓白配甜萝卜丝",
+    "suitable_methods": [
+      "熬白汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "嫩豆腐",
+    "ingredient_b": "紫菜",
+    "pairing_score": 90,
+    "synergy_type": "flavor",
+    "reason_summary": "经典低脂三鲜汤组合，清爽顺滑鲜味自然",
+    "science_basis": "紫菜游离谷氨酸补足水豆腐清淡感",
+    "suitable_methods": [
+      "煮汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "千张",
+    "ingredient_b": "黄瓜",
+    "pairing_score": 90,
+    "synergy_type": "texture",
+    "reason_summary": "凉拌千张黄瓜丝爽口开胃，配粥配面极好",
+    "science_basis": "焯软柔韧豆丝衬托清脆瓜丝",
+    "suitable_methods": [
+      "凉拌"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "大米",
+    "ingredient_b": "食用油",
+    "pairing_score": 90,
+    "synergy_type": "texture",
+    "reason_summary": "煲粥滴2滴油防溢且米汤油亮，煲仔饭刷锅底出金黄锅巴",
+    "science_basis": "表面油膜破坏煮粥气泡表面张力防溢出，煎出脆锅巴",
+    "suitable_methods": [
+      "煮粥",
+      "煲仔饭"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "西红柿",
+    "ingredient_b": "蒜",
+    "pairing_score": 90,
+    "synergy_type": "flavor",
+    "reason_summary": "番茄烧茄子、酸汤肥牛先爆蒜末再炒番茄，香味层次翻倍",
+    "science_basis": "蒜油香味底托起清酸番茄浓汁",
+    "suitable_methods": [
+      "烧",
+      "煮汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡胸肉",
+    "ingredient_b": "青椒",
+    "pairing_score": 90,
+    "synergy_type": "flavor",
+    "reason_summary": "青椒鸡丝10分钟快手高蛋白，清爽经济不腻",
+    "science_basis": "脆嫩微辣青椒让平淡低脂鸡丝更有味",
+    "suitable_methods": [
+      "滑炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鱿鱼",
+    "ingredient_b": "蚝油",
+    "pairing_score": 90,
+    "synergy_type": "flavor",
+    "reason_summary": "爆炒鱿鱼卷出锅淋蚝油大火勾薄亮汁，鲜味饱满挂壳",
+    "science_basis": "蚝油粘稠胶体使酱汁紧密挂附花刀卷缝隙",
+    "suitable_methods": [
+      "爆炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鹌鹑蛋",
+    "ingredient_b": "生抽",
+    "pairing_score": 90,
+    "synergy_type": "flavor",
+    "reason_summary": "五香卤鹌鹑蛋或红烧肉搭档，入味耐煮蛋白Q弹",
+    "science_basis": "小蛋蛋白韧性高久煮不散且表面易挂酱色",
+    "suitable_methods": [
+      "五香卤",
+      "红烧"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "毛豆",
+    "ingredient_b": "青椒",
+    "pairing_score": 90,
+    "synergy_type": "color",
+    "reason_summary": "双绿下饭小炒，清脆青椒配粉嫩毛豆仁",
+    "science_basis": "开盖焯熟毛豆加青椒丁快炒翠绿不发暗",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "西红柿",
+    "ingredient_b": "茄子",
+    "pairing_score": 89,
+    "synergy_type": "flavor",
+    "reason_summary": "茄汁浸润绵软茄条，酸甜开胃少油胜肉味",
+    "science_basis": "番茄有机酸与茄子海绵细胞结合减轻吸油腻感",
+    "suitable_methods": [
+      "烧",
+      "焖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "土豆",
+    "ingredient_b": "洋葱",
+    "pairing_score": 89,
+    "synergy_type": "flavor",
+    "reason_summary": "煎土豆片搭洋葱焦香，素菜也能炒出烤肉风味",
+    "science_basis": "美拉德反应产生共同的烘烤吡嗪类芳香",
+    "suitable_methods": [
+      "煎炒",
+      "煮浓汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "青椒",
+    "ingredient_b": "豆腐干",
+    "pairing_score": 89,
+    "synergy_type": "texture",
+    "reason_summary": "脆青椒配弹韧豆干，素炒亦有高蛋白满足感",
+    "science_basis": "含水青椒补足脱水豆干滋润度",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "黄瓜",
+    "ingredient_b": "腐竹",
+    "pairing_score": 89,
+    "synergy_type": "texture",
+    "reason_summary": "凉拌经典组合，柔韧豆香配爽脆黄瓜段",
+    "science_basis": "清爽汁水激发泡发腐竹香气",
+    "suitable_methods": [
+      "凉拌"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "菠菜",
+    "ingredient_b": "鸡蛋",
+    "pairing_score": 89,
+    "synergy_type": "nutrition",
+    "reason_summary": "快手蛋汤或炒蛋，叶绿素配金黄蛋花颜值高",
+    "science_basis": "脂溶维生素A/K借蛋黄油脂提高利用率",
+    "suitable_methods": [
+      "做汤",
+      "摊蛋饼"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "莴笋",
+    "ingredient_b": "芝麻酱",
+    "pairing_score": 89,
+    "synergy_type": "flavor",
+    "reason_summary": "麻酱拌脆莴笋丝清爽与浓醇碰撞，极佳凉菜",
+    "science_basis": "脆嫩水分平衡纯芝麻油脂粘稠度",
+    "suitable_methods": [
+      "凉拌"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "猪里脊",
+    "ingredient_b": "胡萝卜",
+    "pairing_score": 89,
+    "synergy_type": "color",
+    "reason_summary": "鱼香肉丝和素肉小炒常见配色搭档，甜脆提亮",
+    "science_basis": "肉油促使胡萝卜素溶解，甜度丰富菜品层次",
+    "suitable_methods": [
+      "滑炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡胸肉",
+    "ingredient_b": "黄油",
+    "pairing_score": 89,
+    "synergy_type": "flavor",
+    "reason_summary": "蒜香煎鸡胸出锅淋一勺融化黄油，瞬间变多汁奶香",
+    "science_basis": "牛奶乳脂弥补鸡胸肉极度缺乏脂肪的短板",
+    "suitable_methods": [
+      "香煎"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡腿肉",
+    "ingredient_b": "胡萝卜",
+    "pairing_score": 89,
+    "synergy_type": "color",
+    "reason_summary": "炖鸡腿加胡萝卜增加自然果甜色泽亮丽",
+    "science_basis": "鸡油溶出胡萝卜素色香俱佳",
+    "suitable_methods": [
+      "焖炖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "三黄鸡",
+    "ingredient_b": "红薯",
+    "pairing_score": 89,
+    "synergy_type": "flavor",
+    "reason_summary": "农家土鸡焖红薯，红薯吸鸡油甜糯香浓",
+    "science_basis": "红薯麦芽糖融于鸡肉酱汁甜咸相宜",
+    "suitable_methods": [
+      "焖炖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "腊肠",
+    "ingredient_b": "大白菜",
+    "pairing_score": 89,
+    "synergy_type": "flavor",
+    "reason_summary": "腊肠炒大白菜，腊油炒软白菜清甜绝不油腻",
+    "science_basis": "腊肠浓缩咸鲜调和清淡冬菜",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡蛋",
+    "ingredient_b": "平菇",
+    "pairing_score": 89,
+    "synergy_type": "flavor",
+    "reason_summary": "炒香平菇煮蛋花汤，天然菇鲜无需鸡精",
+    "science_basis": "菌菇氨基酸配合卵蛋香清新温暖",
+    "suitable_methods": [
+      "做汤",
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "年糕",
+    "ingredient_b": "番茄酱",
+    "pairing_score": 89,
+    "synergy_type": "flavor",
+    "reason_summary": "外脆里糯糖醋炸煎年糕，裹满酸甜亮红茄汁",
+    "science_basis": "脆皮淀粉外壳挂住酸甜浓酱子供儿童小食",
+    "suitable_methods": [
+      "煎裹汁"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "莲藕",
+    "ingredient_b": "胡萝卜",
+    "pairing_score": 89,
+    "synergy_type": "color",
+    "reason_summary": "脆藕丁炒胡萝卜丁配黄瓜丁，儿童喜爱的五彩素丁",
+    "science_basis": "洁白脆藕搭配橙红胡萝卜色彩明亮营养全",
+    "suitable_methods": [
+      "快炒",
+      "凉拌"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "包菜",
+    "ingredient_b": "鸡蛋",
+    "pairing_score": 89,
+    "synergy_type": "flavor",
+    "reason_summary": "包菜粉丝炒蛋常见快餐店人气盖浇菜，鲜香下饭",
+    "science_basis": "包菜甜汁浸润蓬松鸡蛋和粉丝",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鲈鱼",
+    "ingredient_b": "淀粉",
+    "pairing_score": 89,
+    "synergy_type": "texture",
+    "reason_summary": "片出无刺鲈鱼片加淀粉蛋清上浆，煮汤滑嫩不断碎",
+    "science_basis": "糊化淀粉保护极短鱼肉纤维防煮散",
+    "suitable_methods": [
+      "水煮鱼片",
+      "煮汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "红薯",
+    "ingredient_b": "牛奶",
+    "pairing_score": 89,
+    "synergy_type": "flavor",
+    "reason_summary": "蒸红薯压泥拌热牛奶，奶香绵密无需加糖宝宝爱吃",
+    "science_basis": "牛奶乳脂改善粉面红薯噎喉感",
+    "suitable_methods": [
+      "蒸拌泥",
+      "煮粥"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "西红柿",
+    "ingredient_b": "金针菇",
+    "pairing_score": 88,
+    "synergy_type": "texture",
+    "reason_summary": "脆韧金针菇条挂满酸甜浓稠番茄汁，吸溜爽口",
+    "science_basis": "几丁质菌柄缝隙吸附含果胶的酸汤",
+    "suitable_methods": [
+      "煮汤",
+      "酸汤肥牛"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "土豆",
+    "ingredient_b": "胡萝卜",
+    "pairing_score": 88,
+    "synergy_type": "color",
+    "reason_summary": "金黄配橙红双根茎炖炒俱佳，孩子喜欢吃",
+    "science_basis": "胡萝卜素溶入炒油提亮色泽与清甜度",
+    "suitable_methods": [
+      "清炒",
+      "炖",
+      "煮咖喱"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "青椒",
+    "ingredient_b": "鱿鱼",
+    "pairing_score": 88,
+    "synergy_type": "color",
+    "reason_summary": "爽脆青椒丝配弹牙白鱿鱼卷，快爆零腥味",
+    "science_basis": "清香植物辣味遮去海鲜余腥",
+    "suitable_methods": [
+      "爆炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "韭菜",
+    "ingredient_b": "千张",
+    "pairing_score": 88,
+    "synergy_type": "flavor",
+    "reason_summary": "5分钟快手经济素菜，豆丝包裹韭菜浓香",
+    "science_basis": "豆皮吸附植物鲜气极佳下饭",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "猪里脊",
+    "ingredient_b": "大白菜",
+    "pairing_score": 88,
+    "synergy_type": "flavor",
+    "reason_summary": "白菜肉丝炒年糕或快炒，白菜清甜出汁提鲜",
+    "science_basis": "大白菜谷氨酸湿润瘦肉丝",
+    "suitable_methods": [
+      "快炒",
+      "炒年糕"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "腊肠",
+    "ingredient_b": "玉米",
+    "pairing_score": 88,
+    "synergy_type": "flavor",
+    "reason_summary": "腊肠玉米蛋炒饭最佳组合，咸香腊肉撞爆汁甜玉米",
+    "science_basis": "咸甜油脂与清甜粒感互补",
+    "suitable_methods": [
+      "炒饭",
+      "焖饭"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "鸡蛋",
+    "ingredient_b": "金针菇",
+    "pairing_score": 88,
+    "synergy_type": "texture",
+    "reason_summary": "焯切短金针菇配蓬松炒蛋，弹韧与松软双结合",
+    "science_basis": "菌菇细胞壁脆韧对比嫩蛋块",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "牛奶",
+    "ingredient_b": "苹果",
+    "pairing_score": 88,
+    "synergy_type": "flavor",
+    "reason_summary": "牛奶燕麦苹果粥温煮，果香清甜微酸不腻",
+    "science_basis": "苹果温煮释放柔顺果胶搭配热牛奶",
+    "suitable_methods": [
+      "煮早餐羹"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "嫩豆腐",
+    "ingredient_b": "木耳",
+    "pairing_score": 88,
+    "synergy_type": "texture",
+    "reason_summary": "家常酸辣汤经典双料，滑嫩豆腐丝配脆木耳丝",
+    "science_basis": "勾芡酸辣汤羹托起两种截然不同质地食材",
+    "suitable_methods": [
+      "酸辣汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "平菇",
+    "ingredient_b": "西葫芦",
+    "pairing_score": 88,
+    "synergy_type": "flavor",
+    "reason_summary": "家常快手瓜菇蛋花汤，清淡鲜美几分钟做好",
+    "science_basis": "平菇鲜味肽提亮清淡西葫芦水甜",
+    "suitable_methods": [
+      "煮汤"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "豆腐干",
+    "ingredient_b": "猪肉末",
+    "pairing_score": 88,
+    "synergy_type": "flavor",
+    "reason_summary": "肉末炒香干下饭耐嚼，豆香融合猪油香",
+    "science_basis": "半脱水豆干吸收肉末汁水饱满有嚼劲",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "山药",
+    "ingredient_b": "胡萝卜",
+    "pairing_score": 88,
+    "synergy_type": "color",
+    "reason_summary": "清炒山药木耳加胡萝卜切片，红白黑三色清爽",
+    "science_basis": "同属根茎快炒30秒断生脆甜",
+    "suitable_methods": [
+      "清炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "莴笋",
+    "ingredient_b": "胡萝卜",
+    "pairing_score": 88,
+    "synergy_type": "color",
+    "reason_summary": "翡翠脆莴笋配橙色胡萝卜丝，清淡爽口",
+    "science_basis": "双脆丝炒或凉拌视觉清新",
+    "suitable_methods": [
+      "清炒",
+      "凉拌"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "玉米",
+    "ingredient_b": "黄瓜",
+    "pairing_score": 88,
+    "synergy_type": "texture",
+    "reason_summary": "清炒甜玉米粒配脆黄瓜丁，清爽儿童下饭菜",
+    "science_basis": "爆汁甜粒配合清脆瓜丁老少适宜",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "带鱼",
+    "ingredient_b": "老抽",
+    "pairing_score": 88,
+    "synergy_type": "color",
+    "reason_summary": "红烧带鱼加半茶匙老抽即呈红亮油润色泽，鱼皮更诱人",
+    "science_basis": "焦糖色协同淀粉薄粉表层呈现琥珀红烧亮泽",
+    "suitable_methods": [
+      "红烧"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "西红柿",
+    "ingredient_b": "土豆",
+    "pairing_score": 87,
+    "synergy_type": "nutrition",
+    "reason_summary": "近亲同源茄科蔬菜，淀粉释出让番茄炖汤更稠滑",
+    "science_basis": "土豆糊化淀粉自然增稠番茄酸汁并柔和酸度",
+    "suitable_methods": [
+      "炖",
+      "焖"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "青椒",
+    "ingredient_b": "腊肠",
+    "pairing_score": 87,
+    "synergy_type": "flavor",
+    "reason_summary": "青椒脆甜刚好化解广式腊肠浓郁油脂和咸甜",
+    "science_basis": "植物水分冲淡腊制品高钠脂腻感",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "腊肠",
+    "ingredient_b": "西红柿",
+    "pairing_score": 87,
+    "synergy_type": "flavor",
+    "reason_summary": "番茄腊肠电饭煲焖饭懒人爆款，酸香解腊味油腻",
+    "science_basis": "番茄有机酸中和腊肠咸脂，一锅鲜香",
+    "suitable_methods": [
+      "电饭煲焖饭"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "嫩豆腐",
+    "ingredient_b": "腊肠",
+    "pairing_score": 87,
+    "synergy_type": "flavor",
+    "reason_summary": "切片铺一起蒸10分钟，零油烟快手下饭菜",
+    "science_basis": "腊肠融化鲜咸油脂向下滋润平淡水豆腐",
+    "suitable_methods": [
+      "清蒸"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "韭菜",
+    "ingredient_b": "老豆腐",
+    "pairing_score": 87,
+    "synergy_type": "flavor",
+    "reason_summary": "煸干豆腐碎炒韭菜，5块钱炒出肉沫香感",
+    "science_basis": "焦香脱水豆粒吸饱韭菜鲜香",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  },
+  {
+    "ingredient_a": "豆腐干",
+    "ingredient_b": "胡萝卜",
+    "pairing_score": 87,
+    "synergy_type": "color",
+    "reason_summary": "切丝或切条快炒配菜，脆甜提亮豆干深色",
+    "science_basis": "橙红胡萝卜素溶入炒油增加卖相与维生素A",
+    "suitable_methods": [
+      "快炒"
+    ],
+    "review_status": "approved"
+  }
+]

@@ -1,0 +1,1108 @@
+[
+  {
+    "title": "为什么炒肉丝总是又老又柴还粘锅？",
+    "library_type": "cooking_science",
+    "one_line_conclusion": "纯瘦肉丝加热超过70°C会急剧挤出内部汁液，提前「盐水打水+淀粉上浆+封油」并中温滑炒才是锁水嫩滑的关键。",
+    "comparison_media": [],
+    "scientific_principle": "猪里脊、鸡胸与牛里脊几乎不含脂肪与明胶组织。肌纤维蛋白质在65~70°C发生剧烈收缩变性，若无保护层直接接触高温干锅，不仅细胞粘连铁锅壁，内部占肉重约35%~40%的汁水会被迅速逼出蒸发，成品自然干硬如嚼木屑。",
+    "correct_method": "1. 逆着肉纹切细丝；2. 加盐、生抽和少量清水/葱姜水抓揉至黏手吸收（增加肌蛋白持水力）；3. 抓入玉米淀粉和1勺食用油封层；4. 热锅冷油中温滑散，刚变白定型立即盛出，蔬菜炒好后再合锅翻10秒。",
+    "exceptions_and_limits": "五花肉或带肥油梅花肉本身富含脂肪无需强力上浆，直接煸炒即可。",
+    "related_ingredients": [
+      "猪里脊",
+      "牛肉",
+      "鸡胸肉",
+      "淀粉",
+      "食用油"
+    ],
+    "related_recipes": [
+      "青椒肉丝",
+      "鱼香肉丝",
+      "青椒炒牛肉丝"
+    ],
+    "source_reference": "《食物与厨艺·奶蛋肉鱼》第3章 肉类的烹调与受热变化",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "为什么蒸鸡蛋羹表面和内部会出现蜂窝？",
+    "library_type": "cooking_science",
+    "one_line_conclusion": "沸水急火猛蒸使蛋液内部产生水蒸气气泡，同时过高温度让蛋蛋白剧烈收缩挤出水分离层。",
+    "comparison_media": [],
+    "scientific_principle": "蛋白在62°C开始凝固、蛋黄约68°C凝固，温和凝结成细腻三维网状凝胶。若锅内温度直冲100°C沸腾翻滚，蛋液中溶解的空气与水分剧烈汽化冒泡被凝固蛋白框住，便留下密集蜂窝孔洞；过度收缩还会析出水。",
+    "correct_method": "1. 蛋液加1.3~1.5倍约40°C温水（别用冷水或刚烧开的滚水）；2. 过筛撇去浮沫并盖盘子或扎孔保鲜膜防滴水；3. 水开后立即转中小火微蒸汽蒸10分钟再虚焖3分钟。",
+    "exceptions_and_limits": "如果要在表面铺蛤蜊或肉末，水量宜控制在1:1.2以免铺料沉底。",
+    "related_ingredients": [
+      "鸡蛋",
+      "盐",
+      "香油"
+    ],
+    "related_recipes": [
+      "镜面蒸鸡蛋羹",
+      "蛤蜊蒸蛋",
+      "肉末蒸蛋"
+    ],
+    "source_reference": "《食物与厨艺·奶蛋肉鱼》第2章 蛋类受热凝固温度曲线",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "什么是「热锅冷油」？为什么它比热锅热油更不粘锅？",
+    "library_type": "cooking_science",
+    "one_line_conclusion": "空锅先烧热让金属微观缝隙闭合并形成热膜，再倒冷油迅速摊匀就能隔绝生蛋白粘连，同时大幅减少油烟。",
+    "comparison_media": [],
+    "scientific_principle": "铁锅与不锈钢锅表面布满肉眼看不见的微孔凹槽。冷锅倒油加热慢且表面存在水汽吸附层，蛋白质遇半热不热的油会直接渗入金属孔隙发生化学交联粘死。先将干锅烧至微冒青气（约180°C）再倒冷油晃匀，微孔热膨胀配合莱顿弗罗斯特油膜即可顺利脱锅。",
+    "correct_method": "洗净的空锅中火烧至水滴入锅呈水珠滚动状态，立刻转小火倒入冷食用油旋转润满锅壁，紧接着下蛋液、肉丝或鱼块，先定型不急铲。",
+    "exceptions_and_limits": "不粘涂层锅无需烧得过热（空烧超260°C会损伤涂层），中小火微热即可下油。",
+    "related_ingredients": [
+      "食用油",
+      "鸡蛋",
+      "带鱼",
+      "猪里脊"
+    ],
+    "related_recipes": [
+      "香煎带鱼",
+      "青椒肉丝",
+      "黄金蛋炒饭"
+    ],
+    "source_reference": "中餐基础烹饪物理传热原理",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "炒菜时为什么大厨总爱沿着「锅边」淋醋和生抽？",
+    "library_type": "cooking_science",
+    "one_line_conclusion": "高温铁锅壁超过180°C能瞬间汽化挥发刺鼻醋酸并诱发酱油美拉德焦香，形成迷人「镬气」。",
+    "comparison_media": [],
+    "scientific_principle": "直接将醋和生抽倒在常温菜堆上不仅加热不匀，水液还会直接淋湿食材降温出水。沿干爽灼热的铁锅边缘一圈淋下，乙酸低沸点瞬间汽化成酯香蒸汽环绕菜品，生抽里的氨基酸与糖分发生瞬时美拉德焦糖反应香气爆发。",
+    "correct_method": "爆炒近尾声且锅壁灼热时，把勺里的生抽或陈醋沿锅边淋入，停顿1秒听到滋啦响并冒出浓香白汽再迅速颠锅拌匀。",
+    "exceptions_and_limits": "锅边淋汁后不要再把酱油干烧超过5秒，否则残留固体糊在锅壁发苦。",
+    "related_ingredients": [
+      "生抽",
+      "陈醋",
+      "米醋",
+      "料酒"
+    ],
+    "related_recipes": [
+      "手撕包菜",
+      "醋溜大白菜",
+      "酸辣土豆丝"
+    ],
+    "source_reference": "《食物与厨艺》美拉德褐变反应与挥发酯类章节",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "为什么煎鱼总是破皮粘锅？到底该怎么煎？",
+    "library_type": "cooking_science",
+    "one_line_conclusion": "鱼皮含水量高且蛋白极易与金属结合，唯有「吸干水分+扑薄粉或热锅润油+定型前不动铲」三步才能完整金黄。",
+    "comparison_media": [],
+    "scientific_principle": "鱼皮中丰富的胶原蛋白在半湿半热条件下充当天然强力胶水，直接粘死铁锅面。如果表面带生水入锅，水汽还会爆溅并降温毁掉油膜。把鱼身完全擦干并扑一薄层干淀粉形成脆隔离壳，等接触面蛋白质彻底凝固收紧后再翻面即可轻松滑动。",
+    "correct_method": "1. 厨房纸按压彻底吸干鱼表及鱼腹水；2. 表面扑一层极薄玉米淀粉抖掉余粉；3. 热锅滑油后转中小火下鱼，前2分钟千万别用铲推，晃动锅身鱼能跟着滑动再翻面。",
+    "exceptions_and_limits": "若用优质不粘平底锅，可免扑粉仅擦干水分中小火慢煎同样不破。",
+    "related_ingredients": [
+      "带鱼",
+      "黄花鱼",
+      "草鱼",
+      "淀粉",
+      "食用油"
+    ],
+    "related_recipes": [
+      "香煎带鱼",
+      "红烧带鱼",
+      "家烧黄花鱼"
+    ],
+    "source_reference": "《食物与厨艺·奶蛋肉鱼》第4章 鱼类组织与受热特征",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "熬奶白鱼汤靠的是加牛奶还是大火滚沸？",
+    "library_type": "cooking_science",
+    "one_line_conclusion": "纯正奶白鱼汤靠「煎鱼析油+加滚开水+大火猛滚」把油脂乳化成悬浮微滴，根本无需倒牛奶。",
+    "comparison_media": [],
+    "scientific_principle": "所谓奶白汤在食品物理学上是典型的「水包油型乳浊液」。鱼肉和鱼骨经热油煎香后释放游离脂肪，鱼骨胶原蛋白经高温水解溶出具有天然乳化稳定作用的明胶。随后冲入滚水持续大火猛滚翻腾，把油脂打碎成无数微米级细小液滴分散在水中散射光线，便呈现诱人乳白色。",
+    "correct_method": "1. 鱼块两面煎至金黄；2. 必须立刻冲入滚烫大开水（加冷水温度骤降油凝不成乳）；3. 加盖大火保持剧烈滚沸8~10分钟即可变白。",
+    "exceptions_and_limits": "素汤（如荷包蛋萝卜汤）把煎荷包蛋冲滚水大火煮4分钟同样利用卵磷脂乳化变白。",
+    "related_ingredients": [
+      "草鱼",
+      "嫩豆腐",
+      "鸡蛋",
+      "白萝卜"
+    ],
+    "related_recipes": [
+      "鲫鱼/草鱼奶白豆腐汤",
+      "白萝卜丝鸡蛋虾皮风格清汤"
+    ],
+    "source_reference": "《食物与厨艺·面食酱料甜点饮料》第2章 乳化汤汁（马赛鱼汤原理）",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "焯水到底用冷水下锅还是热水下锅？记住一条铁律就够了",
+    "library_type": "cooking_science",
+    "one_line_conclusion": "大块肉类排骨去血水用冷水下锅；绿叶菜、脆菜与海鲜鲜切片锁嫩护色用沸水下锅。",
+    "comparison_media": [],
+    "scientific_principle": "排骨牛腩深层带有大量血红蛋白，若直接丢入滚水，表层蛋白质会在3秒内瞬间凝固封死毛细孔，把腥血锁在肉芯里出不来；冷水慢升温才能伴随水对流把血沫全部逼出。相反，蔬菜与易熟小件需要沸水快速令破坏叶绿素和维生素的氧化酶失活。",
+    "correct_method": "猪排骨、五花肉、牛腩、整鸡焯水：冷水下锅加葱姜料酒煮沸撇浮沫；菠菜、西兰花、山药、毛豆、鱿鱼：宽水大火大滚后下锅快速烫熟捞出。",
+    "exceptions_and_limits": "炒肉丝或蒸排骨不必焯水，改用清水抓洗浸泡血水后上浆即可。",
+    "related_ingredients": [
+      "猪排骨",
+      "牛腩",
+      "菠菜",
+      "西兰花",
+      "鱿鱼"
+    ],
+    "related_recipes": [
+      "经典红烧肉",
+      "玉米胡萝卜排骨汤",
+      "白灼西兰花"
+    ],
+    "source_reference": "中餐基础预处理科学规范",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "炖肉中途水不够了，为什么千万不能加冷水？",
+    "library_type": "cooking_science",
+    "one_line_conclusion": "骤加冷水使正在软化的肌纤维蛋白与结缔组织瞬间遇冷收缩变紧，肉质再难炖烂且鲜味受阻。",
+    "comparison_media": [],
+    "scientific_principle": "肉类慢炖时胶原蛋白正在90~95°C微沸下逐渐解旋溶解成明胶。如果突然倒入15°C凉水，锅内温度剧烈跳水，表面肌纤维急剧收紧收缩挤出内部汁水，已经部分松动的蛋白网络重新锁死发柴，重新升温耗时也延长。",
+    "correct_method": "炖煮开始前一次性加足略高于食材的滚开水；万一中途确实水少，务必在旁边烧一壶滚开水再缓缓沿锅边补充。",
+    "exceptions_and_limits": "煲汤、炖牛腩、红烧肉、羊肉汤全部适用此原则。",
+    "related_ingredients": [
+      "牛腩",
+      "五花肉",
+      "羊肉",
+      "猪排骨"
+    ],
+    "related_recipes": [
+      "经典红烧肉",
+      "番茄炖牛腩",
+      "白萝卜炖羊肉"
+    ],
+    "source_reference": "《食物与厨艺·奶蛋肉鱼》第3章 肌肉蛋白热变性与水解",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "水淀粉勾芡总是结成面疙瘩，或者端上桌又卸水变稀？",
+    "library_type": "cooking_science",
+    "one_line_conclusion": "勾芡前务必把沉底淀粉重新搅匀，转中小火画圈分次淋入，一旦变亮粘稠立刻关火。",
+    "comparison_media": [],
+    "scientific_principle": "淀粉不溶于冷水极易迅速沉底，直接倒进滚汤会导致表面淀粉瞬间糊化形成硬皮包住干芯变成白疙瘩。此外，淀粉颗粒膨胀达到最大黏度后，若继续猛煮或与强酸（如大量醋）久滚，糊化长链会被机械搅拌和酸剪切打断，导致芡汁「卸水」重新变稀。",
+    "correct_method": "1. 按1份淀粉配2~3份凉水调匀，下锅前一秒再次用勺搅起沉底粉；2. 锅火关小停止剧烈翻滚，分2~3次画圈淋入边淋边顺向轻推；3. 见汤汁变成透明玻璃亮光立刻关火起锅。",
+    "exceptions_and_limits": "高酸菜品（如醋溜菜、酸辣汤）的淀粉用量可略微增加15%，且勾芡后不可再久煮。",
+    "related_ingredients": [
+      "淀粉",
+      "嫩豆腐",
+      "西红柿",
+      "陈醋"
+    ],
+    "related_recipes": [
+      "麻婆豆腐",
+      "家常酸辣汤",
+      "肉末蒸嫩豆腐"
+    ],
+    "source_reference": "《食物与厨艺·面食酱料甜点饮料》第2章 淀粉增稠物理过程",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "红烧肉炒糖色为什么不是发苦就是上不了色？",
+    "library_type": "cooking_science",
+    "one_line_conclusion": "冰糖熬过170°C碳化只需5秒便会发苦，记住「冷锅小火推搅至琥珀密集小泡」立即下肉或加开水。",
+    "comparison_media": [],
+    "scientific_principle": "蔗糖约在160°C融化并开始焦糖化反应产生诱人枣红色素与浓郁焦香；一旦温度继续攀升超过185~190°C则彻底分解碳化产生苦味黑色残渣。水炒糖色比油炒更柔和均匀，温度更易控制。",
+    "correct_method": "锅加1勺水与碎冰糖（或少油），全程开最小火推搅：大白泡→微黄泡沫→红棕色密集细小泡泡开始冒一点轻烟时，立刻下沥干的肉块翻匀上色并马上倒开水。",
+    "exceptions_and_limits": "新手若担心翻车，直接用「生抽+1.5茶匙老抽+几粒冰糖」一同焖炖，成功率99%且味道同样出众。",
+    "related_ingredients": [
+      "冰糖",
+      "白糖",
+      "五花肉",
+      "猪排骨"
+    ],
+    "related_recipes": [
+      "经典红烧肉",
+      "红烧土豆排骨",
+      "红烧土豆炖牛腩"
+    ],
+    "source_reference": "《食物与厨艺·面食酱料甜点饮料》焦糖化温度反应",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "为什么做白切鸡一煮就柴？大厨为什么要用「三提三放+微沸浸熟」？",
+    "library_type": "cooking_science",
+    "one_line_conclusion": "85~90°C微沸低温慢浸让鸡胸与鸡腿在温和热力下均匀熟透，彻底防止沸水猛煮挤干肉汁。",
+    "comparison_media": [],
+    "scientific_principle": "整鸡腹腔密闭且鸡胸极易过火。大滚100°C沸水猛煮半小时，外层鸡胸早已达到85°C以上严重脱水如木屑，内部深处骨周才刚热。「三提三放」让冷热汤水充分置换进腹腔内外同步升温；随后调至几乎不翻泡的85~90°C微沸加盖焖浸，温和热传导使肉质极度嫩滑。",
+    "correct_method": "大锅水煮沸，提鸡颈三次浸入又提起控净腹腔冷水；正式浸入后立刻转最小火保持水面仅微颤，加盖浸18~20分钟，捞出投冰凉白开激脆鸡皮。",
+    "exceptions_and_limits": "家中给老人幼童或孕妇食用时，建议适当多焖5分钟确保骨髓附近无生血完全熟透。",
+    "related_ingredients": [
+      "三黄鸡",
+      "鸡胸肉",
+      "葱",
+      "姜"
+    ],
+    "related_recipes": [
+      "葱油白切鸡",
+      "凉拌手撕鸡丝"
+    ],
+    "source_reference": "《食物与厨艺·奶蛋肉鱼》家禽蛋白变性温度控制",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "为什么蒜末下锅爆炒容易发黑发苦？什么时候放蒜最香？",
+    "library_type": "cooking_science",
+    "one_line_conclusion": "大蒜含水量低且果糖链极其浓缩，高油温爆3秒即焦黑发苦，宜「温油慢煸」或「分两次下锅」。",
+    "comparison_media": [],
+    "scientific_principle": "大蒜瓣含水量低于60%（远低于洋葱的90%），而果糖与可溶性糖类浓度高出许多。热锅滚油下细蒜末水分瞬间蒸干，糖分立刻碳化变黑变苦。用温油慢煸或者入锅前淘洗一次表面黏液，就能稳定煸出迷人金蒜香。",
+    "correct_method": "爆炒青菜或肉菜：油五成热下大蒜瓣/蒜末煸出蒜香（微金黄即马上倒菜降温）；做金银蒜蒸菜或炒油麦菜：一半先炸成金蒜，一半关火前当生银蒜放入，兼具焦香与辛香。",
+    "exceptions_and_limits": "炖煮黄花鱼或红烧肉可用整粒拍蒜，耐煮不易糊且越炖越绵甜。",
+    "related_ingredients": [
+      "蒜",
+      "食用油",
+      "油麦菜",
+      "鲜虾"
+    ],
+    "related_recipes": [
+      "蒜蓉粉丝蒸鲜虾",
+      "蒜蓉清炒油麦菜",
+      "家烧黄花鱼"
+    ],
+    "source_reference": "《食物与厨艺·蔬果香料谷物》第2章 洋葱家族：洋葱、蒜、韭葱",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "为什么香菇和鸡肉搭配在一起会格外的鲜？",
+    "library_type": "pairing_science",
+    "one_line_conclusion": "香菇富含鸟苷酸，鸡肉富含谷氨酸与肌苷酸，两者相遇会发生鲜味「1+1>5」的味觉倍增协同。",
+    "comparison_media": [],
+    "scientific_principle": "人类鲜味受体具有神奇的增效机制：氨基酸类鲜味（谷氨酸）与核苷酸类鲜味（肌苷酸、鸟苷酸）只要以一定比例共存，舌尖鲜味神经元信号会被几何级放大好几倍。鲜鸡肉（尤其慢炖溶出的游离氨基酸与肌苷酸）遇到富含鸟苷酸的香菇（尤其是干香菇泡发酶促生成的香菇香精），无需一粒味精也能鲜透骨髓。",
+    "correct_method": "炖鸡汤或做香菇滑鸡时，若用干香菇请用40°C温水泡发1~2小时，泡完沉淀底部泥沙，把上层极鲜香的泡香菇水一并倒进锅里同焖同炖。",
+    "exceptions_and_limits": "鲜香菇虽鸟苷酸略低于干香菇，但先用少油炒软浓缩水分后再焖鸡，鲜度依然极强。",
+    "related_ingredients": [
+      "香菇",
+      "三黄鸡",
+      "鸡腿肉"
+    ],
+    "related_recipes": [
+      "香菇老母鸡/三黄鸡炖汤",
+      "香菇滑鸡煲",
+      "黄焖鸡"
+    ],
+    "source_reference": "《食物与厨艺·蔬果香料谷物》第2章 菇蕈类的独有风味；鲜味协同化学",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "为什么西红柿配鸡蛋、牛腩总是吃不腻？",
+    "library_type": "pairing_science",
+    "one_line_conclusion": "番茄外果壁富含谷氨酸鲜味与糖分，浆汁富含柠檬酸解腻，油脂还能把脂溶性番茄红素变成亮红浓汤。",
+    "comparison_media": [],
+    "scientific_principle": "番茄固态物质中2/3为糖分与有机酸，另带天然鲜味氨基酸。炖牛腩时其酸质和芳香酯能瞬间冲刷掉厚重牛油胶质的饱腻感；而番茄红素属于亲油性色素，单独水煮溶不出颜色和风味，遇上炒蛋热油或牛腩脂肪立刻变成油润诱人的红汤。",
+    "correct_method": "做番茄蛋汤或番茄牛腩不要急着去籽挖空浆汁（全丢掉就失去一半酸鲜灵魂）；先将一半切碎番茄用底油炒烂出沙，另一半出锅前10分钟再放留住清新鲜果块。",
+    "exceptions_and_limits": "非应季番茄甜度偏低时，补半茶匙白糖即可完美平衡整体糖酸比。",
+    "related_ingredients": [
+      "西红柿",
+      "鸡蛋",
+      "牛腩",
+      "食用油"
+    ],
+    "related_recipes": [
+      "西红柿炒鸡蛋",
+      "番茄炖牛腩",
+      "番茄豆腐蛋汤"
+    ],
+    "source_reference": "《食物与厨艺·蔬果香料谷物》第2章 番茄的构造和风味",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "为什么生姜加料酒是去腥黄金双保险？",
+    "library_type": "pairing_science",
+    "one_line_conclusion": "料酒乙醇在78°C沸腾共沸把鱼肉挥发腥胺带出锅外，姜辣素则温和中和残留脂肪异味。",
+    "comparison_media": [],
+    "scientific_principle": "鱼虾肉类变鲜过程中会产生带有刺鼻腥臭的三甲胺等碱性小分子和脂氧化醛类。料酒主要成分乙醇不仅能溶解这些脂溶性异味分子，且沸点（78°C）低于水，加热敞口烹调时随乙醇蒸气一并蒸发带走腥味；而生姜姜辣素与挥发油则覆盖残留腥感。",
+    "correct_method": "爆炒肉丝或焖鱼烹入料酒时务必开大火且敞开锅盖10秒让酒精蒸气带腥气散走；煮肉汤或蒸鱼在冷水/常温先抹上拍碎姜片与料酒。",
+    "exceptions_and_limits": "凉拌菜绝不可生倒料酒（酒精不挥发反而留下怪酒臭），改用米醋/柠檬汁配姜末。",
+    "related_ingredients": [
+      "姜",
+      "料酒",
+      "鲈鱼",
+      "五花肉"
+    ],
+    "related_recipes": [
+      "清蒸鲈鱼",
+      "红烧带鱼",
+      "回锅肉"
+    ],
+    "source_reference": "中餐基础调味去腥化学机制",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "为什么白萝卜配羊肉被称为千古去膻绝配？",
+    "library_type": "pairing_science",
+    "one_line_conclusion": "羊肉膻味来源于脂肪中的支链脂肪酸，白萝卜的芥子油挥发物与多水孔腔在炖煮中吸脂除膻、吊出清甜。",
+    "comparison_media": [],
+    "scientific_principle": "羊肉特殊膻香主要来自羊脂中的支链脂肪酸与百里酚类化合物。白萝卜含水量达92%且富含含硫辛辣苷类，炖煮时随着萝卜水汽蒸腾挥发带走部分膻味气体，多孔细胞同时吸收多余羊油让汤汁变得爽朗甜润。",
+    "correct_method": "白萝卜削去稍厚外皮切大块后，可先冷水下锅单独煮5分钟倒掉辣味水，再在羊肉炖至八成软烂时入锅同炖20分钟。",
+    "exceptions_and_limits": "清炖羊汤千万遵循「羊不料」，只需用花椒、葱、姜、白胡椒，不要加八角桂皮。",
+    "related_ingredients": [
+      "白萝卜",
+      "羊肉",
+      "花椒",
+      "白胡椒"
+    ],
+    "related_recipes": [
+      "白萝卜炖羊肉",
+      "白萝卜羊肉汤（清炖汤品）"
+    ],
+    "source_reference": "《食物与厨艺·奶蛋肉鱼》第3章 羊肉风味物质来源",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "为什么中餐讲究「酸甜一点糖+生抽」就能大幅提鲜？",
+    "library_type": "pairing_science",
+    "one_line_conclusion": "极少白糖（半茶匙）能柔化食盐尖锐咸刺感，并与生抽呈味氨基酸产生圆润饱满鲜甜回甘。",
+    "comparison_media": [],
+    "scientific_principle": "在味觉感知中，咸味、甜味、鲜味存在交叉调和效应。纯粹食盐和浓生抽容易呈现单一锋利咸苦感，捏入微量蔗糖并不让人尝出「甜」，却能瞬间抹平棱角，激发大豆酿造谷氨酸的浓郁鲜美质感，即老厨师说的「要想鲜，加点糖」。",
+    "correct_method": "炒西红柿、炒青菜、做红烧汁或调凉拌汁时，在生抽基础上习惯性加入约1/4~1茶匙白糖搅匀即可。",
+    "exceptions_and_limits": "需严格控糖人群或纯粹清汤菜可省略，改用胡萝卜、玉米、洋葱等甜味食材吊鲜。",
+    "related_ingredients": [
+      "白糖",
+      "生抽",
+      "陈醋",
+      "盐"
+    ],
+    "related_recipes": [
+      "清炒藕片",
+      "经典红烧肉",
+      "拍黄瓜"
+    ],
+    "source_reference": "《食物与厨艺》味觉平衡与鲜味感知",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "为什么澥芝麻酱一定要先放香油再分次加温水，不能直接倒大碗水？",
+    "library_type": "pairing_science",
+    "one_line_conclusion": "纯芝麻酱不含水分全靠油脂包裹粉粒，一次猛倒大水会使粉粒局部抱死结块，少量多次加温水才能形成丝滑乳浊液。",
+    "comparison_media": [],
+    "scientific_principle": "纯芝麻酱是将炒熟芝麻磨碎成油包微粒的浓稠悬浮体。突然倒进半碗冷水会引发局部碳水与蛋白质粒子疯狂吸水膨胀糊化成死坨，油脂反而浮到表面发生油水彻底分离。先用香油润滑，再分3~4次每次只添1勺温水同向搅匀，才能顺利完成「油包水→水包油」乳化相转化。",
+    "correct_method": "碗里舀入纯芝麻酱，先加少许香油拌匀变稀，接着分3~4次每次仅倒1瓷勺温水顺同一方向搅拌：每次都会先越搅越干成泥团，继续加下一勺水直到第3~4次忽然豁然开朗变得像浓酸奶般顺滑，最后再倒生抽陈醋。",
+    "exceptions_and_limits": "如一次不小心多放水了，可用小火或继续顺向高速多搅拌一会促使其重新乳化。",
+    "related_ingredients": [
+      "芝麻酱",
+      "香油",
+      "面条",
+      "黄瓜"
+    ],
+    "related_recipes": [
+      "香浓麻酱拌面",
+      "麻酱拌脆莴笋丝",
+      "凉拌手撕鸡丝"
+    ],
+    "source_reference": "《食物与厨艺·面食酱料甜点饮料》坚果酱油水乳化机制",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "为什么清蒸鱼出锅后一定要先倒掉蒸鱼汤再淋热油和豉油？",
+    "library_type": "pairing_science",
+    "one_line_conclusion": "鱼肉蒸出的浑浊汁液汇集了大量水溶性三甲胺腥味物，倒掉换新鲜葱姜丝并用滚油激香豉油才能鲜香无腥。",
+    "comparison_media": [],
+    "scientific_principle": "蒸制过程中鱼血水、黏液与挥发不完全的腥胺会随冷凝水汇集到鱼盘底部。若不倒掉这摊浑浊腥汤直接淋生抽，整条鱼浸泡在鱼腥水里怎么吃都腥。换上鲜细葱丝淋上180°C热油，瞬间萃取出香葱脂溶性芳香醚覆盖在洁白蒜瓣肉上，再盘边淋酱油才纯正鲜甜。",
+    "correct_method": "鱼盘蒸好取出后立即倾倒出全部浑水与垫底老葱姜，在鱼背铺新鲜切好的葱姜细丝，用小锅烧热2勺植物油浇在葱丝上听滋啦声，最后沿盘边淋生抽兑的豉油。",
+    "exceptions_and_limits": "不要把生抽直接往热鱼身上和滚油前浇，会冲走葱花并显得死咸。",
+    "related_ingredients": [
+      "鲈鱼",
+      "黄花鱼",
+      "葱",
+      "生抽"
+    ],
+    "related_recipes": [
+      "清蒸鲈鱼",
+      "清蒸黄花鱼"
+    ],
+    "source_reference": "粤菜清蒸水产标准工艺原理",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "为什么洋葱大葱经过慢炒后会从辛辣变成肉一样的甘甜？",
+    "library_type": "pairing_science",
+    "one_line_conclusion": "葱属植物储藏了大量果糖链而非淀粉，受热使催泪酶失活去辣，并让果糖裂解产生浓郁肉香甜基。",
+    "comparison_media": [],
+    "scientific_principle": "不同于土豆贮藏淀粉，洋葱与大葱把能量储备为可溶性果糖链。切开时细胞释放的辣味含硫化合物在受热后酶失活停止生成，并热重排成带有肉汤和坚果甜香的二硫/三硫衍生物，同时果糖发生分解褐变带来醇厚甘甜。",
+    "correct_method": "炒洋葱牛肉、做红烧肉酱底或熬葱油时，先中小火耐心翻炒洋葱或葱白至呈现半透明微金黄（约3~5分钟），天然甜香充分散发后再下肉或其他主料。",
+    "exceptions_and_limits": "如果做生拌洋葱丝配凉菜，切好后请先用冰水冲洗几分钟带走表面游离刺激硫化物。",
+    "related_ingredients": [
+      "洋葱",
+      "葱",
+      "牛肉",
+      "面条"
+    ],
+    "related_recipes": [
+      "洋葱黑椒牛肉粒",
+      "上海葱油拌面",
+      "洋葱炒鸡蛋"
+    ],
+    "source_reference": "《食物与厨艺·蔬果香料谷物》第2章 洋葱家族风味转化",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "实验对比：冷水蒸蛋 vs 40°C温水蒸蛋，成品到底差在哪？",
+    "library_type": "kitchen_lab",
+    "one_line_conclusion": "温水与蛋液比热更接近且溶氧更少，蒸熟耗时缩短约2分钟，切面零气泡如布丁般细腻。",
+    "comparison_media": [],
+    "scientific_principle": "冷水直接打入蛋液含有较高溶解氧，入蒸锅后自下而上升温慢，底部先凝固而顶层未凝时，冷水释放微气泡上浮就容易在表层和底部分层留下小针孔；沸水直冲则会瞬间烫出蛋花絮。40°C左右不烫手的温水既大幅减少溶解气体又不烫熟蛋液。",
+    "correct_method": "实操对照：取同样3颗蛋分两碗，A碗加1.5倍凉自来水，B碗加1.5倍40°C温水过筛去泡，同锅加盖中小火蒸10分钟。B碗表面像镜面一样平滑，切开无任何蜂窝。",
+    "exceptions_and_limits": "温水手感不烫（35~45°C）即可，绝对不可用超过60°C热水冲蛋。",
+    "related_ingredients": [
+      "鸡蛋",
+      "盐",
+      "香油"
+    ],
+    "related_recipes": [
+      "镜面蒸鸡蛋羹",
+      "蛤蜊蒸蛋"
+    ],
+    "source_reference": "科学食研室厨房实测对照（2026）",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "实验对比：腌肉加淀粉水 vs 加蛋清淀粉，哪种炒出来更嫩滑？",
+    "library_type": "kitchen_lab",
+    "one_line_conclusion": "猪里脊、牛肉片首选「分次打水+纯淀粉封油」最水嫩；鸡胸肉丁首选「半个蛋清+淀粉」更蓬松滑弹。",
+    "comparison_media": [],
+    "scientific_principle": "蛋清主要提供外包柔性凝胶蛋白壳，但蛋清本身含水释放少；猪里脊与牛里脊肌纤维内部吸水潜力巨大，先分2~3次打入15%肉重的清水或葱姜水让肌蛋白充分膨胀饱水，再扑淀粉封油，炒熟后咬下去里面真的在飙汁。",
+    "correct_method": "对比测试：牛肉片先打3勺清水抓到黏手吸干，再加淀粉封油；鸡胸丁抓入半个蛋清与淀粉。滑炒至刚变白立刻捞出，牛肉片汁水最饱满，鸡胸肉丁最嫩滑不散。",
+    "exceptions_and_limits": "下锅前必须加一勺食用油封层搅拌，否则纯淀粉肉丝下油锅立刻粘成一坨。",
+    "related_ingredients": [
+      "猪里脊",
+      "牛肉",
+      "鸡胸肉",
+      "鸡蛋",
+      "淀粉"
+    ],
+    "related_recipes": [
+      "青椒炒牛肉丝",
+      "宫保鸡丁",
+      "青椒肉丝"
+    ],
+    "source_reference": "科学食研室厨房实测对照（2026）",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "实验对比：茄子直接炒 vs 盐杀水 vs 先蒸再炒，吸油量相差多少？",
+    "library_type": "kitchen_lab",
+    "one_line_conclusion": "生茄子直接炒吸油量高达每100克吸油30克以上；先蒸熟或盐杀水挤干可把用油量直接省下70%以上。",
+    "comparison_media": [],
+    "scientific_principle": "生茄肉类似满布微孔的干海绵，冷温油渗入空气间隙吸得干干净净，等到完全焖软塌陷时部分废油又被挤回盘底显得极其油腻。用盐杀水挤出细胞水分并压扁气室，或者先用蒸汽蒸软赶走空气，海绵不再吸水吸油。",
+    "correct_method": "家庭少油实测推荐「盐杀水法」或「水蒸法」：切条撒1茶匙盐腌10分钟挤净黑水再炒，仅需1.5瓷勺油即可炒出餐馆软嫩口感。",
+    "exceptions_and_limits": "如果做地三鲜追求表皮略脆质感，可将茄块微润水后裹一层薄干淀粉半煎，吸油量同样极低。",
+    "related_ingredients": [
+      "茄子",
+      "食用油",
+      "盐",
+      "淀粉"
+    ],
+    "related_recipes": [
+      "鱼香茄子（纯素版）",
+      "鱼香肉末烧茄子",
+      "地三鲜"
+    ],
+    "source_reference": "《食物与厨艺·蔬果香料谷物》茄子海绵细胞构造实测",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "实验对比：煎蛋与水煮蛋用最新鲜鸡蛋 vs 放了5天的鸡蛋，结果完全相反！",
+    "library_type": "kitchen_lab",
+    "one_line_conclusion": "做荷包蛋/水波蛋要用刚买极新鲜鸡蛋（蛋白浓不散）；做白煮蛋剥壳反而放了几天的鸡蛋极好剥！",
+    "comparison_media": [],
+    "scientific_principle": "刚产下的新鲜鸡蛋蛋白酸碱度偏微酸（约pH 7.6），浓蛋白紧致呈果冻状，打入锅中能稳稳托住蛋黄不散成平底蛋。但低pH也让蛋白紧粘蛋壳内膜极难剥壳；冷藏几天后二氧化碳逸出使蛋白升至碱性（pH 9.2），蛋白粘着力骤降，煮完一碰即整片脱壳。",
+    "correct_method": "需要完美剥壳的白煮蛋或卤鹌鹑蛋选冷藏放过3~7天的蛋，煮好立刻丢冰冷水里降温再剥；煎太阳蛋和做鸡蛋羹则用当日最新鲜鸡蛋。",
+    "exceptions_and_limits": "太新鲜的蛋若急着水煮，在1升水里加半茶匙小苏打调微碱也能改善剥壳。",
+    "related_ingredients": [
+      "鸡蛋",
+      "鹌鹑蛋"
+    ],
+    "related_recipes": [
+      "经典红烧肉",
+      "黄金蛋炒饭",
+      "镜面蒸鸡蛋羹"
+    ],
+    "source_reference": "《食物与厨艺·奶蛋肉鱼》第2章 新鲜度与水煮蛋剥壳难易研究",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "实验对比：冷油下锅炸花生 vs 热油炸花生，酥脆度天差地别",
+    "library_type": "kitchen_lab",
+    "one_line_conclusion": "花生必须「冷锅冷油下锅」小火慢煸，见微红略带一丁点软意就捞出放凉，才会内外酥透绝不发苦。",
+    "comparison_media": [],
+    "scientific_principle": "热油炸花生表面红衣含薄糖衣与油脂几秒就会碳化黑焦，而核心水分还根本没逼干，结果外焦苦里返潮发皮。冷油缓慢升温使热力均匀透入花生豆心逐一排干水汽，且刚捞出时余温极高还会继续熟化1分钟。",
+    "correct_method": "干爽生花生米直接倒进冷锅冷油，开中小火不停翻铲约4~5分钟听见连续轻微噼啪爆响、尝一颗中心刚脆略带软意立刻关火捞出，平摊晾凉变透脆。",
+    "exceptions_and_limits": "做老醋花生务必等炸花生和熬好的老醋糖汁双双彻底晾凉，在上桌前再拌匀。",
+    "related_ingredients": [
+      "花生",
+      "食用油",
+      "陈醋"
+    ],
+    "related_recipes": [
+      "老醋花生",
+      "宫保鸡丁",
+      "拍黄瓜"
+    ],
+    "source_reference": "科学食研室厨房实测对照（2026）",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "实验对比：普通冷水和面 vs 半烫面葱油饼，放凉2小时后口感对比",
+    "library_type": "kitchen_lab",
+    "one_line_conclusion": "全冷水和面放凉后硬韧像牛皮；用80°C热水先烫一半面粉做成「半烫面」，凉了依然软弹。",
+    "comparison_media": [],
+    "scientific_principle": "小麦面粉遇冷水和面会形成高弹性紧密面筋网络，做饺子劲道耐煮，但烙饼放凉后淀粉老化回生加紧绷面筋就会咬不动。80°C热水先烫熟一半面粉使其淀粉提前糊化并使蛋白变性失去起筋能力，再掺入一半冷水面既保可塑性又极其松软。",
+    "correct_method": "250克面粉分两半：一半先浇约80ml 80°C热水拌成烫面絮，另一半浇约75ml冷水拌成絮，略凉后合揉在一起醒20分钟，包油酥葱花烙饼。",
+    "exceptions_and_limits": "水饺与手擀汤面仍需纯冷水和面以保证耐煮筋道不破皮。",
+    "related_ingredients": [
+      "面粉",
+      "葱",
+      "食用油"
+    ],
+    "related_recipes": [
+      "烫面葱油煎饼",
+      "韭菜鸡蛋水饺"
+    ],
+    "source_reference": "《食物与厨艺·面食酱料甜点饮料》第1章 面筋与淀粉糊化机制",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "为什么土豆切丝后必须泡水洗一洗再炒？",
+    "library_type": "ingredient_science",
+    "one_line_conclusion": "切丝会切断无数细胞释放出大量游离淀粉，不洗掉直接下锅极易糊化粘锅成一团糊。",
+    "comparison_media": [],
+    "scientific_principle": "土豆块茎干物质绝大部分是紧密填充在细胞内的淀粉颗粒。刀切过程会切破表层细胞，渗出的游离淀粉一遇到炒锅热油和少量水汽立刻在60°C左右发生糊化产生极强黏性。用清水洗净表面游离淀粉，留下的完整细胞便能清脆不粘锅。",
+    "correct_method": "土豆切丝后立刻放入冷水盆淘洗两遍至水变清澈，滴入半勺白米醋再泡2分钟捞出控干下锅快炒。",
+    "exceptions_and_limits": "做炖菜（如土豆炖牛腩）或土豆泥时不要泡洗，反而需要保留淀粉自然增稠浓汤。",
+    "related_ingredients": [
+      "土豆",
+      "米醋",
+      "青椒"
+    ],
+    "related_recipes": [
+      "酸辣土豆丝",
+      "清炒土豆片配青椒"
+    ],
+    "source_reference": "《食物与厨艺·蔬果香料谷物》第2章 土豆淀粉糊化特点",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "为什么嫩豆腐一下锅炒就碎？开水加盐焯一下有多管用？",
+    "library_type": "ingredient_science",
+    "one_line_conclusion": "淡盐微沸水焯2分钟能让大豆蛋白凝胶微微收缩脱水变紧实，既去豆腥味又抗翻炒不易碎。",
+    "comparison_media": [],
+    "scientific_principle": "内酯/石膏嫩豆腐含水量高达85%以上，蛋白网极脆弱。放入加了一勺盐的微沸水轻煮2分钟，轻微渗透压与热量促使蛋白网排出部分游离水而收紧增强弹性，并洗掉部分豆腥与石膏微苦。",
+    "correct_method": "嫩豆腐切2厘米方丁，直接放进加了1茶匙盐的微沸热水中轻煮2分钟用漏勺捞出沥水，烧制时用锅铲背面轻推或端锅晃动。",
+    "exceptions_and_limits": "切忌滚水猛沸把豆腐煮出蜂窝孔；若做肉末蒸嫩豆腐可直接切片清蒸。",
+    "related_ingredients": [
+      "嫩豆腐",
+      "盐",
+      "猪肉末"
+    ],
+    "related_recipes": [
+      "麻婆豆腐",
+      "肉末蒸嫩豆腐",
+      "番茄豆腐蛋汤"
+    ],
+    "source_reference": "《食物与厨艺·蔬果香料谷物》第5章 豆腐凝结与脱水原理",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "为什么老豆腐炖得越久越好，而嫩豆腐不能久炖？",
+    "library_type": "ingredient_science",
+    "one_line_conclusion": "卤水老豆腐蛋白密度高且经过重压脱水孔隙大耐炖吸汤；内酯嫩豆腐含水90%久炖容易出水变蜂窝碎块。",
+    "comparison_media": [],
+    "scientific_principle": "老豆腐（北豆腐）采用盐卤点卤并经木板重压挤出大量黄浆水，形成致密粗壮蛋白骨架和微孔海绵感，经受煎炒或长期炖煮不易散且像海绵一样吸饱鱼汤和白菜肉汁。内酯豆腐则是整盒不排水直接凝结成脆弱水凝胶，只适合滑炒、做汤或清蒸。",
+    "correct_method": "红烧鱼、白菜炖粉条、香煎豆腐选用「老豆腐（北豆腐）」；麻婆豆腐、豆腐蛋花汤、凉拌皮蛋豆腐选用「嫩豆腐（内酯/南豆腐）」。",
+    "exceptions_and_limits": "老豆腐冷冻一夜做成冻豆腐后，冰晶撑开更多大孔，更是火锅和炖白菜绝配。",
+    "related_ingredients": [
+      "老豆腐",
+      "嫩豆腐",
+      "大白菜",
+      "草鱼"
+    ],
+    "related_recipes": [
+      "家常红烧老豆腐",
+      "红烧草鱼豆腐",
+      "麻婆豆腐"
+    ],
+    "source_reference": "《食物与厨艺·蔬果香料谷物》第5章 传统大豆制品分类",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "为什么切洋葱总是眼泪直流？怎样切最不辣眼睛？",
+    "library_type": "ingredient_science",
+    "one_line_conclusion": "冰水或冰箱提前冷藏洋葱30分钟大幅减缓催泪酶反应速率，并能软化干燥表皮更易剥皮。",
+    "comparison_media": [],
+    "scientific_principle": "切破洋葱细胞瞬间，平常隔离的酵素立刻把含硫前体分解成易挥发的催泪硫化物随空气飘入眼睛形成微量硫酸刺激神经末梢。低温能把催化酶活性速度压制到像乌龟爬一样慢，空气挥发能量也显著下降。",
+    "correct_method": "切洋葱前放入冰箱冷藏30~60分钟（或冷水中泡一会），用锋利薄刀一次爽利切开（钝刀挤压破坏更多细胞会喷出数倍催泪瓦斯）。",
+    "exceptions_and_limits": "切忌切开后长时间把生洋葱碎放室温晾着，挥发辣气会越聚越冲。",
+    "related_ingredients": [
+      "洋葱",
+      "牛肉"
+    ],
+    "related_recipes": [
+      "洋葱黑椒牛肉粒",
+      "洋葱炒鸡蛋"
+    ],
+    "source_reference": "《食物与厨艺·蔬果香料谷物》第2章 洋葱催泪机制",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "为什么白萝卜有辛辣刺鼻味，削皮和焯水有用吗？",
+    "library_type": "ingredient_science",
+    "one_line_conclusion": "萝卜辛辣物质多集中在靠近表皮的皮层，削去稍厚外皮再略焯水5分钟即可甜润去辣。",
+    "comparison_media": [],
+    "scientific_principle": "萝卜利用皮层附近聚集的芥子油苷防御地下害虫，咀嚼或切破时反应生成辛辣芥子油。该辛辣油大部分存在于外皮及皮下2~3毫米表层组织，且具有一定水溶性与热挥发性。",
+    "correct_method": "炖牛腩或炖羊汤前把白萝卜削去稍厚一层皮，切大块先冷水下锅煮沸5分钟捞出冲一下再投入肉汤同炖。",
+    "exceptions_and_limits": "如果做爽口腌萝卜条，直接切片撒盐杀水15分钟再挤去辛辣汁同样有效。",
+    "related_ingredients": [
+      "白萝卜",
+      "牛腩",
+      "羊肉"
+    ],
+    "related_recipes": [
+      "白萝卜清炖牛腩",
+      "白萝卜炖羊肉"
+    ],
+    "source_reference": "《食物与厨艺·蔬果香料谷物》第2章 十字花科根茎蔬菜",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "为什么鲜香菇买回来先晒一晒或用干香菇，香味比鲜香菇浓得多？",
+    "library_type": "ingredient_science",
+    "one_line_conclusion": "香菇标志性肉香分子「香菇香精」是在干燥损伤细胞后经温水复水时由酶促反应大量合成的。",
+    "comparison_media": [],
+    "scientific_principle": "新鲜采摘完整香菇其实香菇香精含量很低，甚至直接下锅煮会破坏酵素使产量更少。而经过自然干燥脱水（浓缩细胞成分）再以温水浸泡还原时，破坏了区室的酵素趁机与含硫氨基酸剧烈反应生成极高浓度香菇香精，同时氨基酸与糖褐变增添复杂醇香。",
+    "correct_method": "泡干香菇用40°C温水加少许白糖泡发1小时（泡香菇水千万别倒掉，沉淀底沙后做菜极鲜）；鲜香菇则无需久泡洗完现炒。",
+    "exceptions_and_limits": "泡干香菇千万别用100°C滚水直接泡，瞬间烫死产生香味的酵素并蒸散芳香分子。",
+    "related_ingredients": [
+      "香菇",
+      "鸡腿肉",
+      "腐竹"
+    ],
+    "related_recipes": [
+      "香菇滑鸡煲",
+      "红烧腐竹香菇",
+      "香菇老母鸡/三黄鸡炖汤"
+    ],
+    "source_reference": "《食物与厨艺·蔬果香料谷物》第2章 香菇干燥与泡发香精生成",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "为什么山药去皮总是弄得双手发痒红肿？怎么处理最安全？",
+    "library_type": "ingredient_science",
+    "one_line_conclusion": "山药黏液含大量针状草酸钙结晶与植物碱刺痛皮肤，削皮戴一次性手套（或先整根蒸熟再剥皮）即可零刺激。",
+    "comparison_media": [],
+    "scientific_principle": "山药皮下粘稠汁液里悬浮着肉眼看不见的大量针状草酸钙结晶与皂角素植物碱。徒手去皮时摩擦压迫使针晶刺入表皮毛孔引起局部过敏刺痒；而高温加热或稀醋冲洗能使蛋白质与生物碱迅速破坏分解。",
+    "correct_method": "最省事预防：全程戴好一次性食品手套或套保鲜袋去皮切块；如果已经不小心弄痒手，立刻涂抹少量白醋/米醋或在火炉旁（温水+盐搓洗）温和加热片刻即可明显缓解。",
+    "exceptions_and_limits": "做山药泥或蒸山药可直接带皮洗净切段蒸熟后徒手轻轻松松撕掉外皮，完全不痒。",
+    "related_ingredients": [
+      "山药",
+      "米醋",
+      "木耳"
+    ],
+    "related_recipes": [
+      "山药炒木耳胡萝卜",
+      "山药木耳炒肉片",
+      "山药玉米鸡肉汤或排骨汤"
+    ],
+    "source_reference": "常见植物抗营养黏液成分与家庭厨房防护",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "为什么刚买的青香蕉吃着发涩，而长黑芝麻点的香蕉反而最甜？",
+    "library_type": "ingredient_science",
+    "one_line_conclusion": "未熟青香蕉里绝大部分是生淀粉和单宁涩味，在后熟过程淀粉被彻底转化为蔗糖与果糖香甜翻倍。",
+    "comparison_media": [],
+    "scientific_principle": "香蕉在树上未熟透时储存了超过20%的淀粉。采摘后香蕉自身产生植物激素乙烯，促使淀粉酶大规模工作把生涩无甜味的淀粉彻底水解成可溶性单糖、双糖（糖度可达18%以上），并生成独特乙酸异戊酯香蕉香，皮面黑芝麻点正代表糖化高峰。",
+    "correct_method": "买回偏青硬香蕉放通风常温处待熟，如果想快速变甜可与一只熟苹果同放入纸袋封口过夜；熟透长斑（只要内部果肉洁白没腐烂）最适合直接捣泥做零糖燕麦香蕉蛋饼。",
+    "exceptions_and_limits": "香蕉绝对不能放冰箱冷藏，低于12°C表皮细胞冻伤变黑且淀粉彻底停止糖化转化。",
+    "related_ingredients": [
+      "香蕉",
+      "苹果",
+      "燕麦"
+    ],
+    "related_recipes": [
+      "香蕉牛奶燕麦蛋饼"
+    ],
+    "source_reference": "《食物与厨艺·蔬果香料谷物》第3章 热带水果后熟与乙烯作用",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "炒菜到底什么时候放盐？一上锅放还是出锅放？",
+    "library_type": "kitchen_myth",
+    "one_line_conclusion": "青菜炒制和清炖肉汤应「出锅前放盐」，腌肉、杀水与煎鱼前必须「提前放盐」。",
+    "comparison_media": [],
+    "scientific_principle": "并不是所有菜都只能最后放盐。炒叶菜（白菜、生菜、油麦菜）如果刚下锅就放盐，高浓度盐液瞬间通过渗透压抽干细胞水分造成整盘水汪汪且变软变老；肉汤早放盐同样会令蛋白质紧缩妨碍风味溶出。相反，炒肉丝前加盐上浆能提升肌原纤维保水力，煎鱼抹盐也能让表皮更紧。",
+    "correct_method": "记忆口诀：快炒蔬菜出锅前10秒撒盐；炖肉煲汤关火前5分钟放盐；肉丝上浆、煎鱼排、茄子苦瓜杀水则提前用盐。",
+    "exceptions_and_limits": "如果使用了较多生抽、蚝油、豆瓣酱、腊肠、咸蛋黄等高盐配料，炒菜最后务必少放甚至免放盐。",
+    "related_ingredients": [
+      "盐",
+      "生菜",
+      "油麦菜",
+      "猪里脊"
+    ],
+    "related_recipes": [
+      "蒜蓉清炒油麦菜",
+      "玉米胡萝卜排骨汤",
+      "青椒肉丝"
+    ],
+    "source_reference": "中餐渗透压与蛋白质保水烹饪原理",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "味精和鸡精真的「加热会致癌」吗？能不能放心吃？",
+    "library_type": "kitchen_myth",
+    "one_line_conclusion": "味精本质是玉米淀粉发酵出的天然谷氨酸钠，正常家庭炒菜烧汤温度（100~150°C）安全可靠，并非致癌物。",
+    "comparison_media": [],
+    "scientific_principle": "味精主要成分谷氨酸钠广泛天然存在于西红柿、香菇、紫菜、海带与母乳中。所谓加热变毒谣言指极干燥高温超过120°C长期干烧生成极微量的焦谷氨酸钠——后者并不致癌，只是失去了鲜味而已。唯一需留意的是味精和鸡精含钠，计入每日限盐总量即可。",
+    "correct_method": "想保留最大鲜度可在临关火或汤微微降温（70~90°C）时加入；若追求零添加，多用香菇、西红柿、紫菜、蛤蜊或洋葱等天然鲜味食材一样鲜美。",
+    "exceptions_and_limits": "高血压人群与1岁以下婴幼儿辅食应减少各种含钠调味品（包括鸡精、味精、生抽、蚝油）。",
+    "related_ingredients": [
+      "西红柿",
+      "香菇",
+      "紫菜",
+      "盐"
+    ],
+    "related_recipes": [
+      "番茄豆腐蛋汤",
+      "紫菜蛋花汤"
+    ],
+    "source_reference": "《食物与厨艺·蔬果香料谷物》140页 麸胺酸钠毒性评估；WHO JECFA 食品安全评估",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "用铁锅炒菜真的能给全家人有效「补铁」吗？",
+    "library_type": "kitchen_myth",
+    "one_line_conclusion": "铁锅溶出的微末是极难被人体吸收的「非血红素无机铁」，补铁效果微乎其微，不可代替红肉与动物血。",
+    "comparison_media": [],
+    "scientific_principle": "炒酸味番茄菜时铁锅确实会微量溶出铁锈或二价/三价铁离子，但无机铁在肠道内的生物吸收利用率往往不足3%~5%，远远不如牛肉、猪肉、猪肝等富含「血红素铁」（吸收率15%~35%）的动物性食物可靠。用铁锅炖莲藕还会让单宁把菜染黑。",
+    "correct_method": "铁锅最大优势是导热快蓄热好适合爆炒出「镬气」；科学补铁应靠日常均衡吃牛肉、猪瘦肉并搭配富含维C的青椒、西红柿促进吸收。",
+    "exceptions_and_limits": "炖煮酸汤番茄或富含单宁的莲藕菜，建议改用不锈钢锅或陶瓷砂锅防溶铁变黑及金属味。",
+    "related_ingredients": [
+      "牛肉",
+      "猪里脊",
+      "莲藕",
+      "西红柿"
+    ],
+    "related_recipes": [
+      "莲藕排骨汤",
+      "番茄炖牛腩",
+      "清炒藕片"
+    ],
+    "source_reference": "中国营养学会膳食铁吸收机制科普",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "「喝骨头汤能大力补钙」？一碗白骨头汤里到底有多少钙？",
+    "library_type": "kitchen_myth",
+    "one_line_conclusion": "骨头里的钙极其稳定难溶于水，熬一锅奶白骨头汤钙含量还不如一口纯牛奶的十分之一，汤白主要是脂肪乳化。",
+    "comparison_media": [],
+    "scientific_principle": "骨骼中的钙主要以极难溶解的羟磷灰石晶体牢牢锁住，即使高压锅炖煮2小时加点醋，溶进汤里的游离钙微乎其微（每100毫升往往只有2~4毫克左右，远低于牛奶的100毫克以上）。看似营养浓厚的「奶白汤」其实是骨髓油脂被滚水乳化后的乳浊液。",
+    "correct_method": "骨头汤好喝在于溶出的胶原明胶与鲜味氨基酸，喝汤时注意撇掉表面过厚浮油；真正补钙请常喝牛奶、吃老豆腐（石膏/卤水豆腐含钙极高）和焯水绿叶菜。",
+    "exceptions_and_limits": "高血脂或痛风人群不宜频繁大量饮用长时间熬煮的浓肥肉骨汤。",
+    "related_ingredients": [
+      "猪排骨",
+      "牛奶",
+      "老豆腐",
+      "菠菜"
+    ],
+    "related_recipes": [
+      "玉米胡萝卜排骨汤",
+      "家常红烧老豆腐",
+      "牛奶滑炒蛋"
+    ],
+    "source_reference": "中国疾控中心营养与健康所骨汤钙含量测定",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "「鸡蛋清和豆腐/豆浆不能一起吃」？老一辈的饮食禁忌靠谱吗？",
+    "library_type": "kitchen_myth",
+    "one_line_conclusion": "完全是无科学依据的误传！做豆腐必须先煮沸点卤，豆浆中的抗胰蛋白酶早已熟化失活，豆腐配鸡蛋营养加倍。",
+    "comparison_media": [],
+    "scientific_principle": "传言源于生大豆中含有胰蛋白酶抑制剂，理论上会影响蛋白质消化。但无论是市售嫩豆腐、老豆腐，还是家用煮熟豆浆，在制作中都经过了长时间接近100°C的充分煮沸加热，抗营养因子早就被破坏殆尽。鸡蛋配豆腐是极其优质的植物+动物蛋白互补搭配。",
+    "correct_method": "放心享用番茄豆腐蛋汤、虾仁嫩豆腐蒸蛋、脆皮煎老豆腐蘸蛋液等经典美味，前提是使用熟透豆制品并彻底煮熟鸡蛋。",
+    "exceptions_and_limits": "自制生豆浆必须彻底煮沸再滚煮3~5分钟防「假沸」中毒。",
+    "related_ingredients": [
+      "鸡蛋",
+      "嫩豆腐",
+      "老豆腐"
+    ],
+    "related_recipes": [
+      "番茄豆腐蛋汤",
+      "葱香煎焖老豆腐或脆皮豆腐",
+      "干贝或海鲜紫菜豆腐虾仁汤"
+    ],
+    "source_reference": "《食物与厨艺·蔬果香料谷物》大豆抗营养物热失活机制；中国营养学会食物相克辟谣",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "「肉馅或鸡肉放冰箱冷冻就不会坏，冻两年也能吃」？",
+    "library_type": "kitchen_myth",
+    "one_line_conclusion": "-18°C冷冻只能让微生物休眠而不是彻底杀死，长期冷冻脂肪会氧化哈喇、水分流失冻伤发柴，肉馅建议1~2个月内吃完。",
+    "comparison_media": [],
+    "scientific_principle": "低温休眠不能消灭已经存在的部分耐冷菌或酶活性；长期冷冻过程中冰晶缓慢重结晶不断刺破肌肉纤维细胞壁并抽出水分，造成表面灰白干瘪的「冷冻灼伤（冻伤）」，脂肪也会慢慢氧化产生难闻油耗味。",
+    "correct_method": "肉类买回立即按单餐用量分小包排尽空气密封冷冻并贴日期标签，肉馅建议1个月左右、整块肉类尽量3个月内吃完；食用前提前转至冷藏室慢解冻。",
+    "exceptions_and_limits": "最危险做法是整大块肉反复化冻切一角再塞回冷冻，不仅细菌呈指数暴增且肉质彻底变柴。",
+    "related_ingredients": [
+      "猪肉末",
+      "牛肉",
+      "鸡胸肉",
+      "五花肉"
+    ],
+    "related_recipes": [
+      "猪肉大白菜水饺",
+      "经典红烧肉"
+    ],
+    "source_reference": "《食物与厨艺·奶蛋肉鱼》低温冻伤与脂质氧化",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "为什么大家都说「红糖补血」「黑芝麻乌发」，吃之前要了解什么？",
+    "library_type": "kitchen_myth",
+    "one_line_conclusion": "红糖95%以上是蔗糖，含铁量极微且吸收差，实际功效是补充热量糖分而非真正治疗贫血。",
+    "comparison_media": [],
+    "scientific_principle": "红糖只是甘蔗榨汁未彻底精炼脱色的蔗糖结晶，铁含量约每100克仅有2毫克且为难吸收的非血红素植物铁。喝红糖水觉得暖和舒服主要是温热水和快速升高血糖带来的能量舒缓感，和白糖本质区别不大。",
+    "correct_method": "把红糖或冰糖当成风味甜味剂适量享用；如果真有缺铁性贫血困扰，应靠牛肉、猪瘦肉及专业医疗指导补充。",
+    "exceptions_and_limits": "控糖人群和糖尿病患者不可将红糖作为日常养生饮品大量饮用。",
+    "related_ingredients": [
+      "白糖",
+      "冰糖",
+      "牛肉",
+      "红枣"
+    ],
+    "related_recipes": [
+      "雪梨银耳红枣甜汤",
+      "番茄炖牛腩"
+    ],
+    "source_reference": "《食物与厨艺·面食酱料甜点饮料》糖类精制与营养成分",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "「蚝油直接放在灶台旁边就行」，用完不放冰箱真的会坏吗？",
+    "library_type": "kitchen_myth",
+    "one_line_conclusion": "会发霉长毛！蚝油富含蛋白质与营养成分，只要开封就必须放进冰箱冷藏（0~4°C）。",
+    "comparison_media": [],
+    "scientific_principle": "许多人看到瓶装调味品以为像生抽陈醋高盐高酸一样常温免冷藏。但实际绝大多数蚝油含蚝汁、呈味氨基酸、淀粉及低防腐成分，一旦拧开瓶盖接触空气，放置在靠近火炉温暖湿热的灶台上，极易在瓶口内壁长出白色或绿色霉菌。",
+    "correct_method": "看准瓶身标签「开启后请冷藏」提示！蚝油、番茄酱、老干妈风味豆酱等开封后一律擦净瓶口旋紧盖子放冰箱门架冷藏。",
+    "exceptions_and_limits": "高盐酿造生抽、陈醋、料酒、食用油常温避光放置即可（但远离灶台热源）。",
+    "related_ingredients": [
+      "蚝油",
+      "番茄酱",
+      "生抽"
+    ],
+    "related_recipes": [
+      "蒜蓉蚝油生菜",
+      "香菇滑鸡煲"
+    ],
+    "source_reference": "常见调味品包装储藏国标规范",
+    "safety_level": "normal",
+    "review_status": "approved"
+  },
+  {
+    "title": "【食安红线】发芽或表皮变绿的土豆，挖掉芽眼和绿皮还能吃吗？",
+    "library_type": "storage_safety",
+    "one_line_conclusion": "风险极高！变绿与发芽是龙葵素（茄碱）剧增信号，若泛绿严重或尝到发苦请整颗直接丢弃，普通炒炖无法彻底破坏它。",
+    "comparison_media": [],
+    "scientific_principle": "土豆在光照或储藏不当发芽时会产生大量保护性有毒糖苷生物碱——茄碱（龙葵素）和卡茄碱（光照同时促使叶绿素生成因而表皮泛绿）。该毒素在170°C以上才能缓慢分解，日常炒菜、蒸煮（100°C）根本无法消除！摄入过量会引发喉咙烧灼感、剧烈呕吐腹泻甚至神经中毒风险。",
+    "correct_method": "买回的土豆放在阴凉干燥避光处（7~10°C）防发芽变绿；若仅极轻微刚露一个极小芽眼且表皮硬实无绿斑，挖深挖净芽眼周围并削厚皮且焯透，一旦发绿面积大、发软皱缩或有一丝苦味，坚决整颗扔掉。",
+    "exceptions_and_limits": "孕妇、儿童与老人切忌食用任何发芽或泛绿变苦的土豆。",
+    "related_ingredients": [
+      "土豆"
+    ],
+    "related_recipes": [
+      "酸辣土豆丝",
+      "红烧土豆排骨"
+    ],
+    "source_reference": "《食物与厨艺·蔬果香料谷物》83页 土豆生物碱安全警示",
+    "safety_level": "food_safety_critical",
+    "review_status": "draft"
+  },
+  {
+    "title": "【食安红线】为什么四季豆、豆角没炒熟透吃了会食物中毒？",
+    "library_type": "storage_safety",
+    "one_line_conclusion": "生豆角含植物血球凝集素与皂苷，只有100°C湿热持续加热3~5分钟以上才会失活，干煸快炒极易外焦里生中毒。",
+    "comparison_media": [],
+    "scientific_principle": "四季豆、扁豆、油豆角在生鲜状态含有皂苷（强烈刺激胃肠黏膜引起呕吐腹痛）与植物血球凝集素（能令红细胞凝集）。这两种天然毒素对干热耐受较高，单纯靠炒锅大火翻炒1~2分钟，豆角豆荚表面看似焦绿、中心却仅70~80°C完全不足以破坏毒素。",
+    "correct_method": "家庭烹饪四季豆/扁豆最稳妥的办法：1. 先沸水加少许盐焯煮3~4分钟至豆荚完全变成深翠绿发软、无生豆腥味再捞出快炒；2. 或者加开水加盖焖炖10~12分钟确认彻底软熟透彻。",
+    "exceptions_and_limits": "绝对禁止用未彻底煮熟的豆角直接做凉拌菜或生吃。",
+    "related_ingredients": [
+      "豆角",
+      "五花肉"
+    ],
+    "related_recipes": [
+      "干煸四季豆（纯素快手版）",
+      "豆角焖五花肉",
+      "干煸豆角肉末"
+    ],
+    "source_reference": "《食物与厨艺·蔬果香料谷物》29页 植物凝集素热失活；国家卫健委四季豆中毒预防提示",
+    "safety_level": "food_safety_critical",
+    "review_status": "draft"
+  },
+  {
+    "title": "【食安红线】干木耳、干银耳泡发多久会危险？隔夜泡发到底有多致命？",
+    "library_type": "storage_safety",
+    "one_line_conclusion": "室温长时间泡发木耳/银耳（尤其超8小时或隔夜）极易滋生致命「米酵菌酸」，耐120°C高温煮沸不灭！务必当餐现泡现吃。",
+    "comparison_media": [],
+    "scientific_principle": "椰毒假单胞菌在温暖潮湿环境泡发的木耳、银耳中极易繁殖，并分泌耐热性极强的剧毒毒素「米酵菌酸」。该毒素即便经过家庭开水煮沸、高压锅炖煮也无法分解破坏，一旦中毒极易造成急性肝肾损伤甚至危及生命，目前缺乏特效解毒剂。",
+    "correct_method": "1. 每次仅抓当餐一小把干木耳/银耳，用干净冷水浸泡1~2小时（或温水摇晃快速泡发），绝对不超过4小时；2. 泡完如摸起来表面发黏发滑或有异味，立刻整碗扔掉；3. 当天吃不完宁愿丢弃不留隔夜。",
+    "exceptions_and_limits": "需要提前浸泡超过2小时时务必放进冰箱冷藏（4°C）泡发且绝不过夜，泡好后沸水焯煮2分钟再凉拌。",
+    "related_ingredients": [
+      "木耳",
+      "银耳"
+    ],
+    "related_recipes": [
+      "凉拌黑木耳",
+      "雪梨银耳红枣甜汤",
+      "山药炒木耳胡萝卜"
+    ],
+    "source_reference": "国家食品安全风险评估中心米酵菌酸防控指南",
+    "safety_level": "food_safety_critical",
+    "review_status": "draft"
+  },
+  {
+    "title": "【食安红线】冰箱生熟食材怎么摆？生肉血水滴到水果蔬菜上怎么办？",
+    "library_type": "storage_safety",
+    "one_line_conclusion": "必须遵循「上熟下生」严格分区：直接入口熟食水果放上层，生肉海鲜带盒放最底层，彻底阻断沙门氏菌与李斯特菌交叉污染。",
+    "comparison_media": [],
+    "scientific_principle": "生鸡肉、生猪肉、海鲜与带泥蔬菜表面常携带有沙门氏菌、弯曲杆菌及耐低温的李斯特菌（4°C冷藏环境下李斯特菌仍能缓慢繁殖）。一旦生肉直接敞口放在上层架，血水滴落到下层的拍黄瓜、水果或剩菜上便会引发严重的食源性交叉感染。",
+    "correct_method": "1. 上层冷藏放熟食、牛奶、切开的水果、凉拌菜（加盖密封）；2. 中下层放鸡蛋和生蔬菜；3. 最底层带接水盘的盒子放等待解冻或短期冷藏的生肉鱼虾；4. 菜板刀具做到「生熟彻底分开」。",
+    "exceptions_and_limits": "若生肉血水不慎滴到直接生吃的黄瓜或水果上，切勿仅冲水继续生吃，水果去厚皮或改做彻底加热熟食。",
+    "related_ingredients": [
+      "牛肉",
+      "三黄鸡",
+      "鲜虾",
+      "黄瓜"
+    ],
+    "related_recipes": [
+      "白灼鲜虾",
+      "拍黄瓜"
+    ],
+    "source_reference": "《食物与厨艺·奶蛋肉鱼》厨房微生物交叉污染控制",
+    "safety_level": "food_safety_critical",
+    "review_status": "draft"
+  },
+  {
+    "title": "【食安红线】「隔夜菜真的致癌吗？」吃剩饭剩菜真正要注意的3条底线",
+    "library_type": "storage_safety",
+    "one_line_conclusion": "规范冷藏的隔夜肉菜亚硝酸盐通常远低于国标，真正致病风险是细菌在4~60°C危险温度带繁殖！熟菜勿放凉太久再进冰箱且须彻底热透。",
+    "comparison_media": [],
+    "scientific_principle": "绿叶菜若长时间常温存放易被细菌将硝酸盐还原为亚硝酸盐，但及时密封冷藏24小时内的数值仍很低。真正危险的是把整盘热菜放餐桌上敞着晾两三个小时才进冰箱——4~60°C正是细菌呈指数爆发的危险温度带，部分耐热菌毒素热透后也难消。",
+    "correct_method": "1. 决定吃不完时先趁热干净分装放进密封盒，稍散去大股热气（30分钟内）即放冰箱冷藏；2. 隔夜绿叶菜尽量当顿吃完不留；3. 隔夜肉菜取出必须加热至中心滚烫沸腾至少3分钟（只温热不滚烫最危险）；4. 冷藏别超48小时。",
+    "exceptions_and_limits": "凉拌菜、泡发木耳、海鲜贝类、半熟溏心蛋绝对不要留隔夜吃。",
+    "related_ingredients": [
+      "菠菜",
+      "大米",
+      "五花肉",
+      "蛤蜊"
+    ],
+    "related_recipes": [
+      "黄金蛋炒饭",
+      "经典红烧肉"
+    ],
+    "source_reference": "WHO 食品安全五大要点；剩菜危险温度带与亚硝酸盐实测",
+    "safety_level": "food_safety_critical",
+    "review_status": "draft"
+  },
+  {
+    "title": "【食安红线】冻肉怎么解冻最安全？直接放厨房台面泡水或解冻一整天有多危险？",
+    "library_type": "storage_safety",
+    "one_line_conclusion": "室温长时间敞口解冻会让肉表层在细菌危险温度带疯狂繁殖好几个小时！正确做法是「提前一夜转冷藏室慢解冻」或「密封冷水泡」。",
+    "comparison_media": [],
+    "scientific_principle": "一大块冻肉放25°C厨房台面化冻时，内部中心还结冰，外表面早就升到15~25°C并在大量渗出的血水中暴增微生物。相反，转入0~4°C冷藏室缓慢解冻不仅让冰晶水有时间慢慢被肌纤维重新吸回（最多汁不柴），全程细菌也处于严格低温抑制状态。",
+    "correct_method": "1. 最优法（提前一夜）：睡前把冻肉装保鲜盒放冷藏下层，第二天完美多汁；2. 应急快法（1小时内）：肉装入不漏水密封袋挤净空气，浸入干净冷自来水中每30分钟换一次冷水；3. 微波解冻后必须立刻烹熟不可再冻回。",
+    "exceptions_and_limits": "切勿直接用60°C以上热水猛冲大块冻肉，会把外面一层煮熟变白里面依然冰硬且血水狂流。",
+    "related_ingredients": [
+      "牛肉",
+      "五花肉",
+      "鸡腿肉",
+      "猪排骨"
+    ],
+    "related_recipes": [
+      "红烧土豆炖牛腩",
+      "经典红烧肉"
+    ],
+    "source_reference": "USDA & 家庭食品安全解冻规范",
+    "safety_level": "food_safety_critical",
+    "review_status": "draft"
+  },
+  {
+    "title": "【食安红线】鲜鸡蛋买回家要洗一洗再放冰箱吗？为什么不能放冰箱门上？",
+    "library_type": "storage_safety",
+    "one_line_conclusion": "千万别水洗鲜鸡蛋外壳再冷藏！水洗会抹掉天然保护膜让沙门氏菌顺着上万个气孔钻进蛋内，且冰箱门频繁晃动加速蛋白变稀。",
+    "comparison_media": [],
+    "scientific_principle": "母鸡产蛋时蛋壳表面会覆盖一层极薄透明胶质保护膜（角质膜），严密堵住蛋壳上肉眼看不见的透气气孔防止水汽流失与细菌侵入。一旦用水搓洗，门户大开极易吸入细菌迅速腐坏；同时每天几十次开关冰箱门的剧烈震动会打碎浓蛋白结构。",
+    "correct_method": "带盒或表面微有尘土时用干燥厨房纸轻轻干擦，小头朝下钝端（气室）朝上或平放摆入冰箱冷藏室深处稳固隔层；直到下锅打蛋前最后一刻再冲洗外壳并洗净双手。",
+    "exceptions_and_limits": "购买表面已由工厂清洗并涂覆食用级白油的「清洁蛋」按标注日期冷藏即可；散装土鸡蛋切忌水洗囤放。",
+    "related_ingredients": [
+      "鸡蛋",
+      "鹌鹑蛋"
+    ],
+    "related_recipes": [
+      "西红柿炒鸡蛋",
+      "镜面蒸鸡蛋羹"
+    ],
+    "source_reference": "《食物与厨艺·奶蛋肉鱼》第2章 鸡蛋储藏与气室保护膜机制",
+    "safety_level": "food_safety_critical",
+    "review_status": "draft"
+  },
+  {
+    "title": "【食安红线】发霉的花生米和表面带黑斑的红薯，削掉坏的地方能吃吗？",
+    "library_type": "storage_safety",
+    "one_line_conclusion": "绝对不能吃！发霉花生含剧毒致癌黄曲霉毒素，黑斑红薯含甘薯酮毒素，两者皆极耐高温（200°C+不灭）且菌丝早已深入内部。",
+    "comparison_media": [],
+    "scientific_principle": "干燥花生受潮后滋生的黄曲霉菌会产生强致癌物黄曲霉毒素，其耐热温度高达280°C，炒煮炸完全不能销毁。红薯长出黑褐色凹陷硬块（黑斑病）同样产生耐热耐蒸煮的甘薯酮毒素，中毒后损害肝脏并引发呼吸不适，毒素会沿着汁液扩散到看似完好的周围肉里。",
+    "correct_method": "买回花生密封防潮冷藏并在保质期内吃完，抓一把发现有几颗霉变发苦立刻吐掉漱口并丢弃整包；红薯常温干燥通风处存放，见黑斑凹陷发硬发苦直接整颗丢弃。",
+    "exceptions_and_limits": "切勿抱有侥幸心理「拿去煮煮高温杀菌」，这两类生物毒素均耐高温煮沸不分解。",
+    "related_ingredients": [
+      "花生",
+      "红薯"
+    ],
+    "related_recipes": [
+      "老醋花生",
+      "原味蒸蜜薯",
+      "红薯大米二米甜粥"
+    ],
+    "source_reference": "国家食品安全常见霉菌与植物真菌毒素防控提示",
+    "safety_level": "food_safety_critical",
+    "review_status": "draft"
+  }
+]
