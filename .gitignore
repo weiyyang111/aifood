@@ -47,6 +47,13 @@ Thumbs.db
 _tmp_userprofile/
 tmp/
 temp/
+_uv_cache/
+_shared/
+knowledge-base/.tmp/
+knowledge-base/.pytest_tmp*/
+knowledge-base/pytest-cache-files-*/
+knowledge-base/.probe_base/
+knowledge-base/_probe_dir/
 
 # ==========================================
 # 5. Databases & Infra Persistent Volumes

@@ -269,3 +269,146 @@ def generate_sample_reports(
 
     wb.save(str(xlsx_path))
     return md_path, xlsx_path
+
+
+def generate_fullbook_reports(
+    review_dir: Path,
+    raw_pages: list[dict[str, Any]],
+    cleaned_pages: list[dict[str, Any]],
+    chunks: list[dict[str, Any]],
+    bridge_index: dict[str, Any],
+    cost_estimate: dict[str, Any],
+    batch_size: int = 100,
+    source_label: str = "",
+) -> tuple[Path, Path]:
+    """生成全书离线预处理与 Phase 2 预算规划报告（Markdown + 多 Sheet Excel）。"""
+    review_dir = Path(review_dir)
+    review_dir.mkdir(parents=True, exist_ok=True)
+    md_path = review_dir / "fullbook_preparation_report.md"
+    xlsx_path = review_dir / "fullbook_chunks_overview.xlsx"
+
+    char_counts = [int(c["char_count"]) for c in chunks]
+    max_len = max(char_counts) if char_counts else 0
+    min_len = min(char_counts) if char_counts else 0
+    avg_len = round(sum(char_counts) / len(char_counts), 1) if char_counts else 0.0
+    over_1200 = sum(1 for x in char_counts if x > 1200)
+
+    header_matched_pages = sum(1 for p in raw_pages if p.get("printed_page_source") == "header_marker")
+    scan_linked_pages = sum(1 for p in raw_pages if p.get("primary_scan_pdf_page") is not None)
+
+    ing_rows = [
+        (name, info["category"], info["chunk_count"], info["printed_pages"][:8])
+        for name, info in bridge_index["ingredients"].items()
+        if info["chunk_count"] > 0
+    ]
+    ing_rows.sort(key=lambda x: (-x[2], x[0]))
+
+    total_batches = (len(chunks) + batch_size - 1) // batch_size if chunks else 0
+    priority_cnt = len(bridge_index.get("priority_chunk_ids", []))
+
+    md_lines = [
+        "# 《食物与厨艺：蔬果、香料、谷物》全书离线入库与抽取准备报告\n",
+        f"- **文本处理源**：`{source_label}`",
+        f"- **全书页数**：{len(raw_pages)} 页（真实纸书印刷页眉回标：{header_matched_pages} 页 | 关联原版扫描页：{scan_linked_pages} 页）",
+        f"- **清洗后分块总数**：{len(chunks)} 块",
+        f"- **分块字数统计**：最小 `{min_len}` / 平均 `{avg_len}` / 最大 `{max_len}` 字（>1200字越界块：`{over_1200}` 块）",
+        f"- **100 种规范食材覆盖**：命中 `{bridge_index['covered_ingredients_count']} / {bridge_index['canonical_ingredients_total']}` 种",
+        f"- **高价值优先队列 (`priority_chunk_ids`)**：`{priority_cnt}` 块（命中高频食材/核心原理，建议 Phase 2 优先抽取）\n",
+        "## 一、章节分布与全书结构\n",
+        "| 章节路径 | 语义分块数 |",
+        "|---|---:|",
+    ]
+    for chap, cnt in bridge_index.get("chapter_chunk_distribution", {}).items():
+        md_lines.append(f"| {chap} | {cnt} |")
+
+    md_lines.extend(
+        [
+            "\n## 二、100 种规范食材覆盖 Top 25\n",
+            "| 规范食材 | 分类 | 命中分块数 | 涉及纸书印刷页码示例 |",
+            "|---|---|---:|---|",
+        ]
+    )
+    for name, cat, cnt, pages in ing_rows[:25]:
+        md_lines.append(f"| {name} | `{cat}` | {cnt} | {pages} |")
+
+    md_lines.extend(
+        [
+            "\n## 三、Phase 2 分批 LLM 抽取与成本预估（`dry-run` 离线测算）\n",
+            f"- **全书预估输入 Tokens**：`{cost_estimate['estimated_input_tokens']:,}`",
+            f"- **全书预估输出 Tokens**：`{cost_estimate['estimated_output_tokens']:,}`",
+            f"- **全书预估总费用**：`${cost_estimate['estimated_cost_usd']:.4f} USD`（按单批 `{batch_size}` 块共建议分 `{total_batches}` 批执行，全程支持断点续传）\n",
+            "```powershell",
+            "# 1. 先以默认 dry-run 验证批次队列：",
+            "powershell -ExecutionPolicy Bypass -File f:\\aifood\\knowledge-base\\scripts\\run_fullbook_extract.ps1",
+            "",
+            "# 2. 配置好 .env 的 LLM_API_KEY 且确认预算后，优先抽取高价值前 50 块：",
+            "powershell -ExecutionPolicy Bypass -File f:\\aifood\\knowledge-base\\scripts\\run_fullbook_extract.ps1 -Live -PriorityOnly -BatchSize 50 -Limit 50",
+            "```",
+        ]
+    )
+    md_path.write_text("\n".join(md_lines), encoding="utf-8")
+
+    # 多 Sheet Excel 总览
+    wb = Workbook()
+    header_font = Font(bold=True, color="FFFFFF")
+    header_fill = PatternFill(start_color="2F5597", end_color="2F5597", fill_type="solid")
+
+    def style_header(ws) -> None:
+        for cell in ws[1]:
+            cell.font = header_font
+            cell.fill = header_fill
+            cell.alignment = Alignment(horizontal="center", vertical="center")
+
+    ws1 = wb.active
+    ws1.title = "01_全书质量与预算"
+    ws1.append(["项目", "统计值", "备注"])
+    ws1.append(["提取页数", len(raw_pages), "全部基于干净 EPUB 文字层"])
+    ws1.append(["印刷页眉精确回标页数", header_matched_pages, "已映射至原版扫描 PDF 页码 (printed + 10)"])
+    ws1.append(["分块总数", len(chunks), f"最大字数={max_len} (越界={over_1200})"])
+    ws1.append(["规范食材命中数", f"{bridge_index['covered_ingredients_count']}/{bridge_index['canonical_ingredients_total']}", "已归一映射别名"])
+    ws1.append(["优先抽取队列", priority_cnt, "命中高频食材或科学主题"])
+    ws1.append(["全书LLM预估费用(USD)", cost_estimate["estimated_cost_usd"], f"建议分{total_batches}批执行"])
+    style_header(ws1)
+    ws1.column_dimensions["A"].width = 26
+    ws1.column_dimensions["B"].width = 24
+    ws1.column_dimensions["C"].width = 48
+
+    ws2 = wb.create_sheet("02_100食材书内索引")
+    ws2.append(["规范食材", "分类", "命中分块数", "涉及印刷页码", "对应原版扫描PDF页", "章节列表"])
+    for name, info in bridge_index["ingredients"].items():
+        ws2.append([
+            name,
+            info["category"],
+            info["chunk_count"],
+            str(info["printed_pages"][:20]),
+            str(info["primary_scan_pdf_pages"][:20]),
+            " | ".join(info["chapters"][:5]),
+        ])
+    style_header(ws2)
+    ws2.column_dimensions["A"].width = 16
+    ws2.column_dimensions["D"].width = 32
+    ws2.column_dimensions["E"].width = 32
+    ws2.column_dimensions["F"].width = 48
+
+    ws3 = wb.create_sheet("03_全书语义分块清单")
+    ws3.append(["Chunk ID", "章节路径", "EPUB页", "印刷页", "字数", "规范食材", "主题", "内容预览(前180字)"])
+    for ch in chunks:
+        ws3.append([
+            ch["chunk_id"],
+            ch["chapter_path"],
+            str(ch["pdf_pages"]),
+            str(ch["printed_pages"]),
+            ch["char_count"],
+            ", ".join(ch["ingredients"]),
+            ", ".join(ch["topics"]),
+            ch["content"][:180],
+        ])
+    style_header(ws3)
+    ws3.column_dimensions["A"].width = 20
+    ws3.column_dimensions["B"].width = 36
+    ws3.column_dimensions["F"].width = 30
+    ws3.column_dimensions["H"].width = 64
+
+    wb.save(str(xlsx_path))
+    return md_path, xlsx_path
+

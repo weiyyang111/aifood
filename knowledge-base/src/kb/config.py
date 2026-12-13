@@ -10,13 +10,14 @@ from dotenv import load_dotenv
 
 
 DEFAULT_KB_ROOT = Path(__file__).resolve().parents[2]
+DEFAULT_TEXT_PDF = DEFAULT_KB_ROOT / "source_text" / "食物与厨艺-蔬果香料谷物-EPUB文本版.pdf"
 
 
 @dataclass
 class KBConfig:
     kb_root: Path = field(default_factory=lambda: DEFAULT_KB_ROOT)
     primary_pdf_path: Path = Path(r"f:\aifood\食物与厨艺-蔬果香料谷物-可搜索版-原版可搜索.pdf")
-    text_pdf_path: Path = Path(r"E:\teachers\home-food-science\docs\source_text\食物与厨艺-蔬果香料谷物-EPUB文本版.pdf")
+    text_pdf_path: Path = field(default_factory=lambda: DEFAULT_TEXT_PDF)
     book_id: str = "MCG_VEG_001"
     book_title: str = "食物与厨艺：蔬果、香料、谷物"
 
@@ -24,6 +25,7 @@ class KBConfig:
     llm_enabled: bool = False
     llm_api_base: str = "https://api.openai.com/v1"
     llm_api_key: str = ""
+    llm_api_key_env: str = ""
     llm_model: str = "gpt-4o-mini"
     llm_max_concurrency: int = 4
     llm_max_retries: int = 3
@@ -39,15 +41,21 @@ class KBConfig:
         if env_file.exists():
             load_dotenv(env_file, override=False)
 
+        key_env_name = os.getenv("LLM_API_KEY_ENV", "").strip()
+        resolved_key = os.getenv("LLM_API_KEY", "").strip()
+        if not resolved_key and key_env_name:
+            resolved_key = os.getenv(key_env_name, "").strip()
+
         return cls(
             kb_root=root,
             primary_pdf_path=Path(os.getenv("PRIMARY_PDF_PATH", str(cls.primary_pdf_path))),
-            text_pdf_path=Path(os.getenv("TEXT_PDF_PATH", str(cls.text_pdf_path))),
+            text_pdf_path=Path(os.getenv("TEXT_PDF_PATH", str(DEFAULT_TEXT_PDF))),
             book_id=os.getenv("BOOK_ID", cls.book_id),
             book_title=os.getenv("BOOK_TITLE", cls.book_title),
             llm_enabled=os.getenv("LLM_ENABLED", "false").lower() == "true",
             llm_api_base=os.getenv("LLM_API_BASE", cls.llm_api_base),
-            llm_api_key=os.getenv("LLM_API_KEY", ""),
+            llm_api_key=resolved_key,
+            llm_api_key_env=key_env_name,
             llm_model=os.getenv("LLM_MODEL", cls.llm_model),
             llm_max_concurrency=int(os.getenv("LLM_MAX_CONCURRENCY", str(cls.llm_max_concurrency))),
             llm_max_retries=int(os.getenv("LLM_MAX_RETRIES", str(cls.llm_max_retries))),

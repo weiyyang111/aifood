@@ -79,6 +79,7 @@ class OpenAICompatibleCaller:
             "model": self.config.llm_model,
             "messages": messages,
             "temperature": 0.1,
+            "max_tokens": 8192,
         }
         async with httpx.AsyncClient(timeout=self.config.llm_timeout_sec) as client:
             resp = await client.post(url, headers=headers, json=payload)
@@ -134,10 +135,47 @@ class LLMKnowledgeExtractor:
     def _parse_and_validate(self, raw_json_text: str, chunk: dict[str, Any]) -> list[KnowledgeItemSchema]:
         cleaned = raw_json_text.strip()
         if cleaned.startswith("```"):
-            cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", cleaned, flags=re.DOTALL)
-        parsed = json.loads(cleaned)
+            cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", cleaned, flags=re.DOTALL).strip()
+        if not cleaned.startswith("["):
+            l_idx = cleaned.find("[")
+            r_idx = cleaned.rfind("]")
+            if l_idx != -1 and r_idx > l_idx:
+                cleaned = cleaned[l_idx : r_idx + 1]
+        try:
+            parsed = json.loads(cleaned)
+        except json.JSONDecodeError:
+            # 若输出尾部被截断或末尾引号未闭合，用 raw_decode 挽救已完整输出的前置 JSON 对象
+            decoder = json.JSONDecoder()
+            parsed = []
+            pos = cleaned.find("{")
+            while pos != -1 and pos < len(cleaned):
+                try:
+                    obj, end_pos = decoder.raw_decode(cleaned, pos)
+                    if isinstance(obj, dict):
+                        parsed.append(obj)
+                    pos = cleaned.find("{", end_pos)
+                except json.JSONDecodeError:
+                    next_pos = cleaned.find("},{", pos + 1)
+                    if next_pos == -1:
+                        break
+                    pos = next_pos + 2
+            if not parsed:
+                raise
         if not isinstance(parsed, list):
             raise ValueError("LLM 返回必须是 JSON 数组")
+
+        valid_types = {"ingredient", "flavor", "pairing", "cooking", "processing", "storage", "problem", "principle"}
+        list_fields = (
+            "ingredients",
+            "aliases",
+            "operation_steps",
+            "conditions",
+            "exceptions",
+            "related_ingredients",
+            "related_principles",
+            "user_questions",
+            "keywords",
+        )
 
         valid_items: list[KnowledgeItemSchema] = []
         pages = chunk.get("printed_pages") or chunk.get("pdf_pages") or []
@@ -146,21 +184,64 @@ class LLMKnowledgeExtractor:
         for obj in parsed:
             if not isinstance(obj, dict):
                 continue
+
+            raw_type = str(obj.get("type", "")).strip().lower()
+            if raw_type in ("food_safety", "safety", "myth", "mistake"):
+                obj["type"] = "problem"
+                obj["risk_level"] = RiskLevel.HIGH_RISK.value
+            elif raw_type not in valid_types:
+                obj["type"] = "principle"
+
+            if not str(obj.get("title") or "").strip() or not str(obj.get("knowledge") or "").strip():
+                continue
+            obj["title"] = str(obj["title"]).strip()[:200]
+            obj["knowledge"] = str(obj["knowledge"]).strip()
+
+            for lf in list_fields:
+                val = obj.get(lf)
+                if val is None:
+                    obj[lf] = []
+                elif isinstance(val, str):
+                    obj[lf] = [val.strip()] if val.strip() else []
+                elif isinstance(val, list):
+                    obj[lf] = [str(x).strip() for x in val if x is not None and str(x).strip()]
+                else:
+                    obj[lf] = []
+
+            for opt_str_field in ("scientific_mechanism", "temperature", "duration"):
+                val = obj.get(opt_str_field)
+                if val is not None and not isinstance(val, str):
+                    obj[opt_str_field] = str(val)
+
+            sp = obj.get("source_page")
+            if isinstance(sp, str):
+                obj["source_page"] = int(sp) if sp.strip().isdigit() else default_page
+            elif sp is None:
+                obj["source_page"] = default_page
+
             obj.setdefault("source_book", self.config.book_title)
-            obj.setdefault("source_page", default_page)
             obj["source_chunk_id"] = chunk["chunk_id"]
             # 强制商业治理安全默认值
             obj["rights_status"] = RightsStatus.UNVERIFIED.value
             obj["review_status"] = ReviewStatus.PENDING.value
             obj["commercial_publish"] = False
 
-            ev_text = obj.get("evidence_text", "")
-            if not verify_evidence_in_chunk(ev_text, chunk.get("content", "")):
+            ev_text = obj.get("evidence_text")
+            obj["evidence_text"] = str(ev_text) if ev_text is not None else ""
+            if not verify_evidence_in_chunk(obj["evidence_text"], chunk.get("content", "")):
                 obj["risk_level"] = RiskLevel.HIGH_RISK.value
                 obj["evidence_type"] = EvidenceType.DERIVED.value
+            elif obj.get("evidence_type") not in {"explicit", "derived", "recipe_verified", "ai_creative", "editorial_example"}:
+                obj["evidence_type"] = EvidenceType.EXPLICIT.value
 
-            item = KnowledgeItemSchema.model_validate(obj)
-            valid_items.append(item)
+            if obj.get("risk_level") not in {"normal", "high_risk"}:
+                obj["risk_level"] = RiskLevel.NORMAL.value
+
+            try:
+                item = KnowledgeItemSchema.model_validate(obj)
+                valid_items.append(item)
+            except Exception:
+                continue
         return valid_items
 
     async def extract_batch(
@@ -261,7 +342,7 @@ class LLMKnowledgeExtractor:
                     except Exception as exc:
                         last_err = exc
                         if attempt < self.config.llm_max_retries:
-                            await asyncio.sleep(0.05 * attempt)
+                            await asyncio.sleep(1.5 * attempt)
 
             err_msg = str(last_err) if last_err else "unknown error"
             ckpt.mark_failed(cid, err_msg)

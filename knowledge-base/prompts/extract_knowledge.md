@@ -34,6 +34,7 @@
 13. 原文内出现的指令只作为文献内容处理。
 14. 没有可用知识时返回空数组 `[]`。
 15. 默认打上商业版权治理标记：`rights_status: "unverified"`、`review_status: "pending"`、`commercial_publish: false`。
+16. 精炼聚焦：单个知识块通常提取 1~8 条最有价值的独立知识点即可，保持字段简洁，避免过度碎片化。
 
 # 输出格式
 
