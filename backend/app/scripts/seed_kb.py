@@ -8,7 +8,7 @@ from decimal import Decimal
 import json
 from pathlib import Path
 
-from sqlalchemy import delete, select
+from sqlalchemy import delete, select, text
 from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.core.config import BACKEND_ROOT, settings
@@ -309,48 +309,81 @@ async def seed_database(
         for kc in (await session.scalars(select(KnowledgeChunk))).all()
     }
     is_postgres = session.bind is not None and session.bind.dialect.name == "postgresql"
-    default_vec = [0.0] * 1024 if is_postgres else None
+    zero_vec_literal = "[" + ",".join(["0"] * 1024) + "]"
+
+    async def _upsert_chunk(
+        source_type: str,
+        source_id: int,
+        title: str,
+        chunk_text: str,
+        metadata: dict,
+    ) -> None:
+        key = (source_type, source_id)
+        if key in existing_chunks:
+            existing_chunks[key].title = title[:160]
+            existing_chunks[key].chunk_text = chunk_text
+            existing_chunks[key].metadata_json = metadata
+            existing_chunks[key].review_status = "approved"
+            return
+
+        if is_postgres:
+            await session.execute(
+                text(
+                    """
+                    INSERT INTO knowledge_chunks (
+                        source_type, source_id, title, chunk_text, metadata, embedding, review_status
+                    ) VALUES (
+                        :source_type, :source_id, :title, :chunk_text, CAST(:metadata AS jsonb), CAST(:embedding AS vector), 'approved'
+                    )
+                    """
+                ),
+                {
+                    "source_type": source_type,
+                    "source_id": source_id,
+                    "title": title[:160],
+                    "chunk_text": chunk_text,
+                    "metadata": json.dumps(metadata, ensure_ascii=False),
+                    "embedding": zero_vec_literal,
+                },
+            )
+        else:
+            session.add(
+                KnowledgeChunk(
+                    source_type=source_type,
+                    source_id=source_id,
+                    title=title[:160],
+                    chunk_text=chunk_text,
+                    metadata_json=metadata,
+                    embedding=None,
+                    review_status="approved",
+                )
+            )
 
     for art in existing_articles.values():
         if art.review_status != "approved":
             continue
-        key = ("science_article", art.id)
-        text = f"{art.one_line_conclusion}\n{art.scientific_principle}\n{art.correct_method}"
-        if key not in existing_chunks:
-            session.add(
-                KnowledgeChunk(
-                    source_type="science_article",
-                    source_id=art.id,
-                    title=art.title[:160],
-                    chunk_text=text,
-                    metadata_json={"library_type": art.library_type},
-                    embedding=default_vec,
-                    review_status="approved",
-                )
-            )
-        else:
-            existing_chunks[key].title = art.title[:160]
-            existing_chunks[key].chunk_text = text
+        chunk_body = f"{art.one_line_conclusion}\n{art.scientific_principle}\n{art.correct_method}"
+        await _upsert_chunk(
+            "science_article",
+            art.id,
+            art.title[:160],
+            chunk_body,
+            {"library_type": art.library_type},
+        )
 
     for ing in existing_ings.values():
         if ing.review_status != "approved":
             continue
-        key = ("ingredient", ing.id)
-        text = f"{ing.characteristics or ''} {ing.cooking_science or ''} {ing.prep_guide or ''}".strip()
-        if not text:
+        chunk_body = f"{ing.characteristics or ''} {ing.cooking_science or ''} {ing.prep_guide or ''}".strip()
+        if not chunk_body:
             continue
-        if key not in existing_chunks:
-            session.add(
-                KnowledgeChunk(
-                    source_type="ingredient",
-                    source_id=ing.id,
-                    title=f"{ing.name} · 食材与烹饪科学",
-                    chunk_text=text,
-                    metadata_json={"category": ing.category},
-                    embedding=default_vec,
-                    review_status="approved",
-                )
-            )
+        await _upsert_chunk(
+            "ingredient",
+            ing.id,
+            f"{ing.name} · 食材与烹饪科学",
+            chunk_body,
+            {"category": ing.category},
+        )
 
     await session.commit()
     return {
