@@ -24,6 +24,7 @@ async def seeded_test_db(tmp_path_factory: pytest_asyncio.FixtureRequest) -> Asy
     settings.DATABASE_URL = db_url
     settings.REDIS_REQUIRED = False
     settings.LLM_API_KEY = ""
+    settings.LLM_API_KEY_ENV = ""
     settings.LLM_BASE_URL = ""
 
     db_mod.configure_database(db_url)
