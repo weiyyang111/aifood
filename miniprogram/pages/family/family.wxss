@@ -1,0 +1,53 @@
+.desc-line {
+  display: block;
+  margin-bottom: 16rpx;
+}
+
+.allergen-grid {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.pref-group {
+  margin-bottom: 18rpx;
+}
+
+.pref-label {
+  display: block;
+  font-size: 25rpx;
+  color: #5C5046;
+  margin-bottom: 10rpx;
+}
+
+.pill-row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.switch-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14rpx 0 24rpx;
+}
+
+.switch-val {
+  font-size: 25rpx;
+  font-weight: 600;
+  color: #3B7A57;
+}
+
+.save-btn {
+  width: 100%;
+}
+
+.preview-card {
+  background-color: #F4EFE6;
+  border-style: dashed;
+}
+
+.preview-desc {
+  font-size: 25rpx;
+  color: #5C5046;
+  line-height: 1.6;
+}

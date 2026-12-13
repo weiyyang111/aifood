@@ -1,0 +1,139 @@
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24rpx;
+}
+
+.brand-title {
+  display: block;
+  font-size: 40rpx;
+  font-weight: 700;
+  color: #2B241E;
+}
+
+.brand-sub {
+  display: block;
+  font-size: 24rpx;
+  color: #7C6F64;
+}
+
+.quota-pill {
+  padding: 10rpx 20rpx;
+  border-radius: 999rpx;
+  background-color: #FDEEE8;
+  color: #C85A32;
+  font-size: 24rpx;
+  font-weight: 600;
+}
+
+.pantry-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8rpx 0 18rpx;
+}
+
+.pantry-label {
+  font-size: 24rpx;
+  color: #5C5046;
+}
+
+.pantry-status {
+  font-size: 24rpx;
+  color: #9C9186;
+  font-weight: 500;
+}
+
+.pantry-status.on {
+  color: #3B7A57;
+}
+
+.constraint-group {
+  margin-bottom: 14rpx;
+}
+
+.constraint-title {
+  display: block;
+  font-size: 24rpx;
+  color: #7C6F64;
+  margin-bottom: 10rpx;
+}
+
+.pill-row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.allergen-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16rpx 18rpx;
+  border-radius: 14rpx;
+  background-color: #FBF9F5;
+  border: 1rpx solid #EFE9DF;
+  margin: 12rpx 0 24rpx;
+}
+
+.allergen-label {
+  font-size: 24rpx;
+  color: #5C5046;
+}
+
+.allergen-edit {
+  font-size: 24rpx;
+  color: #C85A32;
+}
+
+.submit-btn {
+  width: 100%;
+}
+
+.quick-entries {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16rpx;
+  margin-bottom: 24rpx;
+}
+
+.entry-card {
+  background-color: #FFFFFF;
+  border: 1rpx solid #EFE9DF;
+  border-radius: 18rpx;
+  padding: 20rpx;
+  display: flex;
+  flex-direction: column;
+}
+
+.entry-icon {
+  font-size: 34rpx;
+  margin-bottom: 6rpx;
+}
+
+.entry-name {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #2B241E;
+}
+
+.entry-desc {
+  font-size: 22rpx;
+  color: #7C6F64;
+  margin-top: 4rpx;
+}
+
+.spotlight-title {
+  display: block;
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #2B241E;
+  margin-bottom: 10rpx;
+}
+
+.spotlight-summary {
+  display: block;
+  font-size: 25rpx;
+  color: #5C5046;
+  line-height: 1.6;
+}

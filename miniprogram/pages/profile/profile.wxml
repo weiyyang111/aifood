@@ -1,0 +1,74 @@
+<view class="page-container">
+  <!-- User Header -->
+  <view class="card profile-header">
+    <view>
+      <text class="user-name">{{user ? user.nickname : '厨房新朋友'}}</text>
+      <text class="muted-text">
+        默认 {{user ? user.default_servings : 2}} 人份 · {{user && user.default_stove_count === 1 ? '单灶' : '双灶'}}
+      </text>
+    </view>
+    <text class="badge badge-terracotta">
+      {{user && user.membership_tier === 'pro' ? '食有方 Pro' : 'MVP 免费体验版'}}
+    </text>
+  </view>
+
+  <!-- Daily Quota Card -->
+  <view class="card">
+    <view class="section-header">
+      <text class="section-title">今日 AI 权益余量</text>
+      <text class="muted-text">每日 0 点重置</text>
+    </view>
+    <view class="quota-grid">
+      <view class="quota-box">
+        <text class="quota-num tabular-num">{{quota.ai_meal_recommend === null ? '∞' : quota.ai_meal_recommend}}</text>
+        <text class="quota-name">我有食材搭配</text>
+      </view>
+      <view class="quota-box">
+        <text class="quota-num tabular-num">{{quota.cooking_schedule === null ? '∞' : quota.cooking_schedule}}</text>
+        <text class="quota-name">做饭顺序规划</text>
+      </view>
+      <view class="quota-box">
+        <text class="quota-num tabular-num">{{quota.rag_ask === null ? '∞' : quota.rag_ask}}</text>
+        <text class="quota-name">科学追问小方</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- Favorites -->
+  <view class="card">
+    <view class="section-header">
+      <text class="section-title">我的收藏（{{favorites.length}}）</text>
+    </view>
+    <view wx:if="{{favorites.length === 0}}" class="muted-text">暂无收藏，去逛逛菜谱或科学卡片吧。</view>
+    <view
+      wx:for="{{favorites}}"
+      wx:key="id"
+      class="fav-row"
+      data-index="{{index}}"
+      bindtap="onOpenFavorite"
+    >
+      <view class="fav-left">
+        <text class="badge badge-muted">
+          {{item.target_type === 'recipe' ? '菜谱' : item.target_type === 'science_article' ? '科学' : '方案'}}
+        </text>
+        <text class="fav-title">{{item.title || ('记录 #' + item.target_id)}}</text>
+      </view>
+      <text class="del-btn" data-index="{{index}}" catchtap="onRemoveFavorite">移除</text>
+    </view>
+  </view>
+
+  <!-- Recent Cooking Feedbacks -->
+  <view class="card">
+    <view class="section-header">
+      <text class="section-title">做饭历史与反馈（{{feedbacks.length}}）</text>
+    </view>
+    <view wx:if="{{feedbacks.length === 0}}" class="muted-text">做好一顿饭后点击“记录这次体验”即可沉淀在这里。</view>
+    <view wx:for="{{feedbacks}}" wx:key="id" class="fb-row">
+      <view class="fb-top">
+        <text class="fb-tag">{{item.ratingLabel}}</text>
+        <text wx:if="{{item.actual_minutes}}" class="muted-text tabular-num">实际耗时 {{item.actual_minutes}} 分</text>
+      </view>
+      <text wx:if="{{item.note}}" class="fb-note">{{item.note}}</text>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,99 @@
+.tool-tabs-scroll {
+  width: 100%;
+  white-space: nowrap;
+  margin-bottom: 14rpx;
+}
+
+.tool-tabs {
+  display: inline-flex;
+}
+
+.pill-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 14rpx;
+}
+
+.input-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 18rpx 0;
+  padding: 14rpx 18rpx;
+  border-radius: 14rpx;
+  background-color: #FBF9F5;
+  border: 1rpx solid #EFE9DF;
+}
+
+.input-label {
+  font-size: 26rpx;
+  color: #5C5046;
+}
+
+.num-input {
+  width: 180rpx;
+  text-align: right;
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #C85A32;
+}
+
+.result-list {
+  margin-top: 16rpx;
+}
+
+.result-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 14rpx 0;
+  border-bottom: 1rpx solid #F4EFE6;
+}
+
+.res-name {
+  font-size: 27rpx;
+  font-weight: 500;
+  color: #2B241E;
+}
+
+.res-val {
+  font-size: 27rpx;
+  color: #C85A32;
+  font-weight: 600;
+}
+
+.tips-text {
+  display: block;
+  margin-top: 14rpx;
+  font-size: 24rpx;
+  color: #3B7A57;
+  line-height: 1.6;
+}
+
+.sub-search-row {
+  display: flex;
+  gap: 12rpx;
+  margin: 16rpx 0;
+}
+
+.text-input {
+  flex: 1;
+  background-color: #FBF9F5;
+  border: 1rpx solid #E5DDD0;
+  border-radius: 999rpx;
+  padding: 12rpx 20rpx;
+  font-size: 26rpx;
+}
+
+.search-btn {
+  padding: 12rpx 28rpx;
+  font-size: 26rpx;
+}
+
+.sub-card {
+  padding: 14rpx 0;
+  border-bottom: 1rpx solid #F4EFE6;
+}
+
+.scale-row {
+  margin-top: 14rpx;
+}

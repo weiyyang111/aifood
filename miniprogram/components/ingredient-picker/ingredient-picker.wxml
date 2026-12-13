@@ -1,0 +1,74 @@
+<view class="picker-wrap">
+  <view class="search-row">
+    <view class="search-box">
+      <text class="search-icon">🔍</text>
+      <input
+        class="search-input"
+        placeholder="输入食材名 / 别名（如洋芋）/ 拼音首字母"
+        value="{{query}}"
+        bindinput="onQueryInput"
+        confirm-type="search"
+      />
+      <text wx:if="{{query}}" class="clear-btn" bindtap="clearQuery">✕</text>
+    </view>
+    <view class="phase2-btn" bindtap="onTapPhase2Feature">📷</view>
+    <view class="phase2-btn" bindtap="onTapPhase2Feature">🎙</view>
+  </view>
+
+  <view wx:if="{{suggestions.length > 0}}" class="suggest-dropdown">
+    <view
+      wx:for="{{suggestions}}"
+      wx:key="id"
+      class="suggest-item"
+      data-index="{{index}}"
+      bindtap="onTapSuggestion"
+    >
+      <view class="suggest-main">
+        <text class="suggest-name">{{item.name}}</text>
+        <text wx:if="{{item.aliases.length > 0}}" class="suggest-alias">
+          （别名：{{item.aliases[0]}}）
+        </text>
+      </view>
+      <text class="suggest-action">{{selectedIdMap[item.id] ? '已选 ✓' : '+ 加入'}}</text>
+    </view>
+  </view>
+
+  <view class="selected-header">
+    <text class="selected-title">已选食材（{{selected.length}}/{{maxCount}}）</text>
+    <view class="selected-actions">
+      <text wx:if="{{quickPills.length > 0 && selected.length === 0}}" class="link-btn" bindtap="onFillCommon">
+        一键填入常用
+      </text>
+      <text wx:if="{{selected.length > 0}}" class="link-btn muted" bindtap="onClearAll">清空</text>
+    </view>
+  </view>
+
+  <view wx:if="{{selected.length > 0}}" class="selected-chips">
+    <view
+      wx:for="{{selected}}"
+      wx:key="id"
+      class="chip-active"
+      data-id="{{item.id}}"
+      bindtap="onRemoveSelected"
+    >
+      <text>{{item.name}}</text>
+      <text class="chip-close">×</text>
+    </view>
+  </view>
+  <view wx:else class="empty-tip">点选下方快捷食材或搜索家里现有食材</view>
+
+  <view class="quick-header">
+    <text class="quick-label">厨房常备快捷点选</text>
+  </view>
+  <view class="quick-grid">
+    <view
+      wx:for="{{quickPills}}"
+      wx:key="id"
+      class="quick-pill {{selectedIdMap[item.id] ? 'quick-pill-active' : ''}}"
+      data-index="{{index}}"
+      bindtap="onTapQuickPill"
+    >
+      {{item.name}}
+    </view>
+  </view>
+</view>

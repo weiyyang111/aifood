@@ -1,0 +1,82 @@
+.floating-bar {
+  position: fixed;
+  left: 20rpx;
+  right: 20rpx;
+  bottom: 24rpx;
+  background-color: #2B241E;
+  color: #FFFFFF;
+  border-radius: 20rpx;
+  padding: 16rpx 20rpx;
+  box-shadow: 0 8rpx 28rpx rgba(43, 36, 30, 0.25);
+  z-index: 90;
+}
+
+.bar-header {
+  margin-bottom: 10rpx;
+}
+
+.bar-title {
+  font-size: 22rpx;
+  color: #E5DDD0;
+}
+
+.timer-scroll {
+  width: 100%;
+  white-space: nowrap;
+}
+
+.timer-list {
+  display: inline-flex;
+  gap: 14rpx;
+}
+
+.timer-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 16rpx;
+  background-color: #3D332B;
+  border-radius: 14rpx;
+  padding: 10rpx 16rpx;
+}
+
+.timer-done {
+  background-color: #C85A32;
+}
+
+.timer-meta {
+  display: flex;
+  flex-direction: column;
+}
+
+.timer-label {
+  font-size: 22rpx;
+  color: #EFE9DF;
+  max-width: 180rpx;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.timer-clock {
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.timer-ops {
+  display: flex;
+  align-items: center;
+  gap: 10rpx;
+}
+
+.op-btn {
+  font-size: 22rpx;
+  padding: 4rpx 10rpx;
+  border-radius: 8rpx;
+  background-color: rgba(255, 255, 255, 0.16);
+  color: #FFFFFF;
+}
+
+.op-btn.close {
+  background-color: transparent;
+  color: #D6CBC0;
+}

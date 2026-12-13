@@ -1,0 +1,118 @@
+.seg-bar {
+  display: flex;
+  background-color: #EFE9DF;
+  border-radius: 16rpx;
+  padding: 6rpx;
+  margin-bottom: 22rpx;
+}
+
+.seg-item {
+  flex: 1;
+  text-align: center;
+  padding: 14rpx 0;
+  font-size: 27rpx;
+  color: #5C5046;
+  border-radius: 12rpx;
+}
+
+.seg-active {
+  background-color: #FFFFFF;
+  color: #C85A32;
+  font-weight: 600;
+}
+
+.search-card {
+  padding: 16rpx 22rpx;
+  margin-bottom: 16rpx;
+}
+
+.lib-input {
+  font-size: 26rpx;
+  color: #2B241E;
+}
+
+.cat-scroll {
+  width: 100%;
+  white-space: nowrap;
+  margin-bottom: 14rpx;
+}
+
+.cat-row {
+  display: inline-flex;
+}
+
+.ing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14rpx;
+}
+
+.ing-tile {
+  background-color: #FFFFFF;
+  border: 1rpx solid #EFE9DF;
+  border-radius: 16rpx;
+  padding: 20rpx 14rpx;
+  text-align: center;
+}
+
+.ing-tile-name {
+  display: block;
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #2B241E;
+}
+
+.ing-tile-alias {
+  display: block;
+  font-size: 22rpx;
+  color: #7C6F64;
+  margin-top: 4rpx;
+}
+
+.art-title {
+  display: block;
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #2B241E;
+  margin-bottom: 8rpx;
+}
+
+.art-conc {
+  display: block;
+  font-size: 25rpx;
+  color: #5C5046;
+  line-height: 1.5;
+}
+
+.tool-row {
+  display: flex;
+  align-items: center;
+  gap: 18rpx;
+}
+
+.tool-icon {
+  font-size: 40rpx;
+}
+
+.tool-info {
+  flex: 1;
+}
+
+.tool-title {
+  display: block;
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #2B241E;
+}
+
+.tool-desc {
+  display: block;
+  font-size: 24rpx;
+  color: #7C6F64;
+  margin-top: 4rpx;
+}
+
+.tool-go {
+  font-size: 26rpx;
+  color: #C85A32;
+}

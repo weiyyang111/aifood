@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "厨房科学卡片",
+  "usingComponents": {
+    "ai-disclaimer": "../../../../components/ai-disclaimer/ai-disclaimer"
+  }
+}
