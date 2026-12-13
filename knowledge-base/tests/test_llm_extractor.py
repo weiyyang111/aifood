@@ -38,8 +38,11 @@ def test_evidence_verification() -> None:
     assert verify_evidence_in_chunk("完全不存在于原文中的虚构数字888度", src) is False
 
 
+KB_ROOT = Path(__file__).resolve().parents[1]
+
+
 def test_dry_run_never_calls_external_api(tmp_path: Path) -> None:
-    cfg = KBConfig.from_env(Path(r"f:\aifood\knowledge-base"))
+    cfg = KBConfig.from_env(KB_ROOT)
     cfg.kb_root = tmp_path
     cfg.ensure_dirs()
     db = KnowledgeDatabase(cfg.db_path)
@@ -59,7 +62,7 @@ def test_dry_run_never_calls_external_api(tmp_path: Path) -> None:
 
 
 def test_mock_batch_retry_dedup_and_resume(tmp_path: Path) -> None:
-    src_root = Path(r"f:\aifood\knowledge-base")
+    src_root = KB_ROOT
     cfg = KBConfig.from_env(src_root)
     cfg.kb_root = tmp_path
     cfg.llm_max_retries = 2

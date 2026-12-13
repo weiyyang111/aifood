@@ -214,7 +214,7 @@ class KnowledgeDatabase:
                     title=excluded.title,
                     file_path=excluded.file_path,
                     sha256=excluded.sha256,
-                    total_pages=excluded.total_pages
+                    total_pages=MAX(books.total_pages, excluded.total_pages)
                 """,
                 (book_id, title, file_path, sha256, total_pages, rights_status, _now_iso()),
             )
