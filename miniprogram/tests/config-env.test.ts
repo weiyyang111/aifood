@@ -1,6 +1,12 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { API_BASE_URLS, CloudRunConfig, resolveApiBaseUrl, shouldUseCloudContainer } from "../services/config";
+import {
+  API_BASE_URLS,
+  CLOUDRUN_CONFIG,
+  CloudRunConfig,
+  resolveApiBaseUrl,
+  shouldUseCloudContainer,
+} from "../services/config";
 
 test("resolveApiBaseUrl returns configured endpoint for develop, trial, and release", () => {
   assert.equal(resolveApiBaseUrl("develop"), API_BASE_URLS.develop);
@@ -51,4 +57,11 @@ test("shouldUseCloudContainer routes trial/release to CloudRun only when envId i
   // trial respects local HTTP override; release always enforces CloudContainer when enabled
   assert.equal(shouldUseCloudContainer("trial", "http://192.168.1.10:8000/api/v1", activeCfg), false);
   assert.equal(shouldUseCloudContainer("release", "http://192.168.1.10:8000/api/v1", activeCfg), true);
+});
+
+test("default CLOUDRUN_CONFIG binds production CloudRun envId for trial and release only", () => {
+  assert.equal(CLOUDRUN_CONFIG.envId, "prod-d3gap3kqq92afbf0d");
+  assert.equal(shouldUseCloudContainer("develop"), false);
+  assert.equal(shouldUseCloudContainer("trial"), true);
+  assert.equal(shouldUseCloudContainer("release"), true);
 });

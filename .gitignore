@@ -37,6 +37,8 @@ Thumbs.db
 *.pem
 *.p12
 营业执照.*
+app_secret.*
+*secret*.txt
 # Keep example templates tracked
 !.env.example
 

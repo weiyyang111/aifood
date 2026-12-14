@@ -9,7 +9,7 @@ export interface CloudRunConfig {
 // 在微信云托管控制台创建环境后填入 envId（如 "prod-xxxxxx"），体验版与正式版将自动走 wx.cloud.callContainer 免备案内网专线
 export const CLOUDRUN_CONFIG: CloudRunConfig = {
   enabledEnvs: ["trial", "release"],
-  envId: "",
+  envId: "prod-d3gap3kqq92afbf0d",
   serviceName: "aifood-backend",
 };
 
