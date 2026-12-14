@@ -16,12 +16,13 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
 WORKDIR /app
 
 COPY backend/pyproject.toml ./pyproject.toml
+COPY backend/README.md ./README.md
 COPY backend/app ./app
 COPY seed_data ./seed_data
 COPY knowledge-base/04_structured/cn_supplement_28_ingredients.jsonl ./cn_supplement_28_ingredients.jsonl
 
-RUN pip install --no-cache-dir -U pip && \
-    pip install --no-cache-dir .
+RUN pip install --no-cache-dir -U pip -i https://mirrors.cloud.tencent.com/pypi/simple --extra-index-url https://pypi.org/simple && \
+    pip install --no-cache-dir . -i https://mirrors.cloud.tencent.com/pypi/simple --extra-index-url https://pypi.org/simple
 
 EXPOSE 8000
 
