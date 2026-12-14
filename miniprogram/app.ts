@@ -1,5 +1,6 @@
 import { ensureLogin } from "./services/auth";
 import { IngredientSuggestItem, RecommendByIngredientsResponse, UserProfile } from "./services/api";
+import { CLOUDRUN_CONFIG } from "./services/config";
 import { flushEvents, trackEvent } from "./services/tracker";
 
 export interface IAppOption {
@@ -26,6 +27,12 @@ App<IAppOption>({
   },
 
   onLaunch() {
+    if (CLOUDRUN_CONFIG.envId.trim() && typeof wx !== "undefined" && wx.cloud?.init) {
+      wx.cloud.init({
+        env: CLOUDRUN_CONFIG.envId.trim(),
+        traceUser: true,
+      });
+    }
     ensureLogin()
       .then((user) => {
         this.globalData.user = user;

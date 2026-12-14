@@ -32,7 +32,13 @@ def _serialize_user(user: User) -> dict:
     }
 
 
-async def _resolve_wx_openid(code: str) -> tuple[str, str | None]:
+async def _resolve_wx_openid(code: str, request: Request | None = None) -> tuple[str, str | None]:
+    if settings.TRUST_WX_CLOUDRUN_HEADERS and request is not None:
+        cloud_openid = (request.headers.get("x-wx-openid") or "").strip()
+        if cloud_openid:
+            cloud_unionid = (request.headers.get("x-wx-unionid") or "").strip() or None
+            return cloud_openid, cloud_unionid
+
     if settings.WECHAT_APP_ID and settings.WECHAT_APP_SECRET:
         url = "https://api.weixin.qq.com/sns/jscode2session"
         params = {
@@ -61,7 +67,7 @@ async def wx_login(
     db: AsyncSession = Depends(get_db),
 ) -> dict:
     """Exchange WeChat login code for JWT token and user profile."""
-    openid, unionid = await _resolve_wx_openid(req.code)
+    openid, unionid = await _resolve_wx_openid(req.code, request)
     user = await db.scalar(select(User).where(User.wx_openid == openid))
     is_new_user = False
 

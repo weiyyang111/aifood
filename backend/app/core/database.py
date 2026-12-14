@@ -24,12 +24,17 @@ def _build_engine(database_url: str) -> AsyncEngine:
     kwargs: dict[str, Any] = {"future": True, "echo": False}
     if database_url.startswith("sqlite"):
         kwargs["connect_args"] = {"check_same_thread": False}
+    elif database_url.startswith("mysql"):
+        kwargs["pool_pre_ping"] = True
+        kwargs["pool_recycle"] = 1800
+        kwargs["pool_size"] = 5
+        kwargs["max_overflow"] = 10
     else:
         kwargs["pool_pre_ping"] = True
     return create_async_engine(database_url, **kwargs)
 
 
-engine: AsyncEngine = _build_engine(settings.DATABASE_URL)
+engine: AsyncEngine = _build_engine(settings.resolved_database_url)
 AsyncSessionLocal = async_sessionmaker(
     bind=engine,
     class_=AsyncSession,

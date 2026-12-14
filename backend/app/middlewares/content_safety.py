@@ -63,8 +63,12 @@ async def check_content_safety(text: str | None, wx_openid: str | None = None) -
             raise AppException(ERR_CONTENT_SAFETY, _SAFE_REJECTION_MSG, http_status=400)
 
     access_token = await _get_wx_access_token()
-    if access_token and wx_openid:
-        url = f"https://api.weixin.qq.com/wxa/msg_sec_check?access_token={access_token}"
+    if (access_token or settings.TRUST_WX_CLOUDRUN_HEADERS) and wx_openid:
+        if access_token:
+            url = f"https://api.weixin.qq.com/wxa/msg_sec_check?access_token={access_token}"
+        else:
+            # 微信云托管免鉴权内网开放接口调用
+            url = "http://api.weixin.qq.com/wxa/msg_sec_check"
         payload = {
             "content": normalized,
             "version": 2,

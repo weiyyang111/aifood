@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { API_BASE_URLS, resolveApiBaseUrl } from "../services/config";
+import { API_BASE_URLS, CloudRunConfig, resolveApiBaseUrl, shouldUseCloudContainer } from "../services/config";
 
 test("resolveApiBaseUrl returns configured endpoint for develop, trial, and release", () => {
   assert.equal(resolveApiBaseUrl("develop"), API_BASE_URLS.develop);
@@ -30,4 +30,25 @@ test("resolveApiBaseUrl strictly ignores overrideUrl in release environment", ()
     resolveApiBaseUrl("release", "https://evil.example.com/api/v1"),
     API_BASE_URLS.release
   );
+});
+
+test("shouldUseCloudContainer routes trial/release to CloudRun only when envId is configured and not overridden", () => {
+  const emptyCfg: CloudRunConfig = {
+    enabledEnvs: ["trial", "release"],
+    envId: "",
+    serviceName: "aifood-backend",
+  };
+  assert.equal(shouldUseCloudContainer("trial", null, emptyCfg), false);
+
+  const activeCfg: CloudRunConfig = {
+    enabledEnvs: ["trial", "release"],
+    envId: "prod-2gxyz888",
+    serviceName: "aifood-backend",
+  };
+  assert.equal(shouldUseCloudContainer("develop", null, activeCfg), false);
+  assert.equal(shouldUseCloudContainer("trial", null, activeCfg), true);
+  assert.equal(shouldUseCloudContainer("release", null, activeCfg), true);
+  // trial respects local HTTP override; release always enforces CloudContainer when enabled
+  assert.equal(shouldUseCloudContainer("trial", "http://192.168.1.10:8000/api/v1", activeCfg), false);
+  assert.equal(shouldUseCloudContainer("release", "http://192.168.1.10:8000/api/v1", activeCfg), true);
 });

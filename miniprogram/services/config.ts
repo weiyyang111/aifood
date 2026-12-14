@@ -1,6 +1,19 @@
 export type MiniProgramEnvVersion = "develop" | "trial" | "release";
 
-// 部署体验版或正式版前，将对应域名替换为已备案且加入微信合法域名的 HTTPS 地址
+export interface CloudRunConfig {
+  enabledEnvs: MiniProgramEnvVersion[];
+  envId: string;
+  serviceName: string;
+}
+
+// 在微信云托管控制台创建环境后填入 envId（如 "prod-xxxxxx"），体验版与正式版将自动走 wx.cloud.callContainer 免备案内网专线
+export const CLOUDRUN_CONFIG: CloudRunConfig = {
+  enabledEnvs: ["trial", "release"],
+  envId: "",
+  serviceName: "aifood-backend",
+};
+
+// 若不使用微信云托管、改用自建 Linux HTTPS 域名，将对应地址替换为已备案域名
 export const API_BASE_URLS: Record<MiniProgramEnvVersion, string> = {
   develop: "http://127.0.0.1:8000/api/v1",
   trial: "https://trial-api.shizhifang.cn/api/v1",
@@ -51,6 +64,26 @@ export function resolveApiBaseUrl(
     }
   }
   return API_BASE_URLS[envVersion] || API_BASE_URLS.develop;
+}
+
+export function shouldUseCloudContainer(
+  envVersion: MiniProgramEnvVersion = detectEnvVersion(),
+  overrideUrl?: string | null,
+  cloudConfig: CloudRunConfig = CLOUDRUN_CONFIG
+): boolean {
+  if (!cloudConfig.envId.trim() || !cloudConfig.serviceName.trim()) {
+    return false;
+  }
+  if (!cloudConfig.enabledEnvs.includes(envVersion)) {
+    return false;
+  }
+  if (envVersion !== "release" && typeof overrideUrl === "string") {
+    const trimmed = overrideUrl.trim();
+    if (/^https?:\/\/\S+$/i.test(trimmed)) {
+      return false;
+    }
+  }
+  return true;
 }
 
 export function getApiBaseUrl(): string {
