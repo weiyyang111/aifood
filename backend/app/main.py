@@ -20,7 +20,8 @@ from app.schemas.common import get_request_id, ok
 
 @asynccontextmanager
 async def lifespan(_: FastAPI):
-    """Initialize SQLite dev tables when applicable and warm up cache client."""
+    """Validate security posture, initialize SQLite dev tables when applicable, and warm up cache client."""
+    settings.validate_production_security()
     if settings.DATABASE_URL.startswith("sqlite"):
         await init_models()
     await cache_client.init()
@@ -31,19 +32,20 @@ async def lifespan(_: FastAPI):
 
 
 app = FastAPI(
-    title="食有方（aifood）API",
+    title="食知方（aifood）API",
     version="0.2.0",
     description="AI 家庭厨房顾问后端服务：L1 规则引擎 + L2/L3 AI 编排与并行做饭顺序规划",
     lifespan=lifespan,
 )
 
 app.add_middleware(RequestIDMiddleware)
+_cors_origins, _cors_credentials = settings.cors_config
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
-    allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
+    allow_origins=_cors_origins,
+    allow_credentials=_cors_credentials,
+    allow_methods=["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+    allow_headers=["Authorization", "Content-Type", "X-Request-Id"],
 )
 
 

@@ -1,7 +1,7 @@
-# 「食有方」MVP 上线与生产交付检查清单（Release Checklist）
+# 「食知方」MVP 上线与生产交付检查清单（Release Checklist）
 
 > **目标里程碑**：`v1.0.0-mvp`  
-> **基准文档**：[食有方-MVP产品与技术落地方案.md](file:///f:/aifood/%E9%A3%9F%E6%9C%89%E6%96%B9-MVP%E4%BA%A7%E5%93%81%E4%B8%8E%E6%8A%80%E6%9C%AF%E8%90%BD%E5%9C%B0%E6%96%B9%E6%A1%88.md)
+> **基准文档**：[食知方-MVP产品与技术落地方案.md](file:///f:/aifood/%E9%A3%9F%E7%9F%A5%E6%96%B9-MVP%E4%BA%A7%E5%93%81%E4%B8%8E%E6%8A%80%E6%9C%AF%E8%90%BD%E5%9C%B0%E6%96%B9%E6%A1%88.md)
 
 ---
 

@@ -1,16 +1,41 @@
 {
-  "description": "食有方（aifood）微信小程序配置",
+  "description": "食知方（aifood）微信小程序配置",
   "packOptions": {
     "ignore": [
-      { "value": "tests", "type": "folder" },
-      { "value": "scripts", "type": "folder" },
-      { "value": "node_modules", "type": "folder" },
-      { "value": "README.md", "type": "file" },
-      { "value": "package.json", "type": "file" },
-      { "value": "package-lock.json", "type": "file" },
-      { "value": "tsconfig.json", "type": "file" },
-      { "value": "tsconfig.test.json", "type": "file" }
-    ]
+      {
+        "value": "tests",
+        "type": "folder"
+      },
+      {
+        "value": "scripts",
+        "type": "folder"
+      },
+      {
+        "value": "node_modules",
+        "type": "folder"
+      },
+      {
+        "value": "README.md",
+        "type": "file"
+      },
+      {
+        "value": "package.json",
+        "type": "file"
+      },
+      {
+        "value": "package-lock.json",
+        "type": "file"
+      },
+      {
+        "value": "tsconfig.json",
+        "type": "file"
+      },
+      {
+        "value": "tsconfig.test.json",
+        "type": "file"
+      }
+    ],
+    "include": []
   },
   "setting": {
     "urlCheck": false,
@@ -25,16 +50,28 @@
     "checkInvalidKey": true,
     "uploadWithSourceMap": true,
     "compileHotReLoad": true,
-    "useCompilerPlugins": ["typescript"],
+    "useCompilerPlugins": [
+      "typescript"
+    ],
     "babelSetting": {
       "ignore": [],
       "disablePlugins": [],
       "outputPath": ""
-    }
+    },
+    "compileWorklet": false,
+    "packNpmManually": false,
+    "packNpmRelationList": [],
+    "minifyWXSS": true,
+    "minifyWXML": true,
+    "localPlugins": false,
+    "disableUseStrict": false,
+    "condition": false
   },
   "compileType": "miniprogram",
   "libVersion": "3.4.0",
-  "appid": "touristappid",
+  "appid": "wx429ce734fc180893",
   "projectname": "shiyoufang",
-  "condition": {}
+  "condition": {},
+  "simulatorPluginLibVersion": {},
+  "editorSetting": {}
 }

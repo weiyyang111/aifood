@@ -1,4 +1,4 @@
-import { API_BASE_URL, ERR_CODES, STORAGE_KEYS } from "./config";
+import { ERR_CODES, getApiBaseUrl, STORAGE_KEYS } from "./config";
 
 export interface ApiEnvelope<T> {
   code: number;
@@ -72,9 +72,10 @@ function getFreshToken(): Promise<string> {
 }
 
 function rawWxRequest<T>(options: RequestOptions, token: string): Promise<ApiEnvelope<T>> {
+  const baseUrl = getApiBaseUrl();
   const fullUrl = options.url.startsWith("http")
     ? options.url
-    : `${API_BASE_URL}${options.url.startsWith("/") ? "" : "/"}${options.url}`;
+    : `${baseUrl}${options.url.startsWith("/") ? "" : "/"}${options.url}`;
 
   const headers: Record<string, string> = {
     "Content-Type": "application/json",

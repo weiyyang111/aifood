@@ -1,6 +1,6 @@
-# 「食有方」食安红线内容人工复核签署清单（8 篇待审草稿）
+# 「食知方」食安红线内容人工复核签署清单（8 篇待审草稿）
 
-> **依据规范**：[食有方-MVP产品与技术落地方案.md](file:///f:/aifood/%E9%A3%9F%E6%9C%89%E6%96%B9-MVP%E4%BA%A7%E5%93%81%E4%B8%8E%E6%8A%80%E6%9C%AF%E8%90%BD%E5%9C%B0%E6%96%B9%E6%A1%88.md) 第 7.3 节上架红线  
+> **依据规范**：[食知方-MVP产品与技术落地方案.md](file:///f:/aifood/%E9%A3%9F%E7%9F%A5%E6%96%B9-MVP%E4%BA%A7%E5%93%81%E4%B8%8E%E6%8A%80%E6%9C%AF%E8%90%BD%E5%9C%B0%E6%96%B9%E6%A1%88.md) 第 7.3 节上架红线  
 > **数据来源**：[science_articles_seed.json](file:///f:/aifood/seed_data/science_articles_seed.json)
 
 根据合规要求，以下 8 篇标记为 `safety_level = 'food_safety_critical'` 的高风险食安卡片在入库后默认处于 `review_status = 'draft'` 状态：**前端列表隐藏、详情返回 404、且不进入 RAG 向量检索池**。必须由项目负责人对照权威来源逐条人工复核后，通过专用脚本签署实名上架。

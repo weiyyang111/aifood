@@ -2,7 +2,7 @@
   "name": "shiyoufang-miniprogram",
   "version": "0.3.0",
   "private": true,
-  "description": "食有方（aifood）微信小程序原生前端（TypeScript）",
+  "description": "食知方（aifood）微信小程序原生前端（TypeScript）",
   "scripts": {
     "typecheck": "tsc --noEmit",
     "test": "tsc -p tsconfig.test.json && node --test .tmp-test/tests/*.test.js",

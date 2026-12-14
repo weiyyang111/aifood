@@ -114,3 +114,10 @@
 .bar-btn.main {
   flex: 1.4;
 }
+
+.highlight-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8rpx;
+  margin-bottom: 8rpx;
+}

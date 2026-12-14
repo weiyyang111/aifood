@@ -1,4 +1,4 @@
-"""Idempotent seed data importer for 「食有方」 knowledge base (745 JSON records)."""
+"""Idempotent seed data importer for 「食知方」 knowledge base (745 JSON records)."""
 
 from __future__ import annotations
 
@@ -84,8 +84,18 @@ async def seed_database(
             ing.prep_guide = row.get("prep_guide")
             ing.cooking_science = row.get("cooking_science")
             ing.common_pitfalls = row.get("common_pitfalls")
-            ing.safety_notes = row.get("safety_notes")
-            ing.evidence_sources = row.get("evidence_sources") or []
+            seed_safety = row.get("safety_notes")
+            if seed_safety:
+                ing.safety_notes = seed_safety
+            elif not (ing.safety_notes or "").startswith("【国标/食安提示】"):
+                ing.safety_notes = seed_safety
+            seed_sources = list(row.get("evidence_sources") or [])
+            preserved_cn_sources = [
+                src
+                for src in (ing.evidence_sources or [])
+                if isinstance(src, dict) and str(src.get("external_id", "")).startswith("cn_supp_")
+            ]
+            ing.evidence_sources = seed_sources + preserved_cn_sources
             ing.recommended_methods = row.get("recommended_methods") or []
             ing.review_status = row.get("review_status", "approved")
     await session.flush()
@@ -307,6 +317,7 @@ async def seed_database(
     existing_chunks = {
         (kc.source_type, kc.source_id): kc
         for kc in (await session.scalars(select(KnowledgeChunk))).all()
+        if (kc.metadata_json or {}).get("origin") != "cn_supplement"
     }
     is_postgres = session.bind is not None and session.bind.dialect.name == "postgresql"
     zero_vec_literal = "[" + ",".join(["0"] * 1024) + "]"
@@ -408,7 +419,7 @@ async def _run_cli(seed_dir: Path, database_url: str) -> None:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="幂等导入「食有方」知识库种子数据")
+    parser = argparse.ArgumentParser(description="幂等导入「食知方」知识库种子数据")
     parser.add_argument("--seed-dir", type=Path, default=DEFAULT_SEED_DIR)
     parser.add_argument("--database-url", type=str, default=settings.DATABASE_URL)
     args = parser.parse_args()

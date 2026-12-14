@@ -81,6 +81,19 @@ export interface IngredientDetail {
     dish_role: string;
     cook_time_min: number;
   }>;
+  evidence_sources?: Array<{
+    external_id: string;
+    book: string;
+    chapter?: string;
+  }>;
+  knowledge_highlights?: Array<{
+    title: string;
+    snippet: string;
+    item_type?: string;
+    temperature?: string | null;
+    duration?: string | null;
+    source_type?: string;
+  }>;
 }
 
 export interface PlanRecipeSummary {

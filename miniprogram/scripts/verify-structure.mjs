@@ -54,7 +54,20 @@ for (const rel of aiPages) {
   assert(content.includes("<ai-disclaimer"), `Missing <ai-disclaimer> in ${rel}`);
 }
 
-// 3. Verify main-package size < 1.5 MB
+// 3. Verify TabBar icons exist and stay under WeChat's 40 KB per-icon limit
+const tabList = appJson.tabBar?.list || [];
+assert(tabList.length === 4, `Expected 4 tabBar items, got ${tabList.length}`);
+for (const tab of tabList) {
+  for (const key of ["iconPath", "selectedIconPath"]) {
+    assert(typeof tab[key] === "string" && tab[key].length > 0, `Missing ${key} for tab '${tab.text}'`);
+    const iconFile = path.join(ROOT, tab[key]);
+    assert(fs.existsSync(iconFile), `Missing tab icon file: ${iconFile}`);
+    const iconBytes = fs.statSync(iconFile).size;
+    assert(iconBytes <= 40 * 1024, `Tab icon ${tab[key]} exceeds 40 KB limit (${iconBytes} bytes)`);
+  }
+}
+
+// 4. Verify main-package size < 1.5 MB
 const EXCLUDE_DIRS = new Set(["subpackages", "node_modules", "tests", "scripts", ".tmp-test"]);
 function getDirSizeBytes(dir, isRoot = false) {
   let total = 0;

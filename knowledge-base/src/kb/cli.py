@@ -7,8 +7,10 @@ import asyncio
 import json
 from pathlib import Path
 
+from .aggregator import aggregate_100_ingredients
 from .chunker import build_chunks
 from .cleaner import clean_pages
+from .cn_supplement import import_cn_supplement
 from .config import KBConfig
 from .database import KnowledgeDatabase
 from .extractor import count_pages, extract_pages
@@ -95,45 +97,59 @@ def cmd_run_sample(config: KBConfig, pages: list[int] | None = None, force: bool
     print(f"[sample] SQLite 数据库: {config.db_path} (表: {len(db.list_tables())} 张)")
 
 
-def cmd_fullbook(config: KBConfig, force_reextract: bool = False, batch_size: int = 100) -> None:
+def cmd_fullbook(
+    config: KBConfig,
+    force_reextract: bool = False,
+    batch_size: int = 100,
+    pdf_path: Path | None = None,
+    book_id: str | None = None,
+    book_title: str | None = None,
+    subdir: str | None = None,
+) -> None:
     """对文字层全书执行完整离线提取、清洗、分块、SQLite 入库、100食材倒排索引及费用预算。"""
     config.ensure_dirs()
-    target_pdf = config.text_pdf_path if config.text_pdf_path.exists() else config.primary_pdf_path
+    target_pdf = pdf_path if pdf_path else (config.text_pdf_path if config.text_pdf_path.exists() else config.primary_pdf_path)
+    bid = book_id or config.book_id
+    btitle = book_title or config.book_title
+
+    raw_dir = (config.raw_dir / subdir) if subdir else config.raw_dir
+    cleaned_dir = (config.cleaned_dir / subdir) if subdir else config.cleaned_dir
+    chunks_dir = (config.chunks_dir / subdir) if subdir else config.chunks_dir
 
     if force_reextract:
-        ckpt_file = config.raw_dir / "checkpoint_extract.json"
+        ckpt_file = raw_dir / "checkpoint_extract.json"
         if ckpt_file.exists():
             ckpt_file.unlink()
-        pages_file = config.raw_dir / "pages.jsonl"
+        pages_file = raw_dir / "pages.jsonl"
         if pages_file.exists():
             pages_file.unlink()
 
-    raw_pages = extract_pages(target_pdf, config.raw_dir, config.book_id, pages_to_extract=None, resume=not force_reextract)
-    cleaned_pages = clean_pages(raw_pages, config.cleaned_dir, convert_to_simplified=True)
-    chunks = build_chunks(cleaned_pages, config.chunks_dir, config.book_id)
+    raw_pages = extract_pages(target_pdf, raw_dir, bid, pages_to_extract=None, resume=not force_reextract)
+    cleaned_pages = clean_pages(raw_pages, cleaned_dir, convert_to_simplified=True)
+    chunks = build_chunks(cleaned_pages, chunks_dir, bid)
 
     db = KnowledgeDatabase(config.db_path)
     sha256 = raw_pages[0]["source_sha256"] if raw_pages else ""
     db.upsert_book(
-        book_id=config.book_id,
-        title=config.book_title,
+        book_id=bid,
+        title=btitle,
         file_path=str(target_pdf),
         sha256=sha256,
         total_pages=len(raw_pages),
         rights_status="unverified",
     )
     db.upsert_chunks(chunks)
-    # 全书模式不写入本地编辑示范条目，避免人工编写的示例混入正式抽取库
-    # （seed_local_demo_items_for_review 仅在 sample20 样本模式中使用）
 
     pages_by_pdf = {int(p["pdf_page"]): p for p in raw_pages}
-    bridge_index = build_ingredient_book_index(chunks, pages_by_pdf, config.exports_dir)
+    export_dir = (config.exports_dir / subdir) if subdir else config.exports_dir
+    bridge_index = build_ingredient_book_index(chunks, pages_by_pdf, export_dir)
 
     extractor = LLMKnowledgeExtractor(config, db)
-    dry_res = asyncio.run(extractor.extract_batch(chunks, job_id="fullbook_dryrun_plan", dry_run=True))
+    dry_res = asyncio.run(extractor.extract_batch(chunks, job_id=f"{bid}_dryrun_plan", dry_run=True))
 
+    report_dir = (config.review_dir / subdir) if subdir else config.review_dir
     md_path, xlsx_path = generate_fullbook_reports(
-        config.review_dir,
+        report_dir,
         raw_pages=raw_pages,
         cleaned_pages=cleaned_pages,
         chunks=chunks,
@@ -143,13 +159,14 @@ def cmd_fullbook(config: KBConfig, force_reextract: bool = False, batch_size: in
         source_label=str(target_pdf),
     )
     max_len = max((c["char_count"] for c in chunks), default=0)
-    print(f"[fullbook] 全书 {len(raw_pages)} 页 -> 分块 {len(chunks)} 块 (最大字数={max_len})")
+    print(f"[fullbook:{bid}] 全书 {len(raw_pages)} 页 -> 分块 {len(chunks)} 块 (最大字数={max_len})", flush=True)
     print(
-        f"[fullbook] 100食材命中 {bridge_index['covered_ingredients_count']}/{bridge_index['canonical_ingredients_total']} 种 | "
-        f"优先队列 {len(bridge_index['priority_chunk_ids'])} 块"
+        f"[fullbook:{bid}] 100食材命中 {bridge_index['covered_ingredients_count']}/{bridge_index['canonical_ingredients_total']} 种 | "
+        f"优先队列 {len(bridge_index['priority_chunk_ids'])} 块",
+        flush=True,
     )
-    print(f"[fullbook] 全书 LLM 预估成本: ${dry_res['cost_estimate']['estimated_cost_usd']:.4f} USD")
-    print(f"[fullbook] 报告输出: {md_path} & {xlsx_path}")
+    print(f"[fullbook:{bid}] 全书 LLM 预估成本: ${dry_res['cost_estimate']['estimated_cost_usd']:.4f} USD", flush=True)
+    print(f"[fullbook:{bid}] 报告输出: {md_path} & {xlsx_path}", flush=True)
 
 
 def cmd_extract_llm(
@@ -160,9 +177,13 @@ def cmd_extract_llm(
     priority_only: bool = False,
     live: bool = False,
     job_id: str = "fullbook_live_v1",
+    chunks_file: Path | None = None,
+    book_title: str | None = None,
 ) -> None:
     """可控分批 LLM 抽取命令（默认 dry-run，开启 --live 时强校验环境变量与预算上限）。"""
-    chunks_path = config.chunks_dir / "chunks.jsonl"
+    if book_title:
+        config.book_title = book_title
+    chunks_path = chunks_file if chunks_file else (config.chunks_dir / "chunks.jsonl")
     if not chunks_path.exists():
         raise FileNotFoundError(f"请先运行 fullbook 生成 {chunks_path}")
 
@@ -215,7 +236,7 @@ def cmd_extract_llm(
         print(f"[extract-llm live] 完成：累计新增入库 {total_saved} 条，总费用 ${total_cost:.4f} USD", flush=True)
 
 
-def cmd_export_structured(config: KBConfig, job_id: str = "fullbook_deepseek_v1") -> None:
+def cmd_export_structured(config: KBConfig, job_id: str = "fullbook_deepseek_v1", all_jobs: bool = False) -> None:
     """从 SQLite knowledge_items 导出 8 大分类 JSONL 至 04_structured/ 并生成实测抽取汇总报告与 Excel。"""
     from collections import Counter
     from openpyxl import Workbook
@@ -237,7 +258,10 @@ def cmd_export_structured(config: KBConfig, job_id: str = "fullbook_deepseek_v1"
 
     with db.connect() as conn:
         all_items = [dict(r) for r in conn.execute("SELECT * FROM knowledge_items ORDER BY id ASC").fetchall()]
-        jobs = [dict(r) for r in conn.execute("SELECT * FROM extraction_jobs WHERE job_id = ?", (job_id,)).fetchall()]
+        if all_jobs:
+            jobs = [dict(r) for r in conn.execute("SELECT * FROM extraction_jobs WHERE status IN ('success','failed')").fetchall()]
+        else:
+            jobs = [dict(r) for r in conn.execute("SELECT * FROM extraction_jobs WHERE job_id = ?", (job_id,)).fetchall()]
 
     # 排除 Phase 1 本地编辑示范条目的纯 LLM 统计（同时导出全部非示范条目至 04_structured）
     llm_items = [it for it in all_items if it.get("evidence_type") != "editorial_example"]
@@ -286,27 +310,39 @@ def cmd_export_structured(config: KBConfig, job_id: str = "fullbook_deepseek_v1"
     total_cost = round(sum(float(j["estimated_cost_usd"]) for j in jobs), 6)
     high_risk_cnt = sum(1 for it in llm_items if it["risk_level"] == "high_risk")
     comm_open_cnt = sum(1 for it in all_items if int(it["commercial_publish"]) == 1)
+    by_book_cnt = Counter(it["source_book"] for it in llm_items)
 
+    label_id = "all_3volumes" if all_jobs else job_id
     md_lines = [
-        f"# 《食物与厨艺：蔬果、香料、谷物》全书结构化抽取总结报告 (`{job_id}`)\n",
-        f"- **任务批次 ID**：`{job_id}`",
+        f"# 《食物与厨艺》全套结构化抽取总结报告 (`{label_id}`)\n",
+        f"- **统计范围**：`{'全部三卷合并' if all_jobs else job_id}`",
         f"- **处理分块统计**：总记录 `{len(jobs)}` 块 | 成功 `{job_status_cnt.get('success', 0)}` | 失败 `{job_status_cnt.get('failed', 0)}`",
-        f"- **实际 Token 消耗**：输入 `{total_ptok:,}` tokens | 输出 `{total_ctok:,}` tokens | 实测成本 **`${total_cost:.4f} USD`**",
+        f"- **实际 Token 消耗**：输入 `{total_ptok:,}` tokens | 输出 `{total_ctok:,}` tokens | 实测估算成本 **`${total_cost:.4f} USD`**",
         f"- **入库有效知识条目（去重后）**：**`{len(llm_items)}`** 条（高风险/待核对证据 `high_risk`：`{high_risk_cnt}` 条 | 商业发布已开启：`{comm_open_cnt}` 条）\n",
-        "## 一、8 大类知识分布与导出文件 (`04_structured/`)\n",
+        "## 一、分卷知识条目分布\n",
+        "| 来源书卷 (`source_book`) | 知识条目数 |",
+        "|---|---:|",
+    ]
+    for bname, bcnt in by_book_cnt.items():
+        md_lines.append(f"| {bname} | {bcnt} |")
+
+    md_lines.extend([
+        "\n## 二、8 大类知识分布与导出文件 (`04_structured/`)\n",
         "| 知识类别 (`type`) | 导出文件 | 条目数 |",
         "|---|---|---:|",
-    ]
+    ])
     for t, fname in type_file_map.items():
         md_lines.append(f"| `{t}` | `04_structured/{fname}` | {len(by_type[t])} |")
 
     failed_jobs = [j for j in jobs if j["status"] == "failed"]
     if failed_jobs:
-        md_lines.append("\n## 二、失败分块清单\n")
+        md_lines.append("\n## 三、失败分块清单\n")
         for fj in failed_jobs[:20]:
-            md_lines.append(f"- `{fj['chunk_id']}`: {fj['error_message']}")
+            md_lines.append(f"- `{fj['job_id']} / {fj['chunk_id']}`: {fj['error_message']}")
 
-    md_path = config.review_dir / "fullbook_extraction_summary.md"
+    md_name = "all_3volumes_extraction_summary.md" if all_jobs else "fullbook_extraction_summary.md"
+    xlsx_name = "all_3volumes_extraction_review.xlsx" if all_jobs else "fullbook_extraction_review.xlsx"
+    md_path = config.review_dir / md_name
     md_path.write_text("\n".join(md_lines), encoding="utf-8")
 
     wb = Workbook()
@@ -359,10 +395,60 @@ def cmd_export_structured(config: KBConfig, job_id: str = "fullbook_deepseek_v1"
     ws2.column_dimensions["E"].width = 50
     ws2.column_dimensions["M"].width = 48
 
-    xlsx_path = config.review_dir / "fullbook_extraction_review.xlsx"
+    xlsx_path = config.review_dir / xlsx_name
     wb.save(str(xlsx_path))
     print(f"[export-structured] 已导出 8 类 JSONL 共 {len(llm_items)} 条 -> {config.structured_dir}", flush=True)
     print(f"[export-structured] 报告输出: {md_path} & {xlsx_path}", flush=True)
+
+
+def cmd_aggregate_100(config: KBConfig, seed_ing_path: Path | None = None) -> dict:
+    """面向 100 种高频食材聚合全库知识条目，并生成高风险审核队列与工作台产物。"""
+    config.ensure_dirs()
+    if not config.db_path.exists():
+        raise FileNotFoundError(f"未找到知识库数据库: {config.db_path}")
+
+    res = aggregate_100_ingredients(
+        config.db_path,
+        config.review_dir,
+        config.exports_dir,
+        seed_ing_path=seed_ing_path,
+    )
+    grades = res["coverage_grades"]
+    tiers = res["high_risk_tiers"]
+    print(
+        f"[aggregate-100] 扫描 {res['source_items_scanned']} 条有效知识 | "
+        f"100 食材覆盖 {res['covered_ingredients_count']}/{res['canonical_ingredients_total']} 种 "
+        f"(rich={grades.get('rich', 0)}, moderate={grades.get('moderate', 0)}, "
+        f"sparse={grades.get('sparse', 0)}, missing={grades.get('missing', 0)})",
+        flush=True,
+    )
+    print(
+        f"[aggregate-100] 高风险队列 {res['high_risk_total']} 条: "
+        f"P0_食安红线={tiers.get('P0_食安红线', 0)}, "
+        f"P1_营养健康宣称核查={tiers.get('P1_营养健康宣称核查', 0)}, "
+        f"P2_证据与参数待核对={tiers.get('P2_证据与参数待核对', 0)}",
+        flush=True,
+    )
+    for key, out_p in res["outputs"].items():
+        print(f"[aggregate-100] 输出 {key}: {out_p}", flush=True)
+    return res
+
+
+def cmd_import_cn_supplement(config: KBConfig, reaggregate: bool = True) -> dict:
+    """导入 28 种中式稀疏/缺失规范食材的 168 条权威科普补充知识，并可选刷新 100 食材聚合工作台。"""
+    config.ensure_dirs()
+    res = import_cn_supplement(config.db_path, config.structured_dir, config.review_dir)
+    print(
+        f"[import-cn-supplement] 28 种中式食材 ({res['total_items_built']} 条) | "
+        f"新增入库={res['inserted_count']} | 幂等跳过={res['skipped_existing_count']} | "
+        f"高风险警示={res['high_risk_count']}",
+        flush=True,
+    )
+    for key, out_p in res["outputs"].items():
+        print(f"[import-cn-supplement] 输出 {key}: {out_p}", flush=True)
+    if reaggregate:
+        cmd_aggregate_100(config)
+    return res
 
 
 def main() -> None:
@@ -379,6 +465,10 @@ def main() -> None:
     p_full = sub.add_parser("fullbook", help="运行文字层全书离线提取、清洗、分块、建库与100食材索引")
     p_full.add_argument("--force", action="store_true", help="清除断点缓存重新提取全书")
     p_full.add_argument("--batch-size", type=int, default=100, help="预算规划每批块数")
+    p_full.add_argument("--pdf", type=Path, default=None, help="指定文字层 PDF 路径")
+    p_full.add_argument("--book-id", type=str, default=None)
+    p_full.add_argument("--book-title", type=str, default=None)
+    p_full.add_argument("--subdir", type=str, default=None, help="按卷隔离子目录名")
 
     p_llm = sub.add_parser("extract-llm", help="分批结构化抽取（默认 dry-run，加 --live 才调 API）")
     p_llm.add_argument("--batch-size", type=int, default=50)
@@ -387,9 +477,18 @@ def main() -> None:
     p_llm.add_argument("--priority-only", action="store_true")
     p_llm.add_argument("--live", action="store_true")
     p_llm.add_argument("--job-id", type=str, default="fullbook_live_v1")
+    p_llm.add_argument("--chunks-file", type=Path, default=None)
+    p_llm.add_argument("--book-title", type=str, default=None)
 
     p_exp = sub.add_parser("export-structured", help="导出 8 类结构化 JSONL 与实测汇总报告")
     p_exp.add_argument("--job-id", type=str, default="fullbook_deepseek_v1")
+    p_exp.add_argument("--all-jobs", action="store_true")
+
+    p_agg = sub.add_parser("aggregate-100", help="面向 100 高频食材聚合知识并生成人工审核工作台")
+    p_agg.add_argument("--seed-ingredients", type=Path, default=None, help="规范食材 JSON 路径")
+
+    p_sup = sub.add_parser("import-cn-supplement", help="导入 28 种中式食材权威国标/科普补充条目并重算聚合")
+    p_sup.add_argument("--no-reaggregate", action="store_true", help="仅入库与导出 JSONL，不自动重算 aggregate-100")
 
     args = parser.parse_args()
     cfg = KBConfig.from_env(args.root)
@@ -402,7 +501,15 @@ def main() -> None:
         cmd_analyze(cfg)
         cmd_run_sample(cfg)
     elif args.command == "fullbook":
-        cmd_fullbook(cfg, force_reextract=args.force, batch_size=args.batch_size)
+        cmd_fullbook(
+            cfg,
+            force_reextract=args.force,
+            batch_size=args.batch_size,
+            pdf_path=args.pdf,
+            book_id=args.book_id,
+            book_title=args.book_title,
+            subdir=args.subdir,
+        )
     elif args.command == "extract-llm":
         cmd_extract_llm(
             cfg,
@@ -412,9 +519,15 @@ def main() -> None:
             priority_only=args.priority_only,
             live=args.live,
             job_id=args.job_id,
+            chunks_file=args.chunks_file,
+            book_title=args.book_title,
         )
     elif args.command == "export-structured":
-        cmd_export_structured(cfg, job_id=args.job_id)
+        cmd_export_structured(cfg, job_id=args.job_id, all_jobs=args.all_jobs)
+    elif args.command == "aggregate-100":
+        cmd_aggregate_100(cfg, seed_ing_path=args.seed_ingredients)
+    elif args.command == "import-cn-supplement":
+        cmd_import_cn_supplement(cfg, reaggregate=not args.no_reaggregate)
 
 
 if __name__ == "__main__":

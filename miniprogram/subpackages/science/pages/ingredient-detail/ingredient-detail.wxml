@@ -54,6 +54,24 @@
       </view>
     </view>
 
+    <!-- CN Standard & Science Highlights -->
+    <view wx:if="{{detail.knowledge_highlights && detail.knowledge_highlights.length > 0}}" class="card">
+      <view class="section-header">
+        <text class="section-title">国标与烹饪科学延伸（{{detail.knowledge_highlights.length}}）</text>
+      </view>
+      <view wx:for="{{detail.knowledge_highlights}}" wx:key="title" class="pair-row">
+        <view class="pair-top">
+          <text class="pair-name">{{item.title}}</text>
+        </view>
+        <view wx:if="{{item.temperature || item.duration || item.source_type === 'food_safety'}}" class="highlight-meta">
+          <text wx:if="{{item.source_type === 'food_safety'}}" class="badge badge-danger">食安红线</text>
+          <text wx:if="{{item.temperature}}" class="badge badge-herb">{{item.temperature}}</text>
+          <text wx:if="{{item.duration}}" class="badge badge-terracotta">{{item.duration}}</text>
+        </view>
+        <text class="pair-reason">{{item.snippet}}</text>
+      </view>
+    </view>
+
     <!-- Top Pairings -->
     <view id="pairings-section" class="card">
       <view class="section-header">

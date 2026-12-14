@@ -26,17 +26,29 @@
   <view class="summary-card">
     <view class="summary-col">
       <text class="summary-label">串行原需</text>
-      <text class="summary-val muted tabular-num">{{serialMinutes}} 分钟</text>
+      <text class="summary-val muted tabular-num">{{scheduleReady ? serialMinutes + ' 分钟' : '—'}}</text>
     </view>
     <view class="summary-arrow">→</view>
     <view class="summary-col">
       <text class="summary-label">并行统筹</text>
-      <text class="summary-val accent tabular-num">{{parallelMinutes}} 分钟</text>
+      <text class="summary-val accent tabular-num">{{scheduleReady ? parallelMinutes + ' 分钟' : '—'}}</text>
     </view>
-    <view class="saved-badge tabular-num">省时 {{savedMinutes}} 分钟</view>
+    <view class="saved-badge tabular-num">{{scheduleReady ? '省时 ' + savedMinutes + ' 分钟' : '省时 —'}}</view>
   </view>
 
   <view wx:if="{{loading}}" class="empty-state">正在智能排程无冲突时间线...</view>
+
+  <view wx:if="{{!loading && loadError && !scheduleReady}}" class="card error-state">
+    <text class="error-title">时间线生成失败</text>
+    <text class="error-desc">{{loadError}}</text>
+    <button
+      wx:if="{{recipeIds.length > 0}}"
+      class="btn-secondary retry-btn"
+      bindtap="onRetrySchedule"
+    >
+      重新排程
+    </button>
+  </view>
 
   <!-- Timeline Steps -->
   <view wx:for="{{timelineSteps}}" wx:key="step_id" class="card step-card">

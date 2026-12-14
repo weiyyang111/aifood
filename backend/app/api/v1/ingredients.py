@@ -12,6 +12,7 @@ from app.models.knowledge import (
     Ingredient,
     IngredientPairing,
     IngredientSubstitution,
+    KnowledgeChunk,
     Recipe,
     RecipeIngredient,
 )
@@ -181,6 +182,43 @@ async def get_ingredient_detail(
         for r in (await db.scalars(rel_stmt)).all()
     ]
 
+    # Approved CN supplement knowledge highlights for this ingredient
+    cn_stmt = (
+        select(KnowledgeChunk)
+        .where(
+            KnowledgeChunk.review_status == "approved",
+            or_(
+                (KnowledgeChunk.source_type == "ingredient") & (KnowledgeChunk.source_id == ingredient_id),
+                (KnowledgeChunk.source_type == "food_safety") & (KnowledgeChunk.source_id == (100000 + ingredient_id)),
+            ),
+        )
+        .order_by(KnowledgeChunk.id.asc())
+    )
+    cn_chunks = [
+        kc
+        for kc in (await db.scalars(cn_stmt)).all()
+        if (kc.metadata_json or {}).get("origin") == "cn_supplement"
+    ]
+    cn_chunks.sort(key=lambda kc: (0 if kc.source_type == "food_safety" else 1, kc.id))
+    knowledge_highlights = []
+    for kc in cn_chunks[:6]:
+        meta = kc.metadata_json or {}
+        clean_title = kc.title
+        prefix = f"{ing.name} · "
+        if clean_title.startswith(prefix):
+            clean_title = clean_title[len(prefix) :]
+        first_line = str(kc.chunk_text or "").splitlines()[0].strip()
+        knowledge_highlights.append(
+            {
+                "title": clean_title,
+                "snippet": first_line[:220],
+                "item_type": meta.get("item_type"),
+                "temperature": meta.get("temperature"),
+                "duration": meta.get("duration"),
+                "source_type": kc.source_type,
+            }
+        )
+
     return ok(
         request,
         {
@@ -204,5 +242,7 @@ async def get_ingredient_detail(
             "top_pairings": top_pairings,
             "substitutions": substitutions,
             "related_recipes": related_recipes,
+            "evidence_sources": list(ing.evidence_sources or []),
+            "knowledge_highlights": knowledge_highlights,
         },
     )

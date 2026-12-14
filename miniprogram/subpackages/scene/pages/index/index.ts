@@ -81,7 +81,7 @@ Page({
   onShareAppMessage() {
     const names = this.data.recipes.map((r) => r.title).join(" + ");
     return {
-      title: `今晚菜单：${names || "食有方家庭推荐"}`,
+      title: `今晚菜单：${names || "食知方家庭推荐"}`,
       path: "/subpackages/scene/pages/index/index",
     };
   },

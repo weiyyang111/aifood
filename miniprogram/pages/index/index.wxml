@@ -2,7 +2,7 @@
   <!-- Top Status Bar -->
   <view class="top-bar">
     <view>
-      <text class="brand-title">食有方</text>
+      <text class="brand-title">食知方</text>
       <text class="brand-sub">家里有什么，就能做什么</text>
     </view>
     <view class="quota-pill tabular-num" bindtap="onGoAllergenSettings">

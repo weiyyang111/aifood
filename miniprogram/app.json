@@ -32,7 +32,7 @@
   "window": {
     "navigationBarBackgroundColor": "#FBF9F5",
     "navigationBarTextStyle": "black",
-    "navigationBarTitleText": "食有方",
+    "navigationBarTitleText": "食知方",
     "backgroundColor": "#FBF9F5",
     "backgroundTextStyle": "dark"
   },
@@ -44,19 +44,27 @@
     "list": [
       {
         "pagePath": "pages/index/index",
-        "text": "首页"
+        "text": "首页",
+        "iconPath": "assets/icons/tab-home.png",
+        "selectedIconPath": "assets/icons/tab-home-active.png"
       },
       {
         "pagePath": "pages/library/library",
-        "text": "食材库"
+        "text": "食材库",
+        "iconPath": "assets/icons/tab-library.png",
+        "selectedIconPath": "assets/icons/tab-library-active.png"
       },
       {
         "pagePath": "pages/family/family",
-        "text": "我的家庭"
+        "text": "我的家庭",
+        "iconPath": "assets/icons/tab-family.png",
+        "selectedIconPath": "assets/icons/tab-family-active.png"
       },
       {
         "pagePath": "pages/profile/profile",
-        "text": "我的"
+        "text": "我的",
+        "iconPath": "assets/icons/tab-profile.png",
+        "selectedIconPath": "assets/icons/tab-profile-active.png"
       }
     ]
   },

@@ -1,6 +1,6 @@
-# 「食有方」首期 MVP 知识库种子数据
+# 「食知方」首期 MVP 知识库种子数据
 
-> **规格基准**：[食有方-MVP产品与技术落地方案.md](file:///f:/aifood/食有方-MVP产品与技术落地方案.md) 第四章 PostgreSQL DDL 与第七章数据标准  
+> **规格基准**：[食知方-MVP产品与技术落地方案.md](file:///f:/aifood/食知方-MVP产品与技术落地方案.md) 第四章 PostgreSQL DDL 与第七章数据标准  
 > **巡检状态**：已通过 [validate_seeds.py](file:///f:/aifood/seed_data/validate_seeds.py) 全量自动化校验（`ALL CHECKS PASSED`）
 
 ---

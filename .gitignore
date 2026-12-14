@@ -19,6 +19,8 @@ htmlcov/
 # ==========================================
 node_modules/
 miniprogram_npm/
+miniprogram/.tmp-test/
+miniprogram/project.private.config.json
 dist/
 build/
 .DS_Store
@@ -33,12 +35,14 @@ Thumbs.db
 *.key
 *.pem
 *.p12
+营业执照.*
 # Keep example templates tracked
 !.env.example
 
 # ==========================================
 # 4. IDE / Editor / OS / Temp Caches
 # ==========================================
+_tmp/
 .vscode/
 .idea/
 *.swp

@@ -1,4 +1,11 @@
-export const API_BASE_URL = "http://127.0.0.1:8000/api/v1";
+export type MiniProgramEnvVersion = "develop" | "trial" | "release";
+
+// 部署体验版或正式版前，将对应域名替换为已备案且加入微信合法域名的 HTTPS 地址
+export const API_BASE_URLS: Record<MiniProgramEnvVersion, string> = {
+  develop: "http://127.0.0.1:8000/api/v1",
+  trial: "https://trial-api.shizhifang.cn/api/v1",
+  release: "https://api.shizhifang.cn/api/v1",
+};
 
 export const STORAGE_KEYS = {
   ACCESS_TOKEN: "syf_access_token",
@@ -6,7 +13,62 @@ export const STORAGE_KEYS = {
   DAILY_QUOTA: "syf_daily_quota",
   TIMERS: "syf_active_timers",
   SESSION_ID: "syf_session_id",
+  API_BASE_OVERRIDE: "syf_api_base_override",
 } as const;
+
+interface MinimalWx {
+  getAccountInfoSync?: () => { miniProgram?: { envVersion?: string } };
+  getStorageSync?: (key: string) => unknown;
+}
+
+function getWxRuntime(): MinimalWx | undefined {
+  const g = globalThis as { wx?: MinimalWx };
+  return g.wx;
+}
+
+export function detectEnvVersion(): MiniProgramEnvVersion {
+  try {
+    const wxRuntime = getWxRuntime();
+    const env = wxRuntime?.getAccountInfoSync?.().miniProgram?.envVersion;
+    if (env === "trial" || env === "release" || env === "develop") {
+      return env;
+    }
+  } catch {
+    // Fallback cleanly in non-WeChat test environments
+  }
+  return "develop";
+}
+
+export function resolveApiBaseUrl(
+  envVersion: MiniProgramEnvVersion = detectEnvVersion(),
+  overrideUrl?: string | null
+): string {
+  // 正式版严禁读取本地 storage 覆写地址，防止接口被篡改
+  if (envVersion !== "release" && typeof overrideUrl === "string") {
+    const trimmed = overrideUrl.trim().replace(/\/+$/, "");
+    if (/^https?:\/\/\S+$/i.test(trimmed)) {
+      return trimmed;
+    }
+  }
+  return API_BASE_URLS[envVersion] || API_BASE_URLS.develop;
+}
+
+export function getApiBaseUrl(): string {
+  const env = detectEnvVersion();
+  if (env === "release") {
+    return API_BASE_URLS.release;
+  }
+  try {
+    const wxRuntime = getWxRuntime();
+    const rawOverride = wxRuntime?.getStorageSync?.(STORAGE_KEYS.API_BASE_OVERRIDE);
+    const override = typeof rawOverride === "string" ? rawOverride : null;
+    return resolveApiBaseUrl(env, override);
+  } catch {
+    return API_BASE_URLS[env];
+  }
+}
+
+export const API_BASE_URL = getApiBaseUrl();
 
 export const ERR_CODES = {
   OK: 0,

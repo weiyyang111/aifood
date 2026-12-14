@@ -32,7 +32,7 @@ DEFAULT_INPUT_DIR = Path(r"E:\teachers\home-food-science\docs\knowledge_base_epu
 DEFAULT_OUTPUT_DIR = Path(r"f:\aifood\knowledge_processed")
 
 # ---------------------------------------------------------------------------
-# 1. 「食有方」规范食材词表 & 台湾/书籍术语 -> 大陆家庭厨房术语映射
+# 1. 「食知方」规范食材词表 & 台湾/书籍术语 -> 大陆家庭厨房术语映射
 #    注意：长词优先，且使用负向断言避免误伤专业词（如「番茄红素」不改为「西红柿红素」）
 # ---------------------------------------------------------------------------
 TERM_NORMALIZATION_RULES: list[tuple[str, str]] = [
@@ -68,7 +68,7 @@ TERM_NORMALIZATION_RULES: list[tuple[str, str]] = [
     # 保护「番茄红素」「番茄酱」「番茄糊」等专有名词，其余「番茄」保留或作为别名共存
 ]
 
-# 食有方 100 高频食材规范名及其在《食物与厨艺》中常见的匹配词
+# 食知方 100 高频食材规范名及其在《食物与厨艺》中常见的匹配词
 CANONICAL_INGREDIENT_KEYWORDS: dict[str, list[str]] = {
     "西红柿": ["西红柿", "番茄"],
     "土豆": ["土豆", "马铃薯"],
@@ -374,7 +374,7 @@ def run_etl(input_dir: Path, output_dir: Path) -> dict[str, Any]:
 
         md_path = dify_dir / f"{book_id}_dify_clean.md"
         parts = [
-            f"# {BOOK_LABELS.get(book_id, book_id)}（食有方清洗版 · 仅供内部 RAG 检索）\n",
+            f"# {BOOK_LABELS.get(book_id, book_id)}（食知方清洗版 · 仅供内部 RAG 检索）\n",
             f"> 共 {len(approved_recs)} 条已去噪科学/工艺知识块；已剔除版权页、目录及纯历史段；食安红线块已隔离至 `food_safety_pending_review.md`。\n",
         ]
         for r in approved_recs:

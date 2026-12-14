@@ -1,7 +1,7 @@
-# 「食有方」《食物与厨艺》知识库 ETL 清洗与示范提炼产物
+# 「食知方」《食物与厨艺》知识库 ETL 清洗与示范提炼产物
 
 > **数据来源**：`E:\teachers\home-food-science\docs\knowledge_base_epub_v2`（哈洛德·马基《食物与厨艺》三卷干净 EPUB 语义分块 + 1024 维 `text-embedding-v4` 向量）  
-> **参考规范**：[食有方-MVP产品与技术落地方案.md](file:///f:/aifood/食有方-MVP产品与技术落地方案.md)
+> **参考规范**：[食知方-MVP产品与技术落地方案.md](file:///f:/aifood/食知方-MVP产品与技术落地方案.md)
 
 ---
 

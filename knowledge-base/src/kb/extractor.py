@@ -104,10 +104,14 @@ def _resolve_chapter_path(
             continue
         m_a = CHAPTER_PIPE_A_RE.search(s)
         if m_a:
-            return f"chapter {m_a.group(1)} · {m_a.group(2).strip()}"
+            title_part = re.split(r"[。！？；]|——", m_a.group(2).strip())[0].strip(" ：:’'\"")
+            if 1 <= len(title_part) <= 28:
+                return f"chapter {m_a.group(1)} · {title_part}"
         m_b = CHAPTER_PIPE_B_RE.search(s)
         if m_b:
-            return f"chapter {m_b.group(2)} · {m_b.group(1).strip()}"
+            title_part = re.split(r"[。！？；]|——|—", m_b.group(1).strip())[-1].strip(" ：:’'\"")
+            if 1 <= len(title_part) <= 28:
+                return f"chapter {m_b.group(2)} · {title_part}"
 
     head_blob = "\n".join(raw_text.splitlines()[:8])
     for kw, canonical_chap in KNOWN_CHAPTER_TITLES:

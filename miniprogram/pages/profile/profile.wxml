@@ -8,7 +8,7 @@
       </text>
     </view>
     <text class="badge badge-terracotta">
-      {{user && user.membership_tier === 'pro' ? '食有方 Pro' : 'MVP 免费体验版'}}
+      {{user && user.membership_tier === 'pro' ? '食知方 Pro' : 'MVP 免费体验版'}}
     </text>
   </view>
 

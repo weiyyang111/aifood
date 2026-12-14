@@ -1,6 +1,6 @@
-# 食有方 WeChat MiniProgram（原生小程序端）
+# 食知方 WeChat MiniProgram（原生小程序端）
 
-本目录为「食有方」微信小程序原生 TypeScript 前端工程，完整对接 FastAPI 后端 `/api/v1`（已于 `v0.2.0-backend-mvp` 验收通过）。
+本目录为「食知方」微信小程序原生 TypeScript 前端工程，完整对接 FastAPI 后端 `/api/v1`（已于 `v0.2.0-backend-mvp` 验收通过）。
 
 ## 目录结构
 

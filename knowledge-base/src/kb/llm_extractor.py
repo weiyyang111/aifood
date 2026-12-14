@@ -80,18 +80,43 @@ class OpenAICompatibleCaller:
             "messages": messages,
             "temperature": 0.1,
             "max_tokens": 8192,
+            "stream": True,
         }
+        if self.config.llm_reasoning_effort:
+            payload["reasoning_effort"] = self.config.llm_reasoning_effort
+        chunks_out: list[str] = []
+        usage_info: dict[str, Any] = {}
         async with httpx.AsyncClient(timeout=self.config.llm_timeout_sec) as client:
-            resp = await client.post(url, headers=headers, json=payload)
-            resp.raise_for_status()
-            data = resp.json()
-            content = data["choices"][0]["message"]["content"]
-            usage = data.get("usage", {})
-            return {
-                "content": content,
-                "prompt_tokens": int(usage.get("prompt_tokens", estimate_tokens(prompt_text))),
-                "completion_tokens": int(usage.get("completion_tokens", estimate_tokens(content))),
-            }
+            async with client.stream("POST", url, headers=headers, json=payload) as resp:
+                resp.raise_for_status()
+                async for raw_line in resp.aiter_lines():
+                    line = raw_line.strip()
+                    if not line or not line.startswith("data:"):
+                        continue
+                    data_str = line[5:].strip()
+                    if data_str == "[DONE]":
+                        break
+                    try:
+                        evt = json.loads(data_str)
+                    except json.JSONDecodeError:
+                        continue
+                    if isinstance(evt.get("usage"), dict):
+                        usage_info = evt["usage"]
+                    choices = evt.get("choices") or []
+                    if choices:
+                        delta = choices[0].get("delta") or {}
+                        piece = delta.get("content")
+                        if piece:
+                            chunks_out.append(piece)
+
+        content = "".join(chunks_out)
+        if not content:
+            raise RuntimeError("流式响应未返回有效 content")
+        return {
+            "content": content,
+            "prompt_tokens": int(usage_info.get("prompt_tokens", estimate_tokens(prompt_text))),
+            "completion_tokens": int(usage_info.get("completion_tokens", estimate_tokens(content))),
+        }
 
 
 class LLMKnowledgeExtractor:
@@ -219,7 +244,7 @@ class LLMKnowledgeExtractor:
             elif sp is None:
                 obj["source_page"] = default_page
 
-            obj.setdefault("source_book", self.config.book_title)
+            obj["source_book"] = self.config.book_title
             obj["source_chunk_id"] = chunk["chunk_id"]
             # 强制商业治理安全默认值
             obj["rights_status"] = RightsStatus.UNVERIFIED.value

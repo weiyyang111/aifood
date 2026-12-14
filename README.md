@@ -1,11 +1,11 @@
-# 食有方（aifood）
+# 食知方（aifood）
 
 以“合规安全约束为底座 + 知识图谱与 RAG 为内核 + 中医节气与现代食品科学融合”的个性化食养与食材百科微信小程序项目。
 
 ## 仓库目录结构
 
 ### 规划与上线文档
-- [食有方-MVP产品与技术落地方案.md](file:///f:/aifood/%E9%A3%9F%E6%9C%89%E6%96%B9-MVP%E4%BA%A7%E5%93%81%E4%B8%8E%E6%8A%80%E6%9C%AF%E8%90%BD%E5%9C%B0%E6%96%B9%E6%A1%88.md)：MVP 产品定位、架构、PostgreSQL DDL、API 契约与目录规范
+- [食知方-MVP产品与技术落地方案.md](file:///f:/aifood/%E9%A3%9F%E7%9F%A5%E6%96%B9-MVP%E4%BA%A7%E5%93%81%E4%B8%8E%E6%8A%80%E6%9C%AF%E8%90%BD%E5%9C%B0%E6%96%B9%E6%A1%88.md)：MVP 产品定位、架构、PostgreSQL DDL、API 契约与目录规范
 - [知识库建设.md](file:///f:/aifood/%E7%9F%A5%E8%AF%86%E5%BA%93%E5%BB%BA%E8%AE%BE.md)：知识库构建方案与质量治理规范
 - [docs/food_safety_review_checklist.md](file:///f:/aifood/docs/food_safety_review_checklist.md)：8 篇食安红线内容人工复核签署清单
 - [docs/release_checklist.md](file:///f:/aifood/docs/release_checklist.md)：生产部署与微信小程序提审清单

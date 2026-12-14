@@ -243,8 +243,14 @@ async def ask_recipe_question(
 
     # 3. RAG / LLM path (for how_better or DB misses)
     await assert_quota_available(db, current_user, "rag_ask")
+    ing_names = " ".join(
+        ri.ingredient.name
+        for ri in recipe.recipe_ingredients
+        if ri.ingredient and ri.role in {"main", "sub"}
+    )
     query_text = req.user_question or f"{recipe.title} 怎么做得更好吃 关键操作 翻车原因"
-    citations = await search_knowledge(db, query_text, top_k=4)
+    rag_query = f"{recipe.title} {ing_names} {query_text}".strip()
+    citations = await search_knowledge(db, rag_query, top_k=4)
 
     evidence = list(citations)
     evidence.append(

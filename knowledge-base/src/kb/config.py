@@ -27,6 +27,7 @@ class KBConfig:
     llm_api_key: str = ""
     llm_api_key_env: str = ""
     llm_model: str = "gpt-4o-mini"
+    llm_reasoning_effort: str = ""
     llm_max_concurrency: int = 4
     llm_max_retries: int = 3
     llm_timeout_sec: float = 30.0
@@ -57,6 +58,7 @@ class KBConfig:
             llm_api_key=resolved_key,
             llm_api_key_env=key_env_name,
             llm_model=os.getenv("LLM_MODEL", cls.llm_model),
+            llm_reasoning_effort=os.getenv("LLM_REASONING_EFFORT", cls.llm_reasoning_effort).strip(),
             llm_max_concurrency=int(os.getenv("LLM_MAX_CONCURRENCY", str(cls.llm_max_concurrency))),
             llm_max_retries=int(os.getenv("LLM_MAX_RETRIES", str(cls.llm_max_retries))),
             llm_timeout_sec=float(os.getenv("LLM_TIMEOUT_SEC", str(cls.llm_timeout_sec))),

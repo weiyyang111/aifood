@@ -1,5 +1,5 @@
 -- ============================================================
--- 「食有方」PostgreSQL 16 + pgvector + pg_trgm 初始化 DDL
+-- 「食知方」PostgreSQL 16 + pgvector + pg_trgm 初始化 DDL
 -- 与 backend/app/scripts/init_db.sql 保持一致，供 Docker Compose 自动初始化
 -- ============================================================
 

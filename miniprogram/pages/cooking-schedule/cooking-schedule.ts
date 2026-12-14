@@ -55,6 +55,8 @@ Page({
     serialMinutes: 0,
     parallelMinutes: 0,
     savedMinutes: 0,
+    scheduleReady: false,
+    loadError: "",
     timelineSteps: [] as DisplayStep[],
     timers: [] as TimerItem[],
     showFeedbackModal: false,
@@ -140,8 +142,11 @@ Page({
   },
 
   async loadSchedule() {
-    if (this.data.recipeIds.length === 0) return;
-    this.setData({ loading: true });
+    if (this.data.recipeIds.length === 0) {
+      this.setData({ loadError: "未获取到菜谱信息，请返回重新选择方案" });
+      return;
+    }
+    this.setData({ loading: true, loadError: "" });
     try {
       const res: CookingScheduleResponse = await generateCookingSchedule(this.data.mealPlanId, {
         plan_key: this.data.planKey,
@@ -165,6 +170,8 @@ Page({
         parallelMinutes: res.parallel_total_minutes,
         savedMinutes: res.saved_minutes,
         timelineSteps: steps,
+        scheduleReady: true,
+        loadError: "",
       });
 
       trackEvent("schedule_generated", {
@@ -174,10 +181,16 @@ Page({
       });
     } catch (err) {
       const msg = isApiError(err) ? err.message : "时间线生成失败，请重试";
+      this.setData({ loadError: msg });
       wx.showToast({ title: msg, icon: "none" });
     } finally {
       this.setData({ loading: false });
     }
+  },
+
+  onRetrySchedule() {
+    if (this.data.loading) return;
+    this.loadSchedule();
   },
 
   onSwitchStove(e: WechatMiniprogram.BaseEvent) {

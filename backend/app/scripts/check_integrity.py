@@ -6,7 +6,7 @@ import argparse
 import asyncio
 import sys
 
-from sqlalchemy import func, select
+from sqlalchemy import func, or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
 from sqlalchemy.orm import selectinload
 
@@ -85,14 +85,17 @@ async def verify_database_integrity(session: AsyncSession) -> list[str]:
                 f"Recipe '{r.title}' allergen_tags mismatch: actual={actual_allergens} vs expected={expected_allergens}"
             )
 
-    # Check food_safety_critical articles gate
+    # Check food_safety_critical articles gate: approved items MUST carry a non-empty reviewer signature
     bad_safety = list(
         (
             await session.scalars(
                 select(ScienceArticle).where(
                     ScienceArticle.safety_level == "food_safety_critical",
                     ScienceArticle.review_status == "approved",
-                    ScienceArticle.reviewed_by.is_(None),
+                    or_(
+                        ScienceArticle.reviewed_by.is_(None),
+                        func.trim(ScienceArticle.reviewed_by) == "",
+                    ),
                 )
             )
         ).all()
@@ -100,19 +103,18 @@ async def verify_database_integrity(session: AsyncSession) -> list[str]:
     for art in bad_safety:
         errors.append(f"Food-safety article approved without reviewed_by: {art.title}")
 
-    draft_critical = int(
+    total_critical = int(
         (
             await session.scalar(
                 select(func.count(ScienceArticle.id)).where(
                     ScienceArticle.safety_level == "food_safety_critical",
-                    ScienceArticle.review_status == "draft",
                 )
             )
         )
         or 0
     )
-    if draft_critical < 8:
-        errors.append(f"Expected 8 draft food_safety_critical articles, found {draft_critical}")
+    if total_critical < 8:
+        errors.append(f"Expected >= 8 food_safety_critical articles, found {total_critical}")
 
     # Ensure zero draft science articles leaked into knowledge_chunks
     draft_ids = set(
@@ -154,7 +156,7 @@ async def _run_cli(database_url: str) -> int:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="检查「食有方」数据库知识库完整性与食安红线")
+    parser = argparse.ArgumentParser(description="检查「食知方」数据库知识库完整性与食安红线")
     parser.add_argument("--database-url", type=str, default=settings.DATABASE_URL)
     args = parser.parse_args()
     sys.exit(asyncio.run(_run_cli(args.database_url)))

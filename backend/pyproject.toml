@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "shiyoufang-backend"
 version = "0.2.0"
-description = "食有方（aifood）微信小程序 FastAPI 后端服务"
+description = "食知方（aifood）微信小程序 FastAPI 后端服务"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
