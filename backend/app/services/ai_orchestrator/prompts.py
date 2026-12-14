@@ -19,7 +19,8 @@ def build_meal_plan_messages(
         "2. 输出 3 套方案：plan_key 分别为 direct_make（必须全部选 missing_ingredients 为空的菜）、"
         "add_few（最多补1-2样常见食材）、creative（换个口味创意组合）；\n"
         "3. 每套方案包含 plan_key, plan_title, recipe_ids(1-3个整数), "
-        "extra_ingredients_needed([{name, reason}]), estimated_total_minutes(整数), pairing_reason。"
+        "extra_ingredients_needed([{name, reason}]), estimated_total_minutes(整数), pairing_reason。\n"
+        "4. 尽量简短思考并直接输出精简 JSON，pairing_reason 控制在 35 字以内。"
     )
     user = json.dumps(
         {
@@ -45,6 +46,7 @@ def build_schedule_messages(
         "每步字段：step_id, start_min, end_min, station(仅限 prep|stove_1|stove_2|rice_cooker|steamer), "
         "recipe_id, recipe_title, instruction, duration_sec, need_timer(bool)。\n"
         "若 stove_count <= 1 严禁出现 stove_2；同一工位禁止时间重叠；同一道菜步骤顺序不得颠倒。"
+        "请尽量简短思考并直接输出精简 JSON，instruction 保持在 30 字以内。"
     )
     user = json.dumps(
         {

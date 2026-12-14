@@ -1,5 +1,7 @@
 import { request } from "./request";
 
+const AI_REQUEST_TIMEOUT_MS = 55000;
+
 export interface UserProfile {
   id: number;
   nickname: string;
@@ -308,6 +310,7 @@ export function recommendByIngredients(payload: {
     url: "/meals/recommend-by-ingredients",
     method: "POST",
     data: payload as unknown as Record<string, unknown>,
+    timeout: AI_REQUEST_TIMEOUT_MS,
   });
 }
 
@@ -327,6 +330,7 @@ export function generateCookingSchedule(
     url: `/meals/${planId}/cooking-schedule`,
     method: "POST",
     data: payload as unknown as Record<string, unknown>,
+    timeout: AI_REQUEST_TIMEOUT_MS,
   });
 }
 
@@ -363,6 +367,7 @@ export function askRecipe(
     url: `/recipes/${recipeId}/ask`,
     method: "POST",
     data: payload as unknown as Record<string, unknown>,
+    timeout: AI_REQUEST_TIMEOUT_MS,
   });
 }
 
@@ -390,6 +395,7 @@ export function askScienceArticle(articleId: number, question: string) {
     url: `/science/articles/${articleId}/ask`,
     method: "POST",
     data: { question },
+    timeout: AI_REQUEST_TIMEOUT_MS,
   });
 }
 

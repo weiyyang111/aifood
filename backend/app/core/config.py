@@ -48,7 +48,7 @@ class Settings(BaseSettings):
     LLM_API_KEY_ENV: str = ""
     LLM_BASE_URL: str = ""
     LLM_MODEL: str = "deepseek/deepseek-v4-flash"
-    LLM_TIMEOUT_SECONDS: float = 45.0
+    LLM_TIMEOUT_SECONDS: float = 35.0
     EMBEDDING_MODEL: str = ""
 
     @property

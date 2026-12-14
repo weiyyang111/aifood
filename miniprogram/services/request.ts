@@ -99,7 +99,11 @@ function rawWxRequest<T>(options: RequestOptions, token: string): Promise<ApiEnv
         });
       },
       fail(err) {
-        reject(new ApiError(-1, err.errMsg || "网络请求失败，请检查后端服务是否启动", 0));
+        const rawMsg = err.errMsg || "";
+        const friendly = rawMsg.toLowerCase().includes("timeout")
+          ? "请求超时，请稍后重试（AI 推理耗时较长或后端未响应）"
+          : rawMsg || "网络请求失败，请检查后端服务是否启动";
+        reject(new ApiError(-1, friendly, 0));
       },
     });
   });
