@@ -17,7 +17,8 @@ __pycache__/
 01_raw/
 02_cleaned/
 03_chunks/
-04_structured/
+04_structured/*
+!04_structured/cn_supplement_28_ingredients.jsonl
 05_database/*.db
 05_database/*.db-*
 06_vector/
