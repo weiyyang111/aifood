@@ -7,7 +7,7 @@ import {
 } from "../../../../services/api";
 import { ensureLogin } from "../../../../services/auth";
 import { ERR_CODES, LIBRARY_TYPE_LABELS } from "../../../../services/config";
-import { ApiError } from "../../../../services/request";
+import { isApiError } from "../../../../services/request";
 import { trackEvent } from "../../../../services/tracker";
 
 Page({
@@ -37,7 +37,7 @@ Page({
         typeLabel: LIBRARY_TYPE_LABELS[detail.library_type] || "厨房科学",
       });
     } catch (err) {
-      const msg = err instanceof ApiError ? err.message : "文章加载失败";
+      const msg = isApiError(err) ? err.message : "文章加载失败";
       wx.showToast({ title: msg, icon: "none" });
     }
   },
@@ -64,12 +64,12 @@ Page({
       });
       trackEvent("science_ask", { article_id: this.data.articleId, source: res.source });
     } catch (err) {
-      if (err instanceof ApiError && err.code === ERR_CODES.CONTENT_SAFETY) {
+      if (isApiError(err) && err.code === ERR_CODES.CONTENT_SAFETY) {
         wx.showToast({ title: err.message, icon: "none", duration: 2500 });
-      } else if (err instanceof ApiError && err.code === ERR_CODES.QUOTA_EXCEEDED) {
+      } else if (isApiError(err) && err.code === ERR_CODES.QUOTA_EXCEEDED) {
         wx.showToast({ title: "今日追问次数已用完", icon: "none" });
       } else {
-        const msg = err instanceof ApiError ? err.message : "追问失败";
+        const msg = isApiError(err) ? err.message : "追问失败";
         wx.showToast({ title: msg, icon: "none" });
       }
     } finally {

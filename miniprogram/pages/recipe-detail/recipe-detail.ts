@@ -10,7 +10,7 @@ import {
 } from "../../services/api";
 import { ensureLogin } from "../../services/auth";
 import { DISH_ROLE_LABELS, ERR_CODES } from "../../services/config";
-import { ApiError } from "../../services/request";
+import { isApiError } from "../../services/request";
 import { trackEvent } from "../../services/tracker";
 import { scaleRecipeIngredients } from "../../utils/calculator";
 
@@ -53,7 +53,7 @@ Page({
       });
       this.recomputeGroups(detail.base_servings, detail.base_servings);
     } catch (err) {
-      const msg = err instanceof ApiError ? err.message : "加载菜谱失败";
+      const msg = isApiError(err) ? err.message : "加载菜谱失败";
       wx.showToast({ title: msg, icon: "none" });
     }
   },
@@ -90,10 +90,10 @@ Page({
         source: res.source,
       });
     } catch (err) {
-      if (err instanceof ApiError && err.code === ERR_CODES.QUOTA_EXCEEDED) {
+      if (isApiError(err) && err.code === ERR_CODES.QUOTA_EXCEEDED) {
         wx.showToast({ title: "今日科学追问次数已用完", icon: "none" });
       } else {
-        const msg = err instanceof ApiError ? err.message : "问答加载失败";
+        const msg = isApiError(err) ? err.message : "问答加载失败";
         wx.showToast({ title: msg, icon: "none" });
       }
     } finally {

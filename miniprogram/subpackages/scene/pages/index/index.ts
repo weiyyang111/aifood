@@ -2,7 +2,7 @@ import { IAppOption } from "../../../../app";
 import { PlanRecipeSummary, recommendByScene } from "../../../../services/api";
 import { ensureLogin, getCachedUser } from "../../../../services/auth";
 import { SCENE_LIST } from "../../../../services/config";
-import { ApiError } from "../../../../services/request";
+import { isApiError } from "../../../../services/request";
 import { trackEvent } from "../../../../services/tracker";
 
 Page({
@@ -45,7 +45,7 @@ Page({
       });
       trackEvent("scene_recommended", { scene_code: sceneCode, is_swap: Boolean(replaceRecipeId) });
     } catch (err) {
-      const msg = err instanceof ApiError ? err.message : "加载场景推荐失败";
+      const msg = isApiError(err) ? err.message : "加载场景推荐失败";
       wx.showToast({ title: msg, icon: "none" });
     } finally {
       this.setData({ loading: false });

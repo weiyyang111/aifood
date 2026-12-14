@@ -7,9 +7,9 @@ import {
   ScienceArticleSummary,
   suggestIngredients,
 } from "../../services/api";
-import { ensureLogin, getCachedQuota, getCachedUser, setCachedQuota } from "../../services/auth";
+import { ensureLogin, fetchMe, getCachedQuota, getCachedUser, setCachedQuota } from "../../services/auth";
 import { ALLERGEN_LABEL_MAP, ERR_CODES } from "../../services/config";
-import { ApiError } from "../../services/request";
+import { isApiError } from "../../services/request";
 import { trackEvent } from "../../services/tracker";
 
 const TIME_OPTIONS = [
@@ -62,6 +62,19 @@ Page({
     this.setData({
       quotaRemaining: quota.ai_meal_recommend,
     });
+
+    fetchMe()
+      .then((me) => {
+        const labels = (me.user.allergen_tags || []).map((t) => ALLERGEN_LABEL_MAP[t] || t);
+        this.setData({
+          allergenTags: me.user.allergen_tags || [],
+          allergenDisplay: labels.length > 0 ? labels.join("、") : "未设置忌口",
+          quotaRemaining: me.daily_quota_remaining.ai_meal_recommend,
+        });
+      })
+      .catch(() => {
+        // Keep cached quota when offline
+      });
 
     const app = getApp<IAppOption>();
     const pending = app.globalData.pendingHomeIngredient;
@@ -140,6 +153,10 @@ Page({
     if (this.data.submitting) return;
 
     this.setData({ submitting: true });
+    wx.showLoading({
+      title: useRuleOnly ? "匹配经典方案..." : "小方思考搭配中...",
+      mask: true,
+    });
     trackEvent("recommend_submit", {
       ingredient_count: selected.length,
       use_rule_only: Boolean(useRuleOnly),
@@ -157,7 +174,8 @@ Page({
       });
 
       setCachedQuota({ ai_meal_recommend: res.quota_remaining });
-      this.setData({ quotaRemaining: res.quota_remaining });
+      this.setData({ quotaRemaining: res.quota_remaining, submitting: false });
+      wx.hideLoading();
 
       const app = getApp<IAppOption>();
       app.globalData.latestRecommendResult = res;
@@ -170,7 +188,9 @@ Page({
 
       wx.navigateTo({ url: "/pages/recommend-result/recommend-result" });
     } catch (err) {
-      if (err instanceof ApiError) {
+      this.setData({ submitting: false });
+      wx.hideLoading();
+      if (isApiError(err)) {
         if (err.code === ERR_CODES.ALLERGEN_CONFLICT) {
           wx.showModal({
             title: "过敏原安全提示",
@@ -184,6 +204,8 @@ Page({
             },
           });
         } else if (err.code === ERR_CODES.QUOTA_EXCEEDED) {
+          setCachedQuota({ ai_meal_recommend: 0 });
+          this.setData({ quotaRemaining: 0 });
           wx.showModal({
             title: "今日 AI 次数已用完",
             content: "明日 0 点恢复。您仍可立即切换不限次数的「基础规则推荐」查看方案！",
@@ -201,13 +223,15 @@ Page({
       } else {
         wx.showToast({ title: "网络异常，请检查后端服务", icon: "none" });
       }
-    } finally {
-      this.setData({ submitting: false });
     }
   },
 
   onTapSubmitBtn() {
     this.onSubmitRecommend(false);
+  },
+
+  onTapRuleRecommend() {
+    this.onSubmitRecommend(true);
   },
 
   onGoScene() {

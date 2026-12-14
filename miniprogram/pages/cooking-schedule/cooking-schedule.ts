@@ -7,7 +7,7 @@ import {
 } from "../../services/api";
 import { setCachedQuota } from "../../services/auth";
 import { RATING_TAGS, STORAGE_KEYS } from "../../services/config";
-import { ApiError } from "../../services/request";
+import { isApiError } from "../../services/request";
 import { trackEvent } from "../../services/tracker";
 import { TimerItem, TimerManager } from "../../utils/timer-manager";
 
@@ -173,7 +173,7 @@ Page({
         saved_minutes: res.saved_minutes,
       });
     } catch (err) {
-      const msg = err instanceof ApiError ? err.message : "时间线生成失败，请重试";
+      const msg = isApiError(err) ? err.message : "时间线生成失败，请重试";
       wx.showToast({ title: msg, icon: "none" });
     } finally {
       this.setData({ loading: false });
@@ -264,7 +264,7 @@ Page({
       this.setData({ showFeedbackModal: false, feedbackNote: "" });
       wx.showToast({ title: "已记录本次做饭体验！", icon: "success" });
     } catch (err) {
-      const msg = err instanceof ApiError ? err.message : "提交失败";
+      const msg = isApiError(err) ? err.message : "提交失败";
       wx.showToast({ title: msg, icon: "none" });
     } finally {
       this.setData({ submittingFeedback: false });

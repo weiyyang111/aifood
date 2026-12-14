@@ -92,6 +92,9 @@
     >
       {{submitting ? '正在搭配方案...' : '生成 3 套推荐方案'}}
     </button>
+    <view wx:if="{{quotaRemaining === 0}}" class="rule-fallback-link" bindtap="onTapRuleRecommend">
+      今日 AI 次数已用完，点此免费使用规则推荐
+    </view>
   </view>
 
   <!-- 4 Quick Entrances -->

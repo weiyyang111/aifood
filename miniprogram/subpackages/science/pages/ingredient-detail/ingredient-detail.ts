@@ -1,7 +1,7 @@
 import { IAppOption } from "../../../../app";
 import { getIngredientDetail, IngredientDetail } from "../../../../services/api";
 import { CATEGORY_LABELS } from "../../../../services/config";
-import { ApiError } from "../../../../services/request";
+import { isApiError } from "../../../../services/request";
 
 Page({
   data: {
@@ -27,7 +27,7 @@ Page({
       });
       wx.setNavigationBarTitle({ title: `${detail.name} · 食材档案` });
     } catch (err) {
-      const msg = err instanceof ApiError ? err.message : "加载食材档案失败";
+      const msg = isApiError(err) ? err.message : "加载食材档案失败";
       wx.showToast({ title: msg, icon: "none" });
     }
   },

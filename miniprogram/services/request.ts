@@ -8,6 +8,7 @@ export interface ApiEnvelope<T> {
 }
 
 export class ApiError extends Error {
+  readonly isApiError = true;
   code: number;
   httpStatus: number;
   data: unknown;
@@ -21,12 +22,24 @@ export class ApiError extends Error {
     requestId = ""
   ) {
     super(message);
+    Object.setPrototypeOf(this, ApiError.prototype);
     this.name = "ApiError";
     this.code = code;
     this.httpStatus = httpStatus;
     this.data = data;
     this.requestId = requestId;
   }
+}
+
+export function isApiError(err: unknown): err is ApiError {
+  return (
+    err instanceof ApiError ||
+    (typeof err === "object" &&
+      err !== null &&
+      ((err as { isApiError?: boolean }).isApiError === true ||
+        (err as { name?: string }).name === "ApiError") &&
+      typeof (err as { code?: unknown }).code === "number")
+  );
 }
 
 export interface RequestOptions {
@@ -116,7 +129,7 @@ export async function request<T>(options: RequestOptions): Promise<T> {
     return res.data;
   } catch (err) {
     if (
-      err instanceof ApiError &&
+      isApiError(err) &&
       err.code === ERR_CODES.UNAUTHORIZED &&
       !options.skipAuthRetry &&
       reloginHandler
