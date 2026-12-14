@@ -59,40 +59,68 @@ def validate_and_load(data_dir: Path) -> tuple[list[dict], np.ndarray]:
     return records, embeddings
 
 
-def import_to_postgres(records: list[dict], embeddings: np.ndarray, dsn: str, batch_size: int = 100) -> None:
+def _connect_pg(dsn: str):
+    """Prefer psycopg (v3), fall back to psycopg2 for local Windows environments."""
     try:
-        import psycopg
-    except ImportError as exc:
-        raise RuntimeError("请先安装 psycopg: pip install psycopg[binary]") from exc
+        import psycopg  # type: ignore
 
+        return psycopg.connect(dsn)
+    except ImportError:
+        try:
+            import psycopg2  # type: ignore
+
+            return psycopg2.connect(dsn)
+        except ImportError as exc:
+            raise RuntimeError("请先安装 psycopg 或 psycopg2: pip install psycopg[binary]") from exc
+
+
+def import_to_postgres(records: list[dict], embeddings: np.ndarray, dsn: str, batch_size: int = 100) -> None:
     sql = """
         INSERT INTO knowledge_chunks (
             source_type, source_id, title, chunk_text, metadata, embedding, review_status
         ) VALUES (%s, %s, %s, %s, %s::jsonb, %s::vector, %s)
     """
 
-    with psycopg.connect(dsn) as conn:
+    conn = _connect_pg(dsn)
+    inserted = 0
+    skipped = 0
+    try:
         with conn.cursor() as cur:
-            for start in range(0, len(records), batch_size):
-                batch_rows = []
-                for rec in records[start : start + batch_size]:
-                    vec_str = format_pgvector(embeddings[rec["embedding_row_idx"]])
-                    meta = dict(rec["metadata"])
-                    meta["external_id"] = rec["external_id"]
-                    batch_rows.append(
-                        (
-                            rec["source_type"],
-                            rec["source_id"],
-                            rec["title"],
-                            rec["chunk_text"],
-                            json.dumps(meta, ensure_ascii=False),
-                            vec_str,
-                            rec["review_status"],
-                        )
+            cur.execute(
+                "SELECT metadata->>'external_id' FROM knowledge_chunks WHERE metadata ? 'external_id'"
+            )
+            existing_ext_ids = {str(r[0]) for r in cur.fetchall() if r and r[0]}
+
+            pending_rows: list[tuple] = []
+            for rec in records:
+                ext_id = str(rec["external_id"])
+                if ext_id in existing_ext_ids:
+                    skipped += 1
+                    continue
+                existing_ext_ids.add(ext_id)
+                vec_str = format_pgvector(embeddings[rec["embedding_row_idx"]])
+                meta = dict(rec["metadata"])
+                meta["external_id"] = ext_id
+                pending_rows.append(
+                    (
+                        rec["source_type"],
+                        rec["source_id"],
+                        rec["title"],
+                        rec["chunk_text"],
+                        json.dumps(meta, ensure_ascii=False),
+                        vec_str,
+                        rec["review_status"],
                     )
-                cur.executemany(sql, batch_rows)
-            conn.commit()
-    print(f"已成功导入 {len(records)} 条记录至 PostgreSQL knowledge_chunks。")
+                )
+
+            for start in range(0, len(pending_rows), batch_size):
+                batch = pending_rows[start : start + batch_size]
+                cur.executemany(sql, batch)
+                inserted += len(batch)
+        conn.commit()
+    finally:
+        conn.close()
+    print(f"pgvector 导入完成：新增 {inserted} 条、幂等跳过 {skipped} 条（目标总计 {len(records)} 条）。")
 
 
 def main() -> None:

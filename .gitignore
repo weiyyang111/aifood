@@ -30,6 +30,7 @@ Thumbs.db
 # 3. Secrets & Local Environment Configs
 # ==========================================
 .env
+.env.*
 .env.local
 .env.*.local
 *.key
@@ -88,7 +89,8 @@ infra/redis/data/
 knowledge-base/01_raw/
 knowledge-base/02_cleaned/
 knowledge-base/03_chunks/
-knowledge-base/04_structured/
+knowledge-base/04_structured/*
+!knowledge-base/04_structured/cn_supplement_28_ingredients.jsonl
 knowledge-base/05_database/*.db
 knowledge-base/05_database/*.db-*
 knowledge-base/06_vector/
